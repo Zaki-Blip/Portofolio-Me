@@ -1,0 +1,198 @@
+/* Sticky Header Neo-Brutalist: menempel di atas dengan border tebal dan hard shadow. */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding-block: var(--space-3);
+  background-color: var(--color-cream);
+  border-bottom: var(--border-brutal-lg);
+  transition: box-shadow var(--dur-fast) ease-out;
+}
+
+.site-header.is-scrolled {
+  box-shadow: 0 4px 0 var(--color-ink);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.site-header__logo-mobile,
+.menu-btn {
+  display: inline-flex;
+}
+
+.navbar {
+  display: none;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-1) var(--space-3);
+  border: var(--border-brutal);
+  background-color: var(--color-aqua);
+  color: var(--color-ink);
+  font-family: var(--font-heading);
+  font-size: var(--text-body);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: var(--shadow-brutal-sm);
+}
+
+.menu-btn {
+  align-items: center;
+  justify-content: center;
+  width: var(--tap-min);
+  height: var(--tap-min);
+  border: var(--border-brutal);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-white);
+  color: var(--color-ink);
+  box-shadow: var(--shadow-brutal-sm);
+  transition:
+    transform var(--dur-fast) ease-out,
+    box-shadow var(--dur-fast) ease-out,
+    background-color var(--dur-fast) ease-out;
+}
+
+.menu-btn:active,
+.sidebar__close:active {
+  transform: translate(3px, 3px);
+  box-shadow: 0 0 0 var(--color-ink);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .menu-btn:hover,
+  .sidebar__close:hover {
+    background-color: var(--color-aqua);
+  }
+}
+
+.menu-btn svg {
+  width: 22px;
+  height: 22px;
+}
+
+.site-header__logo-mobile {
+  text-decoration: none;
+}
+
+@media (min-width: 1024px) {
+  .site-header {
+    padding-block: var(--space-3);
+    background-color: var(--color-cream);
+  }
+
+  .site-header__logo-mobile,
+  .menu-btn {
+    display: none;
+  }
+
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-6);
+    width: 100%;
+    min-height: var(--nav-height);
+    padding: var(--space-2) var(--space-3);
+    border: var(--border-brutal);
+    border-radius: var(--radius-pill);
+    background-color: var(--color-white);
+    box-shadow: var(--shadow-soft);
+  }
+}
+
+.navbar__logo {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navbar__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-min);
+  padding-inline: var(--space-3);
+  border: 2px solid transparent;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-heading);
+  font-size: var(--text-small);
+  font-weight: 600;
+  color: var(--color-ink);
+  text-decoration: none;
+  transition:
+    background-color var(--dur-fast) ease-out,
+    border-color var(--dur-fast) ease-out,
+    color var(--dur-fast) ease-out;
+}
+
+.navbar__link[aria-current="page"],
+.navbar__link[aria-current="location"] {
+  background-color: var(--color-aqua);
+  border-color: var(--color-ink);
+  color: var(--color-ink);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .navbar__link:hover {
+    background-color: var(--color-sea-light);
+    border-color: var(--color-ink);
+  }
+}
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--tap-min);
+  min-height: var(--tap-min);
+  padding-inline: var(--space-3);
+  border: var(--border-brutal);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-white);
+  font-family: var(--font-heading);
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--color-ink);
+  box-shadow: var(--shadow-brutal-sm);
+  transition:
+    background-color var(--dur-fast) ease-out,
+    transform var(--dur-fast) ease-out,
+    box-shadow var(--dur-fast) ease-out;
+}
+
+.lang-toggle:active {
+  transform: translate(3px, 3px);
+  box-shadow: 0 0 0 var(--color-ink);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .lang-toggle:hover {
+    background-color: var(--color-aqua);
+  }
+}

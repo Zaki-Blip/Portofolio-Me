@@ -1,0 +1,196 @@
+/* Hero Neo-Brutalist: tipografi tegas, bingkai foto berborder tebal + blok offset kuning brutalist. */
+
+.hero {
+  display: grid;
+  align-items: center;
+  gap: var(--space-12);
+  padding-block-start: var(--space-8);
+}
+
+.hero__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.hero__eyebrow {
+  max-width: none;
+  margin-block-end: var(--space-4);
+  padding: var(--space-1) var(--space-3);
+  border: var(--border-brutal);
+  background-color: var(--color-white);
+  font-family: var(--font-heading);
+  font-size: var(--text-small);
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-ink);
+  box-shadow: var(--shadow-brutal-sm);
+}
+
+.hero__morph {
+  display: inline-grid;
+}
+
+.hero__morph-word {
+  grid-area: 1 / 1;
+  filter: blur(6px) opacity(0);
+  translate: 0 0.12em;
+  transition:
+    filter var(--dur-morph) var(--ease-out),
+    translate var(--dur-morph) var(--ease-out);
+}
+
+.hero__morph-word.is-active {
+  filter: blur(0) opacity(1);
+  translate: 0 0;
+}
+
+.hero__name {
+  font-size: var(--text-display);
+  font-weight: 700;
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
+  color: var(--color-ink);
+}
+
+.hero__letter {
+  display: inline-block;
+}
+
+.hero__dot {
+  color: var(--color-sea);
+}
+
+.hero__tagline {
+  max-width: 28ch;
+  margin-block-start: var(--space-6);
+  font-family: var(--font-heading);
+  font-size: var(--text-h3);
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--color-text);
+  text-wrap: balance;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-block-start: var(--space-8);
+}
+
+.hero__cta svg {
+  width: 16px;
+  height: 16px;
+  transition: translate var(--dur-fast) var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hero__cta:hover svg {
+    translate: 3px 0;
+  }
+}
+
+.hero__media {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  justify-self: center;
+}
+
+.hero__media::before {
+  content: "";
+  position: absolute;
+  inset: var(--space-4) calc(var(--space-4) * -1) calc(var(--space-4) * -1) var(--space-4);
+  border: var(--border-brutal-lg);
+  background-color: var(--color-aqua);
+}
+
+.hero__photo {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border: var(--border-brutal-lg);
+  background-color: var(--color-white);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero__eyebrow {
+    animation: hero-rise var(--dur-slow) var(--ease-out) backwards;
+  }
+
+  .hero__tagline {
+    animation: hero-rise var(--dur-slow) var(--ease-out) 120ms backwards;
+  }
+
+  .hero__actions {
+    animation: hero-rise var(--dur-slow) var(--ease-out) 200ms backwards;
+  }
+
+  .hero__media {
+    animation: hero-rise var(--dur-slow) var(--ease-out) 120ms backwards;
+  }
+
+  .hero__letter {
+    animation: hero-letter var(--dur-slow) var(--ease-out) backwards;
+    animation-delay: calc(var(--i, 0) * 40ms);
+  }
+
+  .hero__letter:nth-child(1) {
+    --i: 0;
+  }
+  .hero__letter:nth-child(2) {
+    --i: 1;
+  }
+  .hero__letter:nth-child(3) {
+    --i: 2;
+  }
+  .hero__letter:nth-child(4) {
+    --i: 3;
+  }
+  .hero__letter:nth-child(5) {
+    --i: 4;
+  }
+}
+
+@keyframes hero-letter {
+  from {
+    opacity: 0;
+    transform: translateY(0.22em);
+  }
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__morph-word {
+    translate: none;
+    transition: none;
+  }
+}
+
+@media (min-width: 640px) {
+  .hero__media {
+    max-width: 460px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    gap: var(--space-16);
+  }
+
+  .hero__media {
+    max-width: none;
+    justify-self: end;
+  }
+}

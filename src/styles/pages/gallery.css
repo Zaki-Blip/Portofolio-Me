@@ -1,0 +1,3 @@
+/* Bundel CSS halaman Galeri: global + komponen Galeri. */
+@import "../base.css";
+@import "../components/gallery.css";

@@ -1,0 +1,3 @@
+﻿/* Bundel CSS halaman Skills: global + komponen Skills. */
+@import "../base.css";
+@import "../components/skills.css";

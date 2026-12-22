@@ -1,0 +1,251 @@
+{
+  "common": {
+    "skip": "Lewati ke konten utama",
+    "navLabel": "Navigasi utama",
+    "footerNavLabel": "Navigasi footer",
+    "menuOpen": "Buka menu",
+    "menuClose": "Tutup menu",
+    "sidebarLabel": "Menu navigasi",
+    "langToEn": "Ganti ke bahasa Inggris",
+    "langToId": "Ganti ke bahasa Indonesia",
+    "ctaContact": "Hubungi Saya",
+    "ctaCv": "CV (PDF Menyusul)",
+    "homeLabel": "Portofolio Jeki, kembali ke beranda",
+    "socialsLabel": "Media sosial"
+  },
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "projects": "Proyek",
+    "skills": "Keahlian",
+    "gallery": "Galeri",
+    "contact": "Kontak"
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemukan",
+    "desc": "Alamat ini tidak ada atau sudah dipindahkan. Kembali ke beranda untuk melanjutkan.",
+    "cta": "Kembali ke beranda"
+  },
+  "pages": {
+    "home": {
+      "title": "Portofolio Jeki",
+      "description": "Portofolio Muhammad Faiz Al Zaki (Jeki), pengembang web dan pekerja lepas.",
+      "roles": ["Muhammad Faiz Al Zaki", "Tech Enthusiast", "Pengembang Web"],
+      "rolesSr": "Muhammad Faiz Al Zaki, Tech Enthusiast, Pengembang Web",
+      "tagline": "Siswa RPL dan Tech Enthusiast — suka ngoprek web, aplikasi, dan teknologi baru",
+      "ctaProjects": "Lihat Proyek",
+      "ctaContact": "Hubungi Saya",
+      "photoAlt": "Muhammad Faiz Al Zaki memakai kemeja kotak-kotak biru di depan dinding cermin berisi pajangan tangan.",
+      "about": {
+        "eyebrow": "Tentang",
+        "title": "Siswa RPL & Tech Enthusiast",
+        "lead": "Saya Muhammad Faiz Al Zaki, biasa dipanggil Jeki. Sekarang kelas XII SMKN 64 Jakarta, jurusan Rekayasa Perangkat Lunak.",
+        "cta": "Kenalan lebih dekat",
+        "facts": [
+          { "label": "Status", "value": "Kelas XII · SMKN 64 Jakarta" },
+          { "label": "Minat", "value": "Eksplorasi web & teknologi" },
+          { "label": "Keseharian", "value": "Laravel, Next.js, Flutter" }
+        ]
+      },
+      "work": {
+        "eyebrow": "Proyek",
+        "title": "Yang sudah saya bangun",
+        "lead": "Empat proyek terbaru, dari aplikasi peminjaman alat sampai situs web profil sekolah.",
+        "cta": "Lihat semua proyek",
+        "items": [
+          { "name": "Aplikasi Peminjaman Alat", "meta": "Laravel · Filament · MySQL" },
+          { "name": "KaryaKelas", "meta": "Next.js · TypeScript · Prisma" },
+          { "name": "Web SMK", "meta": "Laravel · Bootstrap · MySQL" },
+          { "name": "Web TK", "meta": "Laravel · Bootstrap · MySQL" }
+        ]
+      },
+      "skills": {
+        "eyebrow": "Keahlian",
+        "title": "Alat kerja saya",
+        "lead": "Dari basis data sampai antarmuka",
+        "cta": "Lihat semua keahlian",
+        "groups": ["Backend", "Web", "Ponsel & lainnya"]
+      },
+      "contact": {
+        "eyebrow": "Kontak",
+        "title": "Ada proyek yang ingin dikerjakan?",
+        "text": "Saya terbuka untuk pekerjaan lepas dan kesempatan belajar. Ceritakan idemu, nanti saya balas.",
+        "cta": "Hubungi Saya"
+      }
+    },
+    "about": {
+      "title": "Tentang | Portofolio Jeki",
+      "description": "Tentang Muhammad Faiz Al Zaki (Jeki), siswa SMKN 64 Jakarta jurusan RPL dan seorang Tech Enthusiast yang gemar membangun aplikasi web dan mobile.",
+      "eyebrow": "Tentang Saya",
+      "heading": "Halo, saya Jeki",
+      "lead": "Saya Muhammad Faiz Al Zaki, siswa kelas XII SMKN 64 Jakarta jurusan Rekayasa Perangkat Lunak (RPL) sekaligus seorang Tech Enthusiast yang penasaran dengan cara kerja teknologi.",
+      "stack": "Teknologi yang saya pelajari dan pakai: PHP, Laravel, Filament, MySQL, Next.js, TypeScript, Prisma, JavaScript, Java, Dart, dan Flutter.",
+      "goal": "Saya senang mengeksplorasi teknologi baru dan mempraktikkannya menjadi proyek nyata, mulai dari situs web hingga aplikasi ponsel. Saya juga membuka jasa lepas untuk mendapat pengalaman proyek nyata sekaligus membangun portofolio.",
+      "photoAlt": "Muhammad Faiz Al Zaki memakai kemeja kotak-kotak biru di depan dinding cermin berisi pajangan tangan.",
+      "chipRole": "Tech Enthusiast",
+      "factsTitle": "Pendidikan & Pengalaman",
+      "educationTitle": "Pendidikan",
+      "educationYear": "2024–Sekarang",
+      "educationName": "SMKN 64 Jakarta",
+      "educationMajor": "Rekayasa Perangkat Lunak (RPL)",
+      "experienceTitle": "Organisasi & Kegiatan",
+      "experiences": [
+        { "name": "Kelas XII", "role": "Ketua Kelas" },
+        { "name": "Jurnalistik", "role": "Anggota" },
+        { "name": "Rohani Islam (Rohis)", "role": "Anggota" },
+        { "name": "Robotik", "role": "Anggota" }
+      ]
+    },
+    "projects": {
+      "title": "Proyek | Portofolio Jeki",
+      "description": "Daftar proyek Muhammad Faiz Al Zaki (Jeki): Aplikasi Peminjaman Alat, KaryaKelas, Web SMK, dan Web TK.",
+      "eyebrow": "Proyek",
+      "heading": "Yang sudah saya",
+      "headingAccent": "bangun",
+      "lead": "Empat proyek utama yang sudah saya bangun. Screenshot dan tautan repositori segera menyusul.",
+      "exampleBadge": "Screenshot menyusul",
+      "featuredBadge": "Proyek unggulan",
+      "placeholderNote": "Pratinjau proyek",
+      "techLabel": "Teknologi yang dipakai",
+      "demo": "Demo",
+      "code": "Kode",
+      "noScript": "Aktifkan JavaScript untuk melihat daftar proyek.",
+      "items": {
+        "aplikasiPeminjaman": {
+          "name": "Aplikasi Peminjaman Alat",
+          "purpose": "Mengelola peminjaman, pengembalian, dan stok alat praktik sekolah secara terpusat.",
+          "description": "Dibangun dengan Laravel, Filament, dan MySQL. Mencakup panel admin, pencatatan riwayat peminjam, dan status ketersediaan barang.",
+          "previewAlt": "Pratinjau Aplikasi Peminjaman Alat. Screenshot asli segera menyusul."
+        },
+        "karyaKelas": {
+          "name": "KaryaKelas",
+          "purpose": "Wadah digital untuk menampilkan dan mendokumentasikan karya proyek siswa kelas.",
+          "description": "Dibangun dengan Next.js, TypeScript, dan Prisma. Menyediakan daftar karya terstruktur dengan skema basis data relasional.",
+          "previewAlt": "Pratinjau KaryaKelas. Screenshot asli segera menyusul."
+        },
+        "webSmk": {
+          "name": "Web SMK",
+          "purpose": "Menyajikan profil sekolah, informasi jurusan, dan pengumuman kegiatan SMK.",
+          "description": "Dibangun dengan Laravel, Bootstrap, dan MySQL. Mengelola halaman profil publik serta panel admin untuk pembaruan konten.",
+          "previewAlt": "Pratinjau Web SMK. Screenshot asli segera menyusul."
+        },
+        "webTk": {
+          "name": "Web TK",
+          "purpose": "Memberikan informasi profil, jadwal kegiatan, dan pendaftaran untuk orang tua murid TK.",
+          "description": "Dibangun dengan Laravel, Bootstrap, dan MySQL dengan tata letak sederhana agar mudah diakses lewat ponsel.",
+          "previewAlt": "Pratinjau Web TK. Screenshot asli segera menyusul."
+        }
+      },
+      "tech": {
+        "php": "PHP",
+        "laravel": "Laravel",
+        "filament": "Filament",
+        "mysql": "MySQL",
+        "nextjs": "Next.js",
+        "typescript": "TypeScript",
+        "prisma": "Prisma",
+        "javascript": "JavaScript",
+        "html": "HTML",
+        "css": "CSS",
+        "bootstrap": "Bootstrap",
+        "dart": "Dart",
+        "flutter": "Flutter",
+        "java": "Java"
+      }
+    },
+    "skills": {
+      "title": "Keahlian | Portofolio Jeki",
+      "description": "Teknologi yang dipakai Muhammad Faiz Al Zaki (Jeki): PHP, Laravel, Filament, MySQL, Prisma, Next.js, TypeScript, JavaScript, HTML, CSS, Bootstrap, Dart, Flutter, dan Java.",
+      "eyebrow": "Keahlian",
+      "heading": "Alat kerja saya",
+      "lead": "Teknologi yang saya pakai untuk membangun aplikasi web dan ponsel, dari mengolah data sampai menyusun tampilan.",
+      "groups": {
+        "backend": {
+          "title": "Backend",
+          "text": "Mengolah data, aturan bisnis, dan halaman admin. Dipakai di aplikasi peminjaman alat dan situs web sekolah."
+        },
+        "web": {
+          "title": "Web",
+          "text": "Menyusun halaman, interaksi di peramban, dan tampilan yang tetap rapi di layar kecil."
+        },
+        "mobile": {
+          "title": "Ponsel & lainnya",
+          "text": "Membuat aplikasi ponsel dengan Flutter dan Dart, serta Java sebagai bahasa lain yang sedang saya pelajari."
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galeri | Portofolio Jeki",
+      "description": "Galeri foto kegiatan dan karya Muhammad Faiz Al Zaki (Jeki). Lima slide contoh tersedia; foto asli menyusul.",
+      "eyebrow": "Galeri",
+      "heading": "Sekilas momen",
+      "lead": "Lima slide contoh untuk menyiapkan galeri. Foto aslinya belum tersedia.",
+      "regionLabel": "Galeri foto",
+      "photoNote": "Contoh foto",
+      "captionNote": "Contoh keterangan",
+      "counterLabel": "Posisi slide",
+      "prev": "Foto sebelumnya",
+      "next": "Foto berikutnya",
+      "noScript": "Aktifkan JavaScript untuk melihat galeri.",
+      "items": {
+        "kegiatanSekolah": {
+          "title": "Kegiatan sekolah",
+          "text": "Contoh keterangan untuk foto kegiatan di sekolah.",
+          "alt": "Contoh foto Kegiatan sekolah dengan latar gradasi biru. Foto asli belum tersedia."
+        },
+        "praktikLab": {
+          "title": "Praktik lab",
+          "text": "Contoh keterangan untuk foto saat praktik di laboratorium komputer.",
+          "alt": "Contoh foto Praktik lab dengan latar gradasi biru. Foto asli belum tersedia."
+        },
+        "acaraKomunitas": {
+          "title": "Acara komunitas",
+          "text": "Contoh keterangan untuk foto kegiatan komunitas atau organisasi.",
+          "alt": "Contoh foto Acara komunitas dengan latar gradasi biru. Foto asli belum tersedia."
+        },
+        "tampilanProyek": {
+          "title": "Tampilan proyek",
+          "text": "Contoh keterangan untuk foto tampilan proyek yang sedang dikerjakan.",
+          "alt": "Contoh foto Tampilan proyek dengan latar gradasi biru. Foto asli belum tersedia."
+        },
+        "keseharian": {
+          "title": "Keseharian",
+          "text": "Contoh keterangan untuk foto keseharian di luar jam sekolah.",
+          "alt": "Contoh foto Keseharian dengan latar gradasi biru. Foto asli belum tersedia."
+        }
+      }
+    },
+    "contact": {
+      "title": "Kontak | Portofolio Jeki",
+      "description": "Hubungi Muhammad Faiz Al Zaki (Jeki) lewat WhatsApp, email, LinkedIn, atau GitHub. Terbuka untuk freelance.",
+      "eyebrow": "Kontak",
+      "heading": "Mari bicara",
+      "lead": "Punya proyek, tawaran kerja, atau sekadar ingin bertanya? Pilih cara yang paling nyaman.",
+      "status": "Terbuka untuk freelance",
+      "whatsappName": "WhatsApp",
+      "whatsappValue": "+62 851-7524-3654",
+      "whatsappCta": "Chat WhatsApp",
+      "whatsappLabel": "Chat WhatsApp di +62 851-7524-3654 (terbuka di tab baru)",
+      "emailName": "Email",
+      "emailValue": "muhammadfaizalzaki01@gmail.com",
+      "emailCta": "Kirim email",
+      "emailLabel": "Kirim email ke muhammadfaizalzaki01@gmail.com",
+      "copyCta": "Salin email",
+      "copyLabel": "Salin email muhammadfaizalzaki01@gmail.com",
+      "copied": "Tersalin",
+      "copyFailed": "Gagal menyalin email.",
+      "linkedinName": "LinkedIn",
+      "linkedinValue": "Muhammad Faiz Al Zaki",
+      "linkedinCta": "Buka LinkedIn",
+      "linkedinLabel": "Buka LinkedIn: profil Muhammad Faiz Al Zaki (terbuka di tab baru)",
+      "githubName": "GitHub",
+      "githubValue": "Zaki-Blip",
+      "githubCta": "Buka GitHub",
+      "githubLabel": "Buka GitHub: profil Zaki-Blip (terbuka di tab baru)"
+    },
+    "notFound": {
+      "title": "Halaman tidak ditemukan | Portofolio Jeki",
+      "description": "Halaman yang diminta tidak ditemukan."
+    }
+  }
+}

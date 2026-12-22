@@ -1,0 +1,94 @@
+/* tokens.css: satu-satunya sumber token desain (Neo-Brutalist).
+   Sudut tajam 0px, border tebal solid, hard offset shadow, kontras tinggi.
+   Breakpoint yang dipakai proyek: 640px (tablet kecil) dan 1024px (desktop). */
+
+:root {
+  /* Warna Neo-Brutalist */
+  --color-sea: #0e6ba8;
+  --color-sea-deep: #083b66;
+  --color-sea-light: #d7eef8;
+  --color-aqua: #38bdf8;
+  --color-cream: #f4f1ea;
+  --color-white: #ffffff;
+  --color-ink: #0b0b0b;
+  --color-text: #0b0b0b;
+  --color-text-muted: #3a4149;
+  --color-line: #0b0b0b;
+
+  /* Pola grid arsitektural tipis untuk latar */
+  --color-grid-line: rgba(11, 11, 11, 0.055);
+
+  /* Font */
+  --font-heading: "Sora", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-accent: "Instrument Serif", Georgia, "Times New Roman", serif;
+
+  /* Skala tipografi */
+  --text-display: clamp(4rem, 15vw, 9rem);
+  --text-name: clamp(0.875rem, 2.6vw, 1.125rem);
+  --text-h1: clamp(2rem, 6vw, 3.5rem);
+  --text-h2: clamp(1.5rem, 4vw, 2.25rem);
+  --text-h3: 1.25rem;
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --leading-display: 0.9;
+  --leading-body: 1.65;
+  --tracking-display: -0.03em;
+  --tracking-wide: 0.06em;
+  --measure: 65ch;
+
+  /* Tata letak */
+  --container-max: 1120px;
+  --container-pad: clamp(20px, 4vw, 32px);
+  --section-gap: var(--space-16);
+
+  /* Jarak */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+
+  /* Bentuk Brutalist: tajam 0px, border solid, hard offset shadow */
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-pill: 0px;
+  --border-width: 2px;
+  --border-width-lg: 3px;
+  --border-brutal: var(--border-width) solid var(--color-ink);
+  --border-brutal-lg: var(--border-width-lg) solid var(--color-ink);
+  --shadow-soft: 4px 4px 0 var(--color-ink);
+  --shadow-brutal-sm: 3px 3px 0 var(--color-ink);
+  --shadow-brutal-lg: 6px 6px 0 var(--color-ink);
+
+  /* Fokus */
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 2px;
+
+  /* Gerak */
+  --dur-fast: 120ms;
+  --dur-base: 220ms;
+  --dur-slow: 360ms;
+  --dur-morph: 600ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Komponen global */
+  --nav-height: 68px;
+  --tap-min: 44px;
+  --sidebar-width: 82%;
+  --backdrop-dim: rgba(11, 11, 11, 0.65);
+  --color-deep-hover: rgba(255, 255, 255, 0.16);
+  --color-sea-hover: #084f80;
+  --opacity-disabled: 0.55;
+  --spotlight-color: rgba(56, 189, 248, 0.24);
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --section-gap: var(--space-24);
+  }
+}

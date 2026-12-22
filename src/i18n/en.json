@@ -1,0 +1,251 @@
+{
+  "common": {
+    "skip": "Skip to main content",
+    "navLabel": "Main navigation",
+    "footerNavLabel": "Footer navigation",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "sidebarLabel": "Site menu",
+    "langToEn": "Switch to English",
+    "langToId": "Switch to Indonesian",
+    "ctaContact": "Contact Me",
+    "ctaCv": "CV (PDF Soon)",
+    "homeLabel": "Jeki Portfolio, back to home",
+    "socialsLabel": "Social media"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "skills": "Skills",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "This page does not exist. It may have moved or been removed. Go back to the home page.",
+    "cta": "Back to home"
+  },
+  "pages": {
+    "home": {
+      "title": "Jeki Portfolio",
+      "description": "The portfolio of Muhammad Faiz Al Zaki (Jeki), a web developer and freelancer.",
+      "roles": ["Muhammad Faiz Al Zaki", "Tech Enthusiast", "Web Developer"],
+      "rolesSr": "Muhammad Faiz Al Zaki, Tech Enthusiast, Web Developer",
+      "tagline": "Software Engineering student and Tech Enthusiast — curious about web, apps, and new tech",
+      "ctaProjects": "See Projects",
+      "ctaContact": "Contact Me",
+      "photoAlt": "Muhammad Faiz Al Zaki in a blue plaid shirt in front of a mirror wall with hand art.",
+      "about": {
+        "eyebrow": "About",
+        "title": "Grade 12 student & Tech Enthusiast",
+        "lead": "Hi, I’m Muhammad Faiz Al Zaki. People call me Jeki. I’m a grade 12 student at SMKN 64 Jakarta. I study Software Engineering (RPL).",
+        "cta": "More about me",
+        "facts": [
+          { "label": "Status", "value": "Grade 12 · SMKN 64 Jakarta" },
+          { "label": "Interest", "value": "Web & tech exploration" },
+          { "label": "Tools I use", "value": "Laravel, Next.js, Flutter" }
+        ]
+      },
+      "work": {
+        "eyebrow": "Projects",
+        "title": "Things I have built",
+        "lead": "Here are four recent projects, from a tool lending app to school websites.",
+        "cta": "See all projects",
+        "items": [
+          { "name": "Tool Lending App", "meta": "Laravel · Filament · MySQL" },
+          { "name": "KaryaKelas", "meta": "Next.js · TypeScript · Prisma" },
+          { "name": "SMK Website", "meta": "Laravel · Bootstrap · MySQL" },
+          { "name": "Kindergarten Website", "meta": "Laravel · Bootstrap · MySQL" }
+        ]
+      },
+      "skills": {
+        "eyebrow": "Skills",
+        "title": "Tools I work with",
+        "lead": "I build websites and apps from start to finish",
+        "cta": "See all skills",
+        "groups": ["Backend", "Web", "Mobile & more"]
+      },
+      "contact": {
+        "eyebrow": "Contact",
+        "title": "Have a project in mind?",
+        "text": "I’m open to freelance work and happy to learn new things. Tell me about your idea, and I’ll reply.",
+        "cta": "Contact Me"
+      }
+    },
+    "about": {
+      "title": "About | Jeki Portfolio",
+      "description": "About Muhammad Faiz Al Zaki (Jeki), a grade 12 student at SMKN 64 Jakarta and a Tech Enthusiast who enjoys building web and mobile apps.",
+      "eyebrow": "About Me",
+      "heading": "Hi, I’m Jeki",
+      "lead": "I’m Muhammad Faiz Al Zaki, a grade 12 student at SMKN 64 Jakarta. I study Software Engineering (RPL) and I’m a Tech Enthusiast curious about how technology works.",
+      "stack": "Tools I use and learn: PHP, Laravel, Filament, MySQL, Next.js, TypeScript, Prisma, JavaScript, Java, Dart, and Flutter.",
+      "goal": "I enjoy exploring new technologies and turning ideas into real projects, from websites to mobile apps. I also take freelance jobs to gain real-world experience and grow my portfolio.",
+      "photoAlt": "Muhammad Faiz Al Zaki in a blue plaid shirt in front of a mirror wall with hand art.",
+      "chipRole": "Tech Enthusiast",
+      "factsTitle": "Education & Experience",
+      "educationTitle": "Education",
+      "educationYear": "2024–Now",
+      "educationName": "SMKN 64 Jakarta",
+      "educationMajor": "Software Engineering (RPL)",
+      "experienceTitle": "School Activities",
+      "experiences": [
+        { "name": "Grade 12", "role": "Class Leader" },
+        { "name": "Journalism", "role": "Member" },
+        { "name": "Islamic Club (Rohis)", "role": "Member" },
+        { "name": "Robotics", "role": "Member" }
+      ]
+    },
+    "projects": {
+      "title": "Projects | Jeki Portfolio",
+      "description": "Projects by Muhammad Faiz Al Zaki (Jeki): Tool Lending App, KaryaKelas, SMK Website, and Kindergarten Website.",
+      "eyebrow": "Projects",
+      "heading": "Things I have",
+      "headingAccent": "built",
+      "lead": "Four main projects I have built. Screenshots and repository links are coming soon.",
+      "exampleBadge": "Preview soon",
+      "featuredBadge": "Featured project",
+      "placeholderNote": "Project preview",
+      "techLabel": "Technologies used",
+      "demo": "Demo",
+      "code": "Code",
+      "noScript": "Turn on JavaScript to view the project list.",
+      "items": {
+        "aplikasiPeminjaman": {
+          "name": "Tool Lending App",
+          "purpose": "Manage lending, returns, and inventory of school lab tools in one place.",
+          "description": "Built with Laravel, Filament, and MySQL. Includes an admin panel, borrower logs, and real-time item availability.",
+          "previewAlt": "Preview of Tool Lending App. Real screenshot coming soon."
+        },
+        "karyaKelas": {
+          "name": "KaryaKelas",
+          "purpose": "A digital showcase to display and document class student projects.",
+          "description": "Built with Next.js, TypeScript, and Prisma. Organizes student works with a structured relational database.",
+          "previewAlt": "Preview of KaryaKelas. Real screenshot coming soon."
+        },
+        "webSmk": {
+          "name": "SMK Website",
+          "purpose": "Present school profile, study programs, and student activity announcements.",
+          "description": "Built with Laravel, Bootstrap, and MySQL. Features public info pages and an admin panel for content updates.",
+          "previewAlt": "Preview of SMK Website. Real screenshot coming soon."
+        },
+        "webTk": {
+          "name": "Kindergarten Website",
+          "purpose": "Share school profile, activity schedules, and enrollment info for parents.",
+          "description": "Built with Laravel, Bootstrap, and MySQL with a clean layout for easy mobile access.",
+          "previewAlt": "Preview of Kindergarten Website. Real screenshot coming soon."
+        }
+      },
+      "tech": {
+        "php": "PHP",
+        "laravel": "Laravel",
+        "filament": "Filament",
+        "mysql": "MySQL",
+        "nextjs": "Next.js",
+        "typescript": "TypeScript",
+        "prisma": "Prisma",
+        "javascript": "JavaScript",
+        "html": "HTML",
+        "css": "CSS",
+        "bootstrap": "Bootstrap",
+        "dart": "Dart",
+        "flutter": "Flutter",
+        "java": "Java"
+      }
+    },
+    "skills": {
+      "title": "Skills | Jeki Portfolio",
+      "description": "Tools used by Muhammad Faiz Al Zaki (Jeki): PHP, Laravel, Filament, MySQL, Prisma, Next.js, TypeScript, JavaScript, HTML, CSS, Bootstrap, Dart, Flutter, and Java.",
+      "eyebrow": "Skills",
+      "heading": "Tools I work with",
+      "lead": "I use these tools to build websites and apps from start to finish.",
+      "groups": {
+        "backend": {
+          "title": "Backend",
+          "text": "These tools handle data, app logic, and admin pages. I used them to build the tool lending app and school websites."
+        },
+        "web": {
+          "title": "Web",
+          "text": "I build web pages, add interactions, and keep pages neat on small screens."
+        },
+        "mobile": {
+          "title": "Mobile & more",
+          "text": "I build mobile apps with Flutter and Dart. I’m also learning Java."
+        }
+      }
+    },
+    "gallery": {
+      "title": "Gallery | Jeki Portfolio",
+      "description": "Photos of activities and work by Muhammad Faiz Al Zaki (Jeki). Five sample slides are ready; real photos are coming.",
+      "eyebrow": "Gallery",
+      "heading": "A few moments",
+      "lead": "Five sample slides to set up the gallery. The real photos are not here yet.",
+      "regionLabel": "Photo gallery",
+      "photoNote": "Sample photo",
+      "captionNote": "Sample caption",
+      "counterLabel": "Slide position",
+      "prev": "Previous photo",
+      "next": "Next photo",
+      "noScript": "Turn on JavaScript to view the gallery.",
+      "items": {
+        "kegiatanSekolah": {
+          "title": "School events",
+          "text": "Sample caption for a photo of school activities.",
+          "alt": "Sample photo School events on a blue gradient background. The real photo is not available yet."
+        },
+        "praktikLab": {
+          "title": "Lab practice",
+          "text": "Sample caption for a photo taken during practice in the computer lab.",
+          "alt": "Sample photo Lab practice on a blue gradient background. The real photo is not available yet."
+        },
+        "acaraKomunitas": {
+          "title": "Community events",
+          "text": "Sample caption for a photo of a community or organization activity.",
+          "alt": "Sample photo Community events on a blue gradient background. The real photo is not available yet."
+        },
+        "tampilanProyek": {
+          "title": "Project screens",
+          "text": "Sample caption for a photo of a project screen in progress.",
+          "alt": "Sample photo Project screens on a blue gradient background. The real photo is not available yet."
+        },
+        "keseharian": {
+          "title": "Everyday life",
+          "text": "Sample caption for a photo from everyday life outside school.",
+          "alt": "Sample photo Everyday life on a blue gradient background. The real photo is not available yet."
+        }
+      }
+    },
+    "contact": {
+      "title": "Contact | Jeki Portfolio",
+      "description": "Contact Muhammad Faiz Al Zaki (Jeki) via WhatsApp, email, LinkedIn, or GitHub. Open to freelance work.",
+      "eyebrow": "Contact",
+      "heading": "Let’s talk",
+      "lead": "Have a project, a job offer, or just a question? Pick whichever way is easiest.",
+      "status": "Open to freelance",
+      "whatsappName": "WhatsApp",
+      "whatsappValue": "+62 851-7524-3654",
+      "whatsappCta": "Chat on WhatsApp",
+      "whatsappLabel": "Chat on WhatsApp at +62 851-7524-3654 (opens in a new tab)",
+      "emailName": "Email",
+      "emailValue": "muhammadfaizalzaki01@gmail.com",
+      "emailCta": "Send email",
+      "emailLabel": "Send an email to muhammadfaizalzaki01@gmail.com",
+      "copyCta": "Copy email",
+      "copyLabel": "Copy email address: muhammadfaizalzaki01@gmail.com",
+      "copied": "Copied",
+      "copyFailed": "Could not copy the email.",
+      "linkedinName": "LinkedIn",
+      "linkedinValue": "Muhammad Faiz Al Zaki",
+      "linkedinCta": "Open LinkedIn",
+      "linkedinLabel": "Open LinkedIn: Muhammad Faiz Al Zaki’s profile (opens in a new tab)",
+      "githubName": "GitHub",
+      "githubValue": "Zaki-Blip",
+      "githubCta": "Open GitHub",
+      "githubLabel": "Open GitHub: Zaki-Blip’s profile (opens in a new tab)"
+    },
+    "notFound": {
+      "title": "Page not found | Jeki Portfolio",
+      "description": "This page could not be found."
+    }
+  }
+}

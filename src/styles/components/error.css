@@ -1,0 +1,41 @@
+/* Halaman 404 Neo-Brutalist */
+
+.error {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: var(--space-4);
+  min-height: 60vh;
+  padding: var(--space-8);
+  border: var(--border-brutal-lg);
+  background-color: var(--color-white);
+  box-shadow: var(--shadow-brutal-lg);
+}
+
+.error__code {
+  max-width: none;
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: var(--text-display);
+  font-weight: 700;
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
+  color: var(--color-sea);
+}
+
+.error__title {
+  font-family: var(--font-heading);
+  font-size: var(--text-h2);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--color-ink);
+}
+
+.error__text {
+  max-width: var(--measure);
+  color: var(--color-text-muted);
+}
+
+.error__cta {
+  margin-block-start: var(--space-2);
+}

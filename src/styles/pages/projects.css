@@ -1,0 +1,3 @@
+/* Bundel CSS halaman Projects: global + komponen Projects. */
+@import "../base.css";
+@import "../components/projects.css";

@@ -1,0 +1,214 @@
+/* Halaman Kontak Neo-Brutalist: satu panel berborder tebal + status kuning + baris kanal. */
+
+.contact__intro {
+  display: grid;
+  row-gap: var(--space-3);
+}
+
+.contact__eyebrow {
+  display: inline-block;
+  width: fit-content;
+  max-width: none;
+  margin: 0;
+  padding: var(--space-1) var(--space-2);
+  border: var(--border-brutal);
+  background-color: var(--color-white);
+  font-family: var(--font-heading);
+  font-size: var(--text-small);
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-ink);
+}
+
+.contact__title {
+  font-size: var(--text-h1);
+}
+
+.contact__lead {
+  max-width: 46ch;
+  margin-block-start: var(--space-2);
+  font-family: var(--font-heading);
+  font-size: var(--text-h3);
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
+
+.contact__panel {
+  max-width: 880px;
+  margin-block-start: var(--space-8);
+  margin-inline: auto;
+  padding: var(--space-4);
+  border: var(--border-brutal-lg);
+  background-color: var(--color-white);
+  box-shadow: var(--shadow-brutal-lg);
+}
+
+.contact__panel [hidden] {
+  display: none;
+}
+
+.contact__status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  max-width: none;
+  margin: 0;
+  padding: var(--space-1) var(--space-3);
+  border: var(--border-brutal);
+  background-color: var(--color-aqua);
+  color: var(--color-ink);
+  font-family: var(--font-heading);
+  font-size: var(--text-small);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.contact__status-dot {
+  flex: none;
+  width: var(--space-2);
+  height: var(--space-2);
+  background-color: var(--color-ink);
+}
+
+.contact__list {
+  display: grid;
+  margin-block-start: var(--space-4);
+  padding: 0;
+  border-block-start: var(--border-brutal);
+  list-style: none;
+}
+
+.contact-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  column-gap: var(--space-3);
+  row-gap: var(--space-4);
+  padding-block: var(--space-4);
+  border-block-end: var(--border-brutal);
+}
+
+.contact-row__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--tap-min);
+  height: var(--tap-min);
+  border: var(--border-brutal);
+  background-color: var(--color-sea-light);
+  color: var(--color-ink);
+}
+
+.contact-row__icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.contact-row__body {
+  min-width: 0;
+}
+
+.contact-row__name {
+  max-width: none;
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: var(--text-h3);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-ink);
+}
+
+.contact-row__value {
+  max-width: none;
+  margin-block-start: var(--space-1);
+  font-size: var(--text-small);
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+  overflow-wrap: anywhere;
+}
+
+.contact-row__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+.contact-row__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.contact-row__btn {
+  padding-inline: var(--space-4);
+}
+
+.contact-row__btn svg {
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+
+.contact-row__feedback {
+  max-width: none;
+  margin: 0;
+  min-block-size: 1.4em;
+  font-family: var(--font-heading);
+  font-size: var(--text-small);
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--color-sea);
+}
+
+.contact-row__feedback.is-error {
+  color: var(--color-ink);
+}
+
+@media (min-width: 640px) {
+  .contact__panel {
+    margin-block-start: var(--space-12);
+    padding: var(--space-6);
+  }
+
+  .contact__list {
+    margin-block-start: var(--space-6);
+  }
+
+  .contact-row {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: var(--space-4);
+    padding-block: var(--space-6);
+  }
+
+  .contact-row__icon {
+    width: calc(var(--tap-min) + var(--space-1));
+    height: calc(var(--tap-min) + var(--space-1));
+  }
+
+  .contact-row__actions {
+    grid-column: auto;
+    align-items: flex-end;
+  }
+
+  .contact-row__feedback {
+    text-align: end;
+  }
+}
+
+@media (min-width: 1024px) {
+  .contact__panel {
+    padding: var(--space-8);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-row__btn:active {
+    transform: none;
+  }
+}

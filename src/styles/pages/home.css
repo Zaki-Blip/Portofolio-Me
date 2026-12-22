@@ -1,0 +1,4 @@
+﻿/* Bundel CSS beranda: global + hero + section ringkas beranda. */
+@import "../base.css";
+@import "../components/hero.css";
+@import "../components/home.css";

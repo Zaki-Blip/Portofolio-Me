@@ -1,0 +1,3 @@
+/* Bundel CSS halaman Kontak: global + komponen Kontak. */
+@import "../base.css";
+@import "../components/contact.css";

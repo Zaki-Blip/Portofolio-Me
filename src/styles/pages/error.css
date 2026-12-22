@@ -1,0 +1,3 @@
+﻿/* Bundel CSS halaman 404: global + komponen error. */
+@import "../base.css";
+@import "../components/error.css";

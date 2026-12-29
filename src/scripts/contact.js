@@ -5,7 +5,7 @@
  * Email dibaca dari data-copy-value tombol (sama dengan tampilan dan tautan
  * mailto di contact.html). Tombol salin dan region umpan balik berawal hidden
  * di HTML lalu ditampilkan di sini, sehingga tanpa JS halaman tetap berfungsi
- * penuh lewat tautan WhatsApp, mailto, LinkedIn, dan GitHub.
+ * penuh lewat tautan mailto, LinkedIn, dan GitHub.
  */
 
 const FEEDBACK_MS = 2200;

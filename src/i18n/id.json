@@ -9,7 +9,7 @@
     "langToEn": "Ganti ke bahasa Inggris",
     "langToId": "Ganti ke bahasa Indonesia",
     "ctaContact": "Hubungi Saya",
-    "ctaCv": "CV (PDF Menyusul)",
+    "ctaCv": "Unduh CV (PDF)",
     "homeLabel": "Portofolio Jeki, kembali ke beranda",
     "socialsLabel": "Media sosial"
   },
@@ -29,111 +29,378 @@
   "pages": {
     "home": {
       "title": "Portofolio Jeki",
-      "description": "Portofolio Muhammad Faiz Al Zaki (Jeki), pengembang web dan pekerja lepas.",
-      "roles": ["Muhammad Faiz Al Zaki", "Tech Enthusiast", "Pengembang Web"],
-      "rolesSr": "Muhammad Faiz Al Zaki, Tech Enthusiast, Pengembang Web",
-      "tagline": "Siswa RPL dan Tech Enthusiast — suka ngoprek web, aplikasi, dan teknologi baru",
+      "description": "Portofolio Muhammad Faiz Al Zaki (Jeki), siswa RPL SMKN 64 Jakarta & Tech Enthusiast di Jakarta Timur yang tertarik pada pengembangan web.",
+      "roles": [
+        "Muhammad Faiz Al Zaki",
+        "Tech Enthusiast",
+        "Web Development"
+      ],
+      "rolesSr": "Muhammad Faiz Al Zaki, Tech Enthusiast, Web Development",
+      "tagline": "Siswa RPL dan Tech Enthusiast dari Jakarta Timur — membangun proyek web dengan Laravel, React, dan Next.js",
       "ctaProjects": "Lihat Proyek",
       "ctaContact": "Hubungi Saya",
       "photoAlt": "Muhammad Faiz Al Zaki memakai kemeja kotak-kotak biru di depan dinding cermin berisi pajangan tangan.",
       "about": {
         "eyebrow": "Tentang",
         "title": "Siswa RPL & Tech Enthusiast",
-        "lead": "Saya Muhammad Faiz Al Zaki, biasa dipanggil Jeki. Sekarang kelas XII SMKN 64 Jakarta, jurusan Rekayasa Perangkat Lunak.",
+        "lead": "Saya Muhammad Faiz Al Zaki, biasa dipanggil Jeki. Siswa kelas XII SMKN 64 Jakarta jurusan Rekayasa Perangkat Lunak (RPL) yang tertarik pada pengembangan web dan sedang mencari kesempatan magang (PKL).",
         "cta": "Kenalan lebih dekat",
         "facts": [
-          { "label": "Status", "value": "Kelas XII · SMKN 64 Jakarta" },
-          { "label": "Minat", "value": "Eksplorasi web & teknologi" },
-          { "label": "Keseharian", "value": "Laravel, Next.js, Flutter" }
+          {
+            "label": "Status",
+            "value": "Kelas XII · SMKN 64 Jakarta"
+          },
+          {
+            "label": "Domisili",
+            "value": "Jakarta Timur"
+          },
+          {
+            "label": "Tujuan",
+            "value": "Terbuka untuk PKL & Freelance"
+          }
         ]
       },
       "work": {
         "eyebrow": "Proyek",
         "title": "Yang sudah saya bangun",
-        "lead": "Empat proyek terbaru, dari aplikasi peminjaman alat sampai situs web profil sekolah.",
+        "lead": "Lima proyek web pilihan, mulai dari KaryaKelas (live), aplikasi sertifikasi siswa, peminjaman alat, hingga situs profil sekolah.",
         "cta": "Lihat semua proyek",
         "items": [
-          { "name": "Aplikasi Peminjaman Alat", "meta": "Laravel · Filament · MySQL" },
-          { "name": "KaryaKelas", "meta": "Next.js · TypeScript · Prisma" },
-          { "name": "Web SMK", "meta": "Laravel · Bootstrap · MySQL" },
-          { "name": "Web TK", "meta": "Laravel · Bootstrap · MySQL" }
+          {
+            "name": "KaryaKelas — Website Profil Kelas",
+            "meta": "Next.js · React · TypeScript · Prisma · MySQL"
+          },
+          {
+            "name": "Student Certification Web App",
+            "meta": "Laravel · React · React Router · Tailwind CSS"
+          },
+          {
+            "name": "Aplikasi Peminjaman Alat",
+            "meta": "Laravel · Filament · MySQL"
+          },
+          {
+            "name": "Web SMK",
+            "meta": "Laravel · Bootstrap · MySQL"
+          },
+          {
+            "name": "Web TK",
+            "meta": "Laravel · Bootstrap · MySQL"
+          }
         ]
       },
       "skills": {
         "eyebrow": "Keahlian",
         "title": "Alat kerja saya",
-        "lead": "Dari basis data sampai antarmuka",
+        "lead": "Bahasa, framework, basis data, dan tools yang saya gunakan untuk membangun proyek web",
         "cta": "Lihat semua keahlian",
-        "groups": ["Backend", "Web", "Ponsel & lainnya"]
+        "groups": [
+          "Bahasa",
+          "Framework",
+          "Basis Data",
+          "Tools",
+          "Soft Skills"
+        ]
       },
       "contact": {
         "eyebrow": "Kontak",
-        "title": "Ada proyek yang ingin dikerjakan?",
-        "text": "Saya terbuka untuk pekerjaan lepas dan kesempatan belajar. Ceritakan idemu, nanti saya balas.",
+        "title": "Ada kesempatan PKL atau proyek?",
+        "text": "Saya terbuka untuk magang (PKL), proyek lepas, dan kolaborasi belajar. Ceritakan kebutuhanmu, nanti saya balas.",
         "cta": "Hubungi Saya"
       }
     },
     "about": {
       "title": "Tentang | Portofolio Jeki",
-      "description": "Tentang Muhammad Faiz Al Zaki (Jeki), siswa SMKN 64 Jakarta jurusan RPL dan seorang Tech Enthusiast yang gemar membangun aplikasi web dan mobile.",
+      "description": "Tentang Muhammad Faiz Al Zaki (Jeki), siswa RPL SMKN 64 Jakarta di Jakarta Timur, pengalaman organisasi, dan bahasa.",
       "eyebrow": "Tentang Saya",
       "heading": "Halo, saya Jeki",
-      "lead": "Saya Muhammad Faiz Al Zaki, siswa kelas XII SMKN 64 Jakarta jurusan Rekayasa Perangkat Lunak (RPL) sekaligus seorang Tech Enthusiast yang penasaran dengan cara kerja teknologi.",
-      "stack": "Teknologi yang saya pelajari dan pakai: PHP, Laravel, Filament, MySQL, Next.js, TypeScript, Prisma, JavaScript, Java, Dart, dan Flutter.",
-      "goal": "Saya senang mengeksplorasi teknologi baru dan mempraktikkannya menjadi proyek nyata, mulai dari situs web hingga aplikasi ponsel. Saya juga membuka jasa lepas untuk mendapat pengalaman proyek nyata sekaligus membangun portofolio.",
+      "lead": "Saya Muhammad Faiz Al Zaki, siswa kelas XII SMKN 64 Jakarta jurusan Rekayasa Perangkat Lunak (RPL) sekaligus seorang Tech Enthusiast dengan minat di pengembangan web.",
+      "stack": "Sudah membangun proyek web menggunakan Laravel, React, dan Next.js, termasuk situs profil kelas (KaryaKelas) dan aplikasi web sertifikasi siswa.",
+      "goal": "Saat ini saya mencari kesempatan magang (PKL) untuk memperkuat kemampuan teknis dan berkontribusi pada proyek web nyata, serta tetap terbuka untuk pekerjaan lepas.",
       "photoAlt": "Muhammad Faiz Al Zaki memakai kemeja kotak-kotak biru di depan dinding cermin berisi pajangan tangan.",
       "chipRole": "Tech Enthusiast",
       "factsTitle": "Pendidikan & Pengalaman",
       "educationTitle": "Pendidikan",
       "educationYear": "2024–Sekarang",
       "educationName": "SMKN 64 Jakarta",
-      "educationMajor": "Rekayasa Perangkat Lunak (RPL)",
+      "educationMajor": "Rekayasa Perangkat Lunak (RPL) · Jakarta Timur",
+      "languagesTitle": "Bahasa",
+      "languages": [
+        {
+          "name": "Bahasa Indonesia",
+          "level": "Native"
+        },
+        {
+          "name": "Bahasa Inggris",
+          "level": "Membaca dokumentasi teknis"
+        }
+      ],
       "experienceTitle": "Organisasi & Kegiatan",
       "experiences": [
-        { "name": "Kelas XII", "role": "Ketua Kelas" },
-        { "name": "Jurnalistik", "role": "Anggota" },
-        { "name": "Rohani Islam (Rohis)", "role": "Anggota" },
-        { "name": "Robotik", "role": "Anggota" }
+        {
+          "name": "Robotik — SMKN 64 Jakarta",
+          "role": "Anggota · 2024–2026"
+        },
+        {
+          "name": "Rohani Islam (Rohis) — SMKN 64 Jakarta",
+          "role": "Anggota · 2025–2026"
+        },
+        {
+          "name": "Jurnalistik — SMKN 64 Jakarta",
+          "role": "Anggota · 2025–2026"
+        }
       ]
     },
     "projects": {
       "title": "Proyek | Portofolio Jeki",
-      "description": "Daftar proyek Muhammad Faiz Al Zaki (Jeki): Aplikasi Peminjaman Alat, KaryaKelas, Web SMK, dan Web TK.",
+      "description": "Daftar proyek Muhammad Faiz Al Zaki (Jeki): KaryaKelas, Student Certification Web App, Aplikasi Peminjaman Alat, Web SMK, dan Web TK.",
       "eyebrow": "Proyek",
       "heading": "Yang sudah saya",
       "headingAccent": "bangun",
-      "lead": "Empat proyek utama yang sudah saya bangun. Screenshot dan tautan repositori segera menyusul.",
+      "lead": "Lima proyek web utama. Sentuh gambar untuk penjelasan singkat atau buka halaman detail",
       "exampleBadge": "Screenshot menyusul",
       "featuredBadge": "Proyek unggulan",
       "placeholderNote": "Pratinjau proyek",
       "techLabel": "Teknologi yang dipakai",
-      "demo": "Demo",
-      "code": "Kode",
+      "detailCta": "Lihat Detail",
+      "touchHint": "Sentuh / Info",
+      "touchToggleLabel": "Sentuh / Info: tampilkan atau sembunyikan penjelasan proyek",
+      "demo": "Kunjungi Situs",
+      "code": "Kode GitHub",
       "noScript": "Aktifkan JavaScript untuk melihat daftar proyek.",
       "items": {
+        "karyaKelas": {
+          "name": "KaryaKelas — Website Profil Kelas",
+          "purpose": "Website profil kelas untuk menampilkan identitas kelas, profil siswa, serta galeri foto dan video kenangan kelas.",
+          "description": "Dibangun dengan Next.js App Router, React, TypeScript, Prisma, MySQL, dan Vercel Blob. Menyediakan halaman publik untuk beranda, Memory, profil kelas, dan Tentang, panel admin dengan autentikasi Argon2id, sesi server-side, validasi input, dan rate limiting, upload foto dengan cropper 4:3, upload video dengan progress bar dan poster, lightbox foto aksesibel, serta PWA dengan halaman offline.",
+          "role": "Web Developer (Pengembangan full-stack, manajemen media, dan keamanan panel admin)",
+          "touchTitle": "Ringkasan Layar & Keamanan",
+          "touchDesc": "CRUD foto & video Memory, cropper foto 4:3, upload video dengan progress bar, autentikasi Argon2id, sesi server-side, validasi input, dan rate limiting.",
+          "previewAlt": "Halaman beranda KaryaKelas dengan judul profil kelas dalam satu tempat dan pratinjau antarmuka kelas.",
+          "screens": [
+            {
+              "title": "Beranda (Hero)",
+              "desc": "Memperkenalkan KaryaKelas sebagai website profil kelas dengan Memory terbaru dan akses cepat ke Memory dan Tentang."
+            },
+            {
+              "title": "Galeri Memory",
+              "desc": "Menampilkan foto dan video kenangan kelas dalam marquee dan grid dengan judul, tanggal, serta lightbox foto."
+            },
+            {
+              "title": "Profil Kelas",
+              "desc": "Halaman profil kelas berisi identitas kelas dan galeri profil siswa dengan overlay tautan sosial dan modal profil."
+            },
+            {
+              "title": "Tentang",
+              "desc": "Menjelaskan KaryaKelas sebagai website profil kelas yang menyimpan identitas kelas, foto dan video kenangan, serta profil siswa."
+            },
+            {
+              "title": "Alur & Peran",
+              "desc": "Bagian interaktif yang menjelaskan alur penggunaan untuk Pengunjung & Umum, Anggota Kelas, dan Guru & Pengelola."
+            }
+          ],
+          "features": [
+            "Halaman publik Beranda, Memory, Profil Kelas, dan Tentang dengan navigasi responsif.",
+            "Memory: marquee foto, grid video dengan paginasi 9 per halaman, dan pemutar video tanpa autoplay.",
+            "Lightbox foto aksesibel: tombol sebelumnya/berikutnya, tombol panah, Escape, focus trap, dan fokus kembali ke pemicu.",
+            "Panel admin Memory untuk CRUD foto/video dengan cropper 4:3, unggah video berprogres, poster 1280×720, dan verifikasi magic byte.",
+            "Keamanan & performa: login Argon2id, sesi opak server-side, rate limiting, cache berbasis tag, PWA, dan halaman offline."
+          ]
+        },
+        "lembagaSertifikasi": {
+          "name": "Student Certification Web App",
+          "purpose": "Antarmuka single-page untuk program sertifikasi siswa dengan dashboard admin dan peserta.",
+          "description": "Dibangun dengan Laravel, React, React Router, Tailwind CSS, dan Vite. Menyediakan manajemen peserta dan skema sertifikasi (pencarian, filter, sortir, paginasi, ekspor CSV) serta pelacakan status verifikasi dan pratinjau sertifikat digital (demo front-end berbasis browser storage).",
+          "role": "Web Developer (Antarmuka SPA React, manajemen data peserta, dan pratinjau sertifikat)",
+          "touchTitle": "Fitur Utama",
+          "touchDesc": "Dashboard admin & peserta, pencarian/filter/sortir/paginasi, ekspor CSV, pelacakan status verifikasi, dan pratinjau sertifikat digital.",
+          "previewAlt": "Halaman utama Student Certification Web App dengan alur sertifikasi dan katalog skema.",
+          "screens": [
+            {
+              "title": "Beranda (Landing Page)",
+              "desc": "Hero, alur sertifikasi kompetensi siswa, katalog skema dengan modal detail, tanya jawab, dan ajakan mendaftar."
+            },
+            {
+              "title": "Masuk & Daftar",
+              "desc": "Halaman login dan registrasi akun di browser, lengkap dengan tombol akses cepat sebagai Admin atau Peserta."
+            },
+            {
+              "title": "Ringkasan Admin",
+              "desc": "Menampilkan statistik peserta, grafik tren pendaftaran, sebaran skema sertifikasi, dan aktivitas terbaru."
+            },
+            {
+              "title": "Ringkasan Peserta",
+              "desc": "Memantau status verifikasi, linimasa proses, kelengkapan data diri, serta pratinjau sertifikat digital."
+            },
+            {
+              "title": "Kelola Peserta (Admin)",
+              "desc": "Tambah, edit, hapus, cari, filter skema/status, urutkan, paginasi, drawer detail peserta, dan ekspor data ke CSV."
+            },
+            {
+              "title": "Kelola Skema (Admin)",
+              "desc": "Tambah, edit, dan hapus skema sertifikasi (terproteksi jika masih dipakai peserta), filter kategori, dan modal detail."
+            }
+          ],
+          "features": [
+            "Landing dengan alur sertifikasi, katalog skema bermodal detail, tanya jawab, dan ajakan mendaftar.",
+            "Masuk & daftar akun di browser dengan tombol akses cepat sebagai Admin atau Peserta.",
+            "Ringkasan admin: statistik peserta, grafik tren pendaftaran, sebaran skema, dan aktivitas terbaru.",
+            "Kelola peserta: tambah, edit, hapus, cari, filter skema/status, urutkan, paginasi, drawer detail, dan ekspor CSV.",
+            "Ringkasan peserta: status verifikasi, linimasa proses, kelengkapan data diri, dan pratinjau sertifikat digital."
+          ]
+        },
         "aplikasiPeminjaman": {
           "name": "Aplikasi Peminjaman Alat",
           "purpose": "Mengelola peminjaman, pengembalian, dan stok alat praktik sekolah secara terpusat.",
-          "description": "Dibangun dengan Laravel, Filament, dan MySQL. Mencakup panel admin, pencatatan riwayat peminjam, dan status ketersediaan barang.",
-          "previewAlt": "Pratinjau Aplikasi Peminjaman Alat. Screenshot asli segera menyusul."
-        },
-        "karyaKelas": {
-          "name": "KaryaKelas",
-          "purpose": "Wadah digital untuk menampilkan dan mendokumentasikan karya proyek siswa kelas.",
-          "description": "Dibangun dengan Next.js, TypeScript, dan Prisma. Menyediakan daftar karya terstruktur dengan skema basis data relasional.",
-          "previewAlt": "Pratinjau KaryaKelas. Screenshot asli segera menyusul."
+          "description": "Dibangun dengan Laravel 12, Filament 4.12, Livewire, Filament Shield, MySQL, dan Spatie Activitylog. Panel admin bertema gelap bergaya Linear mencakup alur pengajuan hingga pengembalian (dipesan, dipinjam, verifikasi, dikembalikan, dibatalkan), pencatatan kondisi alat dan denda kerusakan, manajemen aset dan kategori, data akademik, peran serta hak akses, dan log aktivitas.",
+          "role": "Full-stack Developer (Perancangan database, panel admin Filament/Livewire, peran & hak akses, dan alur peminjaman)",
+          "touchTitle": "Ringkasan Layar & Fitur",
+          "touchDesc": "Dashboard operasional dengan 6 KPI dan grafik tren 7 hari, alur peminjaman hingga pengembalian beserta denda, manajemen aset, peran Filament Shield, dan log aktivitas.",
+          "previewAlt": "Tampilan Dashboard Super Admin Aplikasi Peminjaman Alat dengan statistik stok dan aksi cepat.",
+          "screens": [
+            {
+              "title": "Dashboard Super Admin",
+              "desc": "Menampilkan ringkasan 6 KPI utama (Total Alat, Tersedia, Sedang Dipinjam, Menunggu Persetujuan, Terlambat, Total Denda) beserta tombol aksi cepat."
+            },
+            {
+              "title": "Daftar & Kondisi Aset",
+              "desc": "Tabel manajemen inventaris alat lengkap dengan foto, kode aset, serta rincian stok Baik, Rusak, Dipinjam, Hilang, dan Tersedia."
+            },
+            {
+              "title": "Detail Permintaan & Linimasa",
+              "desc": "Halaman tiket peminjaman yang menampilkan informasi peminjam, barang yang dipinjam, catatan, dan linimasa waktu pengajuan hingga jatuh tempo."
+            },
+            {
+              "title": "Analitik Tren & Status",
+              "desc": "Visualisasi grafik garis tren peminjaman 7 hari terakhir dan diagram donat komposisi status untuk memantau aktivitas harian."
+            },
+            {
+              "title": "Dashboard Peminjam",
+              "desc": "Tampilan mode gelap khusus siswa/peminjam dengan navigasi ringkas, tombol ajukan peminjaman, dan kartu status peminjaman pribadi."
+            },
+            {
+              "title": "Halaman Masuk",
+              "desc": "Form login panel admin dengan email, kata sandi, opsi ingat saya, dan validasi akun."
+            },
+            {
+              "title": "Peran & Hak Akses",
+              "desc": "Daftar peran Student, Super Admin, dan Staff dengan jumlah permission yang dikelola lewat Filament Shield."
+            },
+            {
+              "title": "Pengembalian & Denda",
+              "desc": "Detail pengembalian alat berisi data transaksi, kondisi barang, dan rincian denda seperti kehilangan atau kerusakan."
+            },
+            {
+              "title": "Form Pengajuan Peminjaman",
+              "desc": "Form pembuatan tiket peminjaman: peminjam, aset, jatuh tempo, dan catatan tambahan."
+            },
+            {
+              "title": "Kelola Pengguna (CRUD)",
+              "desc": "Form tambah pengguna baru dengan nama, email, peran, verifikasi email, dan kata sandi."
+            }
+          ],
+          "features": [
+            "Dashboard operasional: 6 kartu KPI, grafik tren peminjaman 7 hari, komposisi status, daftar terbaru, perlu tindakan, dan stok menipis.",
+            "Alur peminjaman lengkap: dipesan, dipinjam, verifikasi, dikembalikan, atau dibatalkan, dengan filter status dan keterlambatan.",
+            "Pengembalian alat: pencatatan kondisi baik/rusak, denda kerusakan, dan persetujuan pengembalian.",
+            "Manajemen aset & akademik: stok baik/rusak/dipinjam/hilang, foto, harga, tahun pengadaan, siswa, kelas, dan jurusan.",
+            "Pengguna & keamanan: peran super_admin, staff, student, dan panel_user lewat Filament Shield, plus log aktivitas."
+          ]
         },
         "webSmk": {
           "name": "Web SMK",
-          "purpose": "Menyajikan profil sekolah, informasi jurusan, dan pengumuman kegiatan SMK.",
-          "description": "Dibangun dengan Laravel, Bootstrap, dan MySQL. Mengelola halaman profil publik serta panel admin untuk pembaruan konten.",
-          "previewAlt": "Pratinjau Web SMK. Screenshot asli segera menyusul."
+          "purpose": "Menyajikan profil sekolah, informasi jurusan, berita, dan panduan SPMB SMK Negeri 1 Sukamaju.",
+          "description": "Dibangun dengan Laravel 13, MySQL 8, dan Bootstrap 5.3 tanpa proses build. Halaman publik mencakup profil sekolah, jurusan, guru & staf, berita berjadwal, galeri dengan lightbox, dan SPMB; dashboard admin mengelola seluruh konten, identitas situs, dan metadata SEO.",
+          "role": "Web Developer (Halaman publik, dashboard admin Laravel, dan pengelolaan konten sekolah)",
+          "touchTitle": "Ringkasan Layar & Fitur",
+          "touchDesc": "Profil sekolah, jurusan, berita berjadwal, galeri lightbox, SPMB, dan dashboard admin untuk mengelola seluruh konten tanpa menyentuh kode.",
+          "previewAlt": "Beranda Web SMK Negeri 1 Sukamaju dengan ilustrasi gedung sekolah dan tombol informasi SPMB.",
+          "screens": [
+            {
+              "title": "Beranda Profil Sekolah",
+              "desc": "Halaman depan dengan identitas SMK Negeri 1 Sukamaju, lencana akreditasi A, jumlah siswa aktif, dan tautan cepat ke informasi SPMB."
+            },
+            {
+              "title": "Informasi & Kuota SPMB",
+              "desc": "Tabel lengkap jalur penerimaan murid baru (Zonasi, Prestasi, Afirmasi, Perpindahan Orang Tua) beserta kuota dan kontak panitia."
+            },
+            {
+              "title": "Detail Berita Pengumuman",
+              "desc": "Halaman artikel pengumuman resmi pembukaan SPMB dengan banner grafis dan ringkasan informasi."
+            },
+            {
+              "title": "Daftar Kompetensi Keahlian",
+              "desc": "Grid 2 kolom program keahlian (RPL, TJKT, dan lainnya) lengkap dengan ringkasan jurusan dan tombol detail."
+            },
+            {
+              "title": "Halaman Profil & Sejarah",
+              "desc": "Menampilkan sejarah berdiri, visi, misi, deskripsi sekolah, serta identitas resmi sekolah secara terstruktur."
+            },
+            {
+              "title": "Dasbor Admin",
+              "desc": "Ringkasan jumlah konten (jurusan, guru & staf, prestasi, berita), status SPMB, akses cepat, dan tabel berita terbaru."
+            },
+            {
+              "title": "Masuk Admin",
+              "desc": "Halaman login dashboard admin dengan validasi, pembatasan percobaan, dan sesi yang diregenerasi."
+            },
+            {
+              "title": "Kelola Berita (Admin)",
+              "desc": "Daftar berita di dashboard admin dengan pencarian, paginasi, status draf/terbit, dan jadwal terbit."
+            }
+          ],
+          "features": [
+            "Halaman publik lengkap: beranda, profil sekolah, jurusan, guru & staf, ekstrakurikuler, prestasi, fasilitas, galeri, berita, dan kontak.",
+            "SPMB: tahun ajaran, jalur & kuota, persyaratan, alur, jadwal, tautan pendaftaran, kontak panitia, dan FAQ khusus.",
+            "Dashboard admin untuk CRUD jurusan, guru, ekstrakurikuler, prestasi, fasilitas, galeri, berita, testimoni, FAQ, dan struktur organisasi.",
+            "Pengaturan profil sekolah, identitas situs, kontak, media sosial, informasi SPMB, dan metadata SEO.",
+            "Keamanan & SEO: validasi server-side, unggah gambar JPG/PNG/WebP maks. 2 MB yang diperkecil otomatis, CSRF, middleware admin, sitemap XML, dan robots.txt dinamis."
+          ]
         },
         "webTk": {
           "name": "Web TK",
-          "purpose": "Memberikan informasi profil, jadwal kegiatan, dan pendaftaran untuk orang tua murid TK.",
-          "description": "Dibangun dengan Laravel, Bootstrap, dan MySQL dengan tata letak sederhana agar mudah diakses lewat ponsel.",
-          "previewAlt": "Pratinjau Web TK. Screenshot asli segera menyusul."
+          "purpose": "Memberikan informasi profil, program belajar, dan pendaftaran PPDB TK Tunas Ceria untuk orang tua.",
+          "description": "Dibangun dengan Laravel 13, MySQL 8, dan Bootstrap 5.3 tanpa proses build. Halaman publik mencakup profil, program, fasilitas, galeri dengan lightbox, berita, informasi PPDB, dan kontak, sedangkan dashboard admin mengelola seluruh konten, pengaturan situs, dan akun.",
+          "role": "Web Developer (Tata letak ramah orang tua, dashboard admin Laravel, dan pengelolaan konten sekolah)",
+          "touchTitle": "Ringkasan Layar & Fitur",
+          "touchDesc": "Beranda, profil, program, fasilitas, galeri lightbox, berita, PPDB, dan dashboard admin dengan CRUD konten, pengaturan situs, dan keamanan dasar.",
+          "previewAlt": "Beranda Web TK Tunas Ceria dengan ilustrasi pensil pastel dan tombol informasi PPDB.",
+          "screens": [
+            {
+              "title": "Beranda TK Tunas Ceria",
+              "desc": "Halaman pembuka yang memuat jam operasional, lokasi, nomor telepon sekolah, dan akses cepat ke profil serta PPDB."
+            },
+            {
+              "title": "Profil Sejarah & Visi",
+              "desc": "Menyajikan latar belakang pendirian sekolah dan visi pendidikan anak usia dini dalam dua kartu sejajar."
+            },
+            {
+              "title": "Program Pembelajaran Anak",
+              "desc": "Tiga kartu program utama: Pembelajaran Dasar, Kreativitas & Seni, serta Pengembangan Sosial dan Emosional."
+            },
+            {
+              "title": "Informasi & Syarat PPDB",
+              "desc": "Menampilkan jadwal gelombang pendaftaran beserta daftar 5 poin persyaratan dokumen pendaftaran untuk orang tua."
+            },
+            {
+              "title": "Berita Pojok Buku",
+              "desc": "Halaman detail kegiatan literasi membaca bersama di pojok buku dengan ilustrasi ramah anak."
+            },
+            {
+              "title": "Galeri Kegiatan",
+              "desc": "Galeri foto kegiatan sekolah dengan kartu bergambar dan lightbox."
+            },
+            {
+              "title": "Masuk Admin",
+              "desc": "Halaman login dashboard admin dengan validasi dan pembatasan percobaan."
+            }
+          ],
+          "features": [
+            "Halaman publik: beranda, profil, program, fasilitas, galeri dengan lightbox, berita + detail, informasi PPDB, dan kontak.",
+            "Dashboard admin: ringkasan statistik dan CRUD program, fasilitas, galeri, berita, profil sekolah, serta pengaturan situs.",
+            "Informasi PPDB dan pengaturan situs dikelola dari panel admin tanpa menyentuh kode.",
+            "Keamanan: middleware admin, CSRF, validasi server-side, throttling login 5 percobaan/menit, dan sesi yang diregenerasi saat login.",
+            "Unggah gambar JPG/PNG/WebP maks. 2 MB yang diperkecil otomatis (GD), sitemap.xml dan robots.txt dinamis, Open Graph, serta halaman 404 ramah."
+          ]
         }
       },
       "tech": {
@@ -141,36 +408,58 @@
         "laravel": "Laravel",
         "filament": "Filament",
         "mysql": "MySQL",
+        "sql": "SQL",
+        "react": "React",
+        "reactrouter": "React Router",
         "nextjs": "Next.js",
         "typescript": "TypeScript",
+        "tailwind": "Tailwind CSS",
+        "vite": "Vite",
+        "vercel": "Vercel Blob",
         "prisma": "Prisma",
         "javascript": "JavaScript",
         "html": "HTML",
         "css": "CSS",
-        "bootstrap": "Bootstrap",
-        "dart": "Dart",
-        "flutter": "Flutter",
-        "java": "Java"
+        "bootstrap": "Bootstrap"
       }
+    },
+    "projectDetail": {
+      "title": "Detail Proyek | Portofolio Jeki",
+      "description": "Detail proyek, fitur utama, teknologi, dan galeri layar interaktif dari portofolio Muhammad Faiz Al Zaki (Jeki).",
+      "back": "Kembali ke semua proyek",
+      "eyebrow": "Detail Proyek",
+      "roleLabel": "Peran & Cakupan",
+      "screensTitle": "Tampilan & Penjelasan Layar",
+      "screensLead": "Arahkan kursor atau sentuh setiap gambar untuk membaca penjelasan fitur di layar tersebut",
+      "highlightsTitle": "Ringkasan Fitur Utama",
+      "featuresTitle": "Fitur Utama"
     },
     "skills": {
       "title": "Keahlian | Portofolio Jeki",
-      "description": "Teknologi yang dipakai Muhammad Faiz Al Zaki (Jeki): PHP, Laravel, Filament, MySQL, Prisma, Next.js, TypeScript, JavaScript, HTML, CSS, Bootstrap, Dart, Flutter, dan Java.",
+      "description": "Keahlian Muhammad Faiz Al Zaki (Jeki): JavaScript, TypeScript, PHP, SQL, HTML, CSS, Laravel, React, Next.js, Tailwind CSS, Bootstrap, Filament, MySQL, Prisma ORM, Git & GitHub, Vercel, VS Code, Laragon, Postman.",
       "eyebrow": "Keahlian",
       "heading": "Alat kerja saya",
-      "lead": "Teknologi yang saya pakai untuk membangun aplikasi web dan ponsel, dari mengolah data sampai menyusun tampilan.",
+      "lead": "Bahasa, framework, basis data, tools, dan soft skills yang saya gunakan dalam membangun proyek web.",
       "groups": {
-        "backend": {
-          "title": "Backend",
-          "text": "Mengolah data, aturan bisnis, dan halaman admin. Dipakai di aplikasi peminjaman alat dan situs web sekolah."
+        "languages": {
+          "title": "Bahasa Pemrograman",
+          "text": "Dasar penulisan logika aplikasi web, kueri data, dan struktur halaman."
         },
-        "web": {
-          "title": "Web",
-          "text": "Menyusun halaman, interaksi di peramban, dan tampilan yang tetap rapi di layar kecil."
+        "frameworks": {
+          "title": "Framework & Library",
+          "text": "Membangun antarmuka interaktif, panel admin, dan aplikasi web modern."
         },
-        "mobile": {
-          "title": "Ponsel & lainnya",
-          "text": "Membuat aplikasi ponsel dengan Flutter dan Dart, serta Java sebagai bahasa lain yang sedang saya pelajari."
+        "database": {
+          "title": "Basis Data & ORM",
+          "text": "Merancang skema relasional dan mengelola penyimpanan data aplikasi."
+        },
+        "tools": {
+          "title": "Tools & Deployment",
+          "text": "Alat pendukung pengembangan harian, pengujian API, version control, dan rilis."
+        },
+        "soft": {
+          "title": "Soft Skills",
+          "text": "Cara kerja yang saya bawa saat belajar dan berkolaborasi dalam tim."
         }
       }
     },
@@ -217,11 +506,12 @@
     },
     "contact": {
       "title": "Kontak | Portofolio Jeki",
-      "description": "Hubungi Muhammad Faiz Al Zaki (Jeki) lewat WhatsApp, email, LinkedIn, atau GitHub. Terbuka untuk freelance.",
+      "description": "Hubungi Muhammad Faiz Al Zaki (Jeki) lewat WhatsApp, email, LinkedIn, atau GitHub. Terbuka untuk PKL dan freelance.",
       "eyebrow": "Kontak",
       "heading": "Mari bicara",
-      "lead": "Punya proyek, tawaran kerja, atau sekadar ingin bertanya? Pilih cara yang paling nyaman.",
-      "status": "Terbuka untuk freelance",
+      "lead": "Ada tawaran magang (PKL), proyek web, atau sekadar ingin bertanya? Pilih cara yang paling nyaman.",
+      "status": "Terbuka untuk PKL & freelance",
+      "locationNote": "Jakarta Timur, Indonesia",
       "whatsappName": "WhatsApp",
       "whatsappValue": "+62 851-7524-3654",
       "whatsappCta": "Chat WhatsApp",

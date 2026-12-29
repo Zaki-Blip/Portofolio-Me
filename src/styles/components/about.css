@@ -141,6 +141,10 @@
   color: var(--color-sea);
 }
 
+.about-facts__group-title--spaced {
+  margin-block-start: var(--space-8);
+}
+
 .about-facts__card {
   padding: var(--space-6);
   border: var(--border-brutal);
@@ -175,6 +179,10 @@
   color: var(--color-text-muted);
 }
 
+.about-facts__card + .about-facts__card {
+  margin-block-start: var(--space-4);
+}
+
 .about-facts__list {
   margin: 0;
   padding: 0;
@@ -199,6 +207,11 @@
 
 .about-facts__row .about-facts__name {
   font-size: var(--text-body);
+}
+
+.about-facts__row-text {
+  display: grid;
+  gap: 2px;
 }
 
 .about-facts__role {

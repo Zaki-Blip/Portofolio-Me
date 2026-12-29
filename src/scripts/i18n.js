@@ -88,5 +88,6 @@ export function initI18n() {
     lang = lang === "id" ? "en" : "id";
     storeLang(lang);
     translate(lang);
+    window.dispatchEvent(new CustomEvent("i18n:updated", { detail: { lang } }));
   });
 }

@@ -14,6 +14,7 @@ export default defineConfig({
     main: page("index"),
     about: page("about"),
     projects: page("projects"),
+    project: page("project"),
     skills: page("skills"),
     gallery: page("gallery"),
     contact: page("contact"),

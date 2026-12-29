@@ -1,8 +1,45 @@
 import { initI18n } from "./i18n.js";
 import { initProjects } from "./projects.js";
+import { initProjectDetail } from "./project-detail.js";
 import { initGallery } from "./gallery.js";
 import { initContact } from "./contact.js";
 import { initEffects } from "./effects.js";
+
+/**
+ * GSAP + ScrollTrigger + Lenis + Motion berat (±85 KB gzip). Modul animasi
+ * dimuat sebagai chunk terpisah setelah konten utama dirender supaya LCP,
+ * FCP, dan anggaran JS halaman awal tidak menunggu library animasi.
+ */
+let motionModule = null;
+
+function nativeScrollTo(target) {
+  const behavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  if (typeof target === "number") {
+    window.scrollTo({ top: target, behavior });
+  } else {
+    target.scrollIntoView({ behavior, block: "start" });
+  }
+}
+
+function scrollToTarget(target) {
+  if (motionModule) {
+    motionModule.then((mod) => (mod ? mod.scrollToTarget(target) : nativeScrollTo(target)));
+    return;
+  }
+  nativeScrollTo(target);
+}
+
+function initMotion() {
+  motionModule = import("./motion-effects.js")
+    .then((mod) => {
+      mod.initMotionEffects();
+      return mod;
+    })
+    .catch(() => {
+      motionModule = null;
+      return null;
+    });
+}
 
 /**
  * Sidebar HP memakai <dialog> native: fokus terkunci, Escape, latar inert,
@@ -230,10 +267,7 @@ function initHomeNav() {
       if (!plainClick(event)) return;
       event.preventDefault();
       closeSidebar(link);
-      target.scrollIntoView({
-        behavior: reduceMotion.matches ? "auto" : "smooth",
-        block: "start",
-      });
+      scrollToTarget(target);
       history.replaceState(null, "", `#${target.id}`);
 
       const heading = target.querySelector("h1, h2");
@@ -250,7 +284,7 @@ function initHomeNav() {
       if (!plainClick(event)) return;
       event.preventDefault();
       closeSidebar(link);
-      window.scrollTo({ top: 0, behavior: reduceMotion.matches ? "auto" : "smooth" });
+      scrollToTarget(0);
       history.replaceState(null, "", window.location.pathname);
     });
   }
@@ -299,7 +333,12 @@ function initHomeNav() {
  * JS mati atau pengunjung memilih mengurangi gerak.
  */
 function initReveal() {
-  const items = [...document.querySelectorAll("[data-reveal]")];
+  const items = [...document.querySelectorAll("[data-reveal]")].filter(
+    (item) =>
+      !item.matches(
+        ".project-card, .screen-card, .about-facts__card, .about-facts__list, .skills-groups, .contact__panel, .home-contact, .home-work",
+      ),
+  );
   if (!items.length) return;
   if (!("IntersectionObserver" in window)) return;
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -342,6 +381,7 @@ function initYear() {
 // Projects, Galeri, dan Kontak disiapkan lebih dulu supaya teksnya ikut
 // diterjemahkan initI18n() dan kartu/slide ikut terdaftar sebagai target reveal.
 initProjects();
+initProjectDetail();
 initGallery();
 initContact();
 initI18n();
@@ -351,4 +391,5 @@ initHero();
 initHomeNav();
 initReveal();
 initEffects();
+initMotion();
 initYear();

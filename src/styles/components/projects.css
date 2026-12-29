@@ -108,6 +108,92 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: top center;
+  transition: transform var(--dur-base) var(--ease-out);
+}
+
+.project-card__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  background-color: rgba(11, 11, 11, 0.9);
+  color: var(--color-white);
+  opacity: 0;
+  translate: 0 12px;
+  pointer-events: none;
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    translate var(--dur-base) var(--ease-out);
+}
+
+.project-card__overlay-title {
+  max-width: none;
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: var(--text-body);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-aqua);
+}
+
+.project-card__overlay-text {
+  max-width: 44ch;
+  margin: 0;
+  font-size: var(--text-small);
+  line-height: 1.5;
+  color: var(--color-cream);
+}
+
+.project-card__touch-btn {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: var(--space-3);
+  background: transparent;
+}
+
+.project-card__touch-hint {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-3);
+  border: var(--border-brutal);
+  background-color: var(--color-white);
+  color: var(--color-ink);
+  font-family: var(--font-heading);
+  font-size: var(--text-small);
+  font-weight: 600;
+  line-height: 1.3;
+  box-shadow: 2px 2px 0 var(--color-ink);
+}
+
+.project-card__media.is-open .project-card__overlay,
+.project-card__media:focus-within .project-card__overlay {
+  opacity: 1;
+  translate: 0 0;
+  pointer-events: auto;
+}
+
+.project-card__media.is-open .project-card__touch-hint {
+  background-color: var(--color-aqua);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .project-card__media:hover .project-card__overlay {
+    opacity: 1;
+    translate: 0 0;
+  }
+
+  .project-card__media:hover .project-card__image {
+    transform: scale(1.03);
+  }
 }
 
 .project-card__shot {
@@ -340,5 +426,26 @@
 
   .project-card--featured .project-card__techs {
     margin-block-start: 0;
+  }
+}
+
+/* Kedalaman kartu: media dan isi bergerak berlawanan arah tipis saat tilt. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .project-card[data-tilt-card] .project-card__media {
+    transform: translate3d(calc(var(--tilt-pan-x) * 0.35), calc(var(--tilt-pan-y) * 0.35), 18px);
+    transition: transform var(--dur-fast) var(--ease-out);
+  }
+
+  .project-card[data-tilt-card] .project-card__body {
+    transform: translate3d(calc(var(--tilt-pan-x) * -0.16), calc(var(--tilt-pan-y) * -0.16), 7px);
+    transition: transform var(--dur-fast) var(--ease-out);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card[data-tilt-card] .project-card__media,
+  .project-card[data-tilt-card] .project-card__body {
+    transform: none;
+    transition: none;
   }
 }

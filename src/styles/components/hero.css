@@ -93,6 +93,11 @@
 }
 
 .hero__media {
+  --hero-rx: 0deg;
+  --hero-ry: 0deg;
+  --hero-mx: 0px;
+  --hero-my: 0px;
+  --hero-scroll: 0px;
   position: relative;
   width: 100%;
   max-width: 420px;
@@ -102,6 +107,7 @@
 .hero__media::before {
   content: "";
   position: absolute;
+  z-index: 0;
   inset: var(--space-4) calc(var(--space-4) * -1) calc(var(--space-4) * -1) var(--space-4);
   border: var(--border-brutal-lg);
   background-color: var(--color-aqua);
@@ -109,12 +115,61 @@
 
 .hero__photo {
   position: relative;
+  z-index: 1;
   width: 100%;
   height: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
   border: var(--border-brutal-lg);
   background-color: var(--color-white);
+}
+
+.hero__object {
+  position: absolute;
+  z-index: 2;
+  left: calc(var(--space-4) * -1);
+  bottom: calc(var(--space-6) * -1);
+  width: clamp(96px, 30vw, 128px);
+  height: auto;
+  overflow: visible;
+  pointer-events: none;
+  filter: drop-shadow(5px 5px 0 var(--color-ink));
+}
+
+.hero__3d {
+  display: none;
+  position: absolute;
+  z-index: 2;
+  left: calc(var(--space-4) * -1);
+  bottom: calc(var(--space-6) * -1);
+  width: clamp(152px, 32vw, 200px);
+  aspect-ratio: 1 / 1;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.hero__3d canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hero__iso-cube polygon {
+  stroke: var(--color-ink);
+  stroke-width: 4;
+  stroke-linejoin: round;
+}
+
+.hero__iso-top {
+  fill: var(--color-aqua);
+}
+
+.hero__iso-left {
+  fill: var(--color-sea);
+}
+
+.hero__iso-right {
+  fill: var(--color-sea-deep);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -175,6 +230,69 @@
     translate: none;
     transition: none;
   }
+
+  .hero__media,
+  .hero__media::before,
+  .hero__photo,
+  .hero__object,
+  .hero__3d {
+    transform: none;
+    transition: none;
+    will-change: auto;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .hero__media {
+    transform: perspective(1100px) rotateX(var(--hero-rx, 0deg)) rotateY(var(--hero-ry, 0deg));
+    transform-style: preserve-3d;
+    transition: transform var(--dur-base) var(--ease-out);
+    will-change: transform;
+  }
+
+  .hero__media.is-depth-active {
+    transition-duration: var(--dur-fast);
+  }
+
+  .hero__media::before,
+  .hero__photo,
+  .hero__object,
+  .hero__3d {
+    transition: transform var(--dur-base) var(--ease-out);
+    will-change: transform;
+  }
+
+  .hero__media.is-depth-active::before,
+  .hero__media.is-depth-active .hero__photo,
+  .hero__media.is-depth-active .hero__object,
+  .hero__media.is-depth-active .hero__3d {
+    transition-duration: var(--dur-fast);
+  }
+
+  .hero__media::before {
+    transform: translate3d(
+      calc(var(--hero-mx) * -0.45),
+      calc(var(--hero-my) * -0.3 + var(--hero-scroll) * -0.35),
+      -16px
+    );
+  }
+
+  .hero__photo {
+    transform: translate3d(
+      var(--hero-mx),
+      calc(var(--hero-my) + var(--hero-scroll)),
+      18px
+    );
+  }
+
+  .hero__object,
+  .hero__3d {
+    transform: translate3d(
+      calc(var(--hero-mx) * 1.15),
+      calc(var(--hero-my) * 1.1 + var(--hero-scroll) * 1.25),
+      42px
+    );
+  }
 }
 
 @media (min-width: 640px) {
@@ -192,5 +310,23 @@
   .hero__media {
     max-width: none;
     justify-self: end;
+  }
+}
+
+/* Tahap 2: kanvas WebGL hanya tampil setelah JS memasangnya (kelas has-webgl).
+   Di luar kondisi ini objek SVG isometrik tetap menjadi tampilan. */
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .hero__3d {
+    display: block;
+  }
+
+  .hero__media.has-webgl .hero__3d {
+    opacity: 1;
+    filter: drop-shadow(5px 5px 0 var(--color-ink));
+  }
+
+  .hero__media.has-webgl .hero__object {
+    opacity: 0;
+    visibility: hidden;
   }
 }

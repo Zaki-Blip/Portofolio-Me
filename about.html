@@ -5,7 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f4f1ea" />
     <title>Tentang | Portofolio Jeki</title>
-    <meta name="description" content="Tentang Muhammad Faiz Al Zaki (Jeki), siswa SMKN 64 Jakarta jurusan RPL dan seorang Tech Enthusiast yang gemar membangun aplikasi web dan mobile." data-i18n-content="pages.about.description" />
+    <meta name="description" content="Tentang Muhammad Faiz Al Zaki (Jeki), siswa RPL SMKN 64 Jakarta di Jakarta Timur, pengalaman organisasi, dan bahasa." data-i18n-content="pages.about.description" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Tentang | Portofolio Jeki" />
+    <meta property="og:description" content="Profil, pendidikan, organisasi, dan bahasa Muhammad Faiz Al Zaki (Jeki)." />
+    <meta name="twitter:card" content="summary" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="preload" href="/src/assets/fonts/sora-variable-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/src/assets/fonts/inter-variable-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -99,11 +103,11 @@
         <div class="about__copy">
           <p class="about__eyebrow" data-i18n="pages.about.eyebrow">Tentang Saya</p>
           <h1 class="about__title" id="about-title" data-i18n="pages.about.heading">Halo, saya Jeki</h1>
-          <p class="about__lead" data-i18n="pages.about.lead">Saya Muhammad Faiz Al Zaki, siswa kelas XII SMKN 64 Jakarta jurusan Rekayasa Perangkat Lunak (RPL) sekaligus seorang Tech Enthusiast yang penasaran dengan cara kerja teknologi.</p>
-          <p class="about__text" data-i18n="pages.about.stack">Teknologi yang saya pelajari dan pakai: PHP, Laravel, Filament, MySQL, Next.js, TypeScript, Prisma, JavaScript, Java, Dart, dan Flutter.</p>
-          <p class="about__text" data-i18n="pages.about.goal">Saya senang mengeksplorasi teknologi baru dan mempraktikkannya menjadi proyek nyata, mulai dari situs web hingga aplikasi ponsel. Saya juga membuka jasa lepas untuk mendapat pengalaman proyek nyata sekaligus membangun portofolio.</p>
+          <p class="about__lead" data-i18n="pages.about.lead">Saya Muhammad Faiz Al Zaki, siswa kelas XII SMKN 64 Jakarta jurusan Rekayasa Perangkat Lunak (RPL) sekaligus seorang Tech Enthusiast dengan minat di pengembangan web.</p>
+          <p class="about__text" data-i18n="pages.about.stack">Sudah membangun proyek web menggunakan Laravel, React, dan Next.js, termasuk situs profil kelas (KaryaKelas) dan aplikasi web sertifikasi siswa.</p>
+          <p class="about__text" data-i18n="pages.about.goal">Saat ini saya mencari kesempatan magang (PKL) untuk memperkuat kemampuan teknis dan berkontribusi pada proyek web nyata, serta tetap terbuka untuk pekerjaan lepas.</p>
           <div class="about__actions">
-            <button class="btn btn--secondary" type="button" aria-disabled="true" data-i18n="common.ctaCv">CV (PDF Menyusul)</button>
+            <a class="btn btn--primary" href="/cv/CV_Muhammad_Faiz_Al_Zaki.pdf" download="CV_Muhammad_Faiz_Al_Zaki.pdf" data-i18n="common.ctaCv">Unduh CV (PDF)</a>
           </div>
         </div>
       </section>
@@ -116,28 +120,36 @@
             <div class="about-facts__card" data-tilt-card>
               <p class="about-facts__year" data-i18n="pages.about.educationYear">2024–Sekarang</p>
               <p class="about-facts__name" data-i18n="pages.about.educationName">SMKN 64 Jakarta</p>
-              <p class="about-facts__meta" data-i18n="pages.about.educationMajor">Rekayasa Perangkat Lunak (RPL)</p>
+              <p class="about-facts__meta" data-i18n="pages.about.educationMajor">Rekayasa Perangkat Lunak (RPL) · Jakarta Timur</p>
             </div>
+
+            <h3 class="about-facts__group-title about-facts__group-title--spaced" data-i18n="pages.about.languagesTitle">Bahasa</h3>
+            <ul class="about-facts__list" role="list" data-tilt-card>
+              <li class="about-facts__row">
+                <span class="about-facts__name" data-i18n="pages.about.languages.0.name">Bahasa Indonesia</span>
+                <span class="about-facts__role" data-i18n="pages.about.languages.0.level">Native</span>
+              </li>
+              <li class="about-facts__row">
+                <span class="about-facts__name" data-i18n="pages.about.languages.1.name">Bahasa Inggris</span>
+                <span class="about-facts__role" data-i18n="pages.about.languages.1.level">Membaca dokumentasi teknis</span>
+              </li>
+            </ul>
           </div>
 
           <div class="about-facts__group" data-reveal>
             <h3 class="about-facts__group-title" data-i18n="pages.about.experienceTitle">Organisasi &amp; Kegiatan</h3>
             <ul class="about-facts__list" role="list" data-tilt-card>
               <li class="about-facts__row">
-                <span class="about-facts__name" data-i18n="pages.about.experiences.0.name">Kelas XII</span>
-                <span class="about-facts__role" data-i18n="pages.about.experiences.0.role">Ketua Kelas</span>
+                <span class="about-facts__name" data-i18n="pages.about.experiences.0.name">Robotik — SMKN 64 Jakarta</span>
+                <span class="about-facts__role" data-i18n="pages.about.experiences.0.role">Anggota · 2024–2026</span>
               </li>
               <li class="about-facts__row">
-                <span class="about-facts__name" data-i18n="pages.about.experiences.1.name">Jurnalistik</span>
-                <span class="about-facts__role" data-i18n="pages.about.experiences.1.role">Anggota</span>
+                <span class="about-facts__name" data-i18n="pages.about.experiences.1.name">Rohani Islam (Rohis) — SMKN 64 Jakarta</span>
+                <span class="about-facts__role" data-i18n="pages.about.experiences.1.role">Anggota · 2025–2026</span>
               </li>
               <li class="about-facts__row">
-                <span class="about-facts__name" data-i18n="pages.about.experiences.2.name">Rohani Islam (Rohis)</span>
-                <span class="about-facts__role" data-i18n="pages.about.experiences.2.role">Anggota</span>
-              </li>
-              <li class="about-facts__row">
-                <span class="about-facts__name" data-i18n="pages.about.experiences.3.name">Robotik</span>
-                <span class="about-facts__role" data-i18n="pages.about.experiences.3.role">Anggota</span>
+                <span class="about-facts__name" data-i18n="pages.about.experiences.2.name">Jurnalistik — SMKN 64 Jakarta</span>
+                <span class="about-facts__role" data-i18n="pages.about.experiences.2.role">Anggota · 2025–2026</span>
               </li>
             </ul>
           </div>

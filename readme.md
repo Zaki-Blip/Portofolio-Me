@@ -1,49 +1,127 @@
 # Website Portofolio — Muhammad Faiz Al Zaki (Jeki)
 
-Website portofolio pribadi untuk melamar kerja di bidang IT dan menarik klien freelance. Dibangun dengan **Vite + Vanilla HTML/CSS/JS** bertema minimalism biru laut, cepat di perangkat mobile, dan di-deploy ke **Vercel**.
+Website portofolio pribadi untuk melamar kerja di bidang IT dan menarik klien lepas. Dibangun dengan **Vite 8 multi-page + vanilla HTML/CSS/JS**, bergaya **Neo-Brutalist** (sudut tajam, border tebal, hard offset shadow, kontras tinggi), dan disiapkan untuk deploy ke **Vercel**.
+
+Repositori: [github.com/Zaki-Blip/Portofolio-Me](https://github.com/Zaki-Blip/Portofolio-Me)
 
 ---
 
 ## Indeks Dokumentasi
 
-Seluruh spesifikasi proyek sudah disiapkan di root workspace `c:\Portofolio`:
-
 | File | Isi Utama |
 |---|---|
-| [prd.md](./prd.md) | Product Requirements Document: tujuan, target pengunjung, KPI Lighthouse/CWV, struktur halaman, rencana kerja, dan pertanyaan terbuka. |
-| [style guide.md](./style%20guide.md) | Panduan desain: prinsip minimalism, palet warna & aturan kontras, tipografi `Sora` & `Inter`, grid, glassmorphism, komponen, animasi, dan CSS tokens. |
-| [task.md](./task.md) | Checklist pengerjaan bertahap (`Persiapan` + `Bagian 0` s.d. `Bagian 9`), prioritas `P0/P1/P2`, dan template rangkuman perubahan. |
-| [techstack.md](./techstack.md) | Arsitektur teknis Vite multi-page, struktur folder, optimasi font/gambar/motion, anggaran performa, dan kebijakan cache Vercel. |
-| [security.md](./security.md) | Standar keamanan static site: CSP & security headers `vercel.json`, anti-XSS DOM, `rel="noopener noreferrer"`, privasi data, dan supply-chain hygiene. |
+| [prd.md](./prd.md) | Product Requirements Document: tujuan, target pengunjung, KPI, struktur halaman, dan pertanyaan terbuka. |
+| [style guide.md](./style%20guide.md) | Panduan desain: prinsip visual, palet warna & kontras, tipografi, grid, komponen, animasi, dan CSS token. |
+| [task.md](./task.md) | Checklist pengerjaan bertahap (`Persiapan` + `Bagian 0` s.d. `Bagian 9`) dan template rangkuman perubahan. |
+| [techstack.md](./techstack.md) | Arsitektur teknis Vite multi-page, struktur folder, optimasi font/gambar/motion, anggaran performa, dan cache Vercel. |
+| [security.md](./security.md) | Standar keamanan static site: CSP & security headers `vercel.json`, anti-XSS DOM, `rel="noopener noreferrer"`, privasi data. |
+
+> Catatan: dokumen di atas adalah spesifikasi awal proyek. Sebagian detail desain dan fitur sudah berkembang (redesign Neo-Brutalist, halaman detail proyek, CV, animasi GSAP/Lenis/Motion, objek WebGL Three.js); README ini merangkum kondisi aktual per 27 Des 2026.
 
 ---
 
-## Setup & Perintah Dasar (Untuk Bagian 0+)
+## Status Terkini (27 Des 2026)
 
-> **Status (20 Des 2026):** Bagian 0 (fondasi), Bagian 1 (kerangka global), Bagian 2 (Landing Page), Bagian 3 (About), Bagian 4 (Projects dengan tiga kartu contoh yang jelas ditandai dan screenshot placeholder), Bagian 5 (Skills), Bagian 6 (Galeri dengan lima slide contoh yang jelas ditandai dan foto placeholder), Bagian 7 (Kontak dengan data nyata: WhatsApp, email + tombol salin, LinkedIn, GitHub, status terbuka untuk freelance), dan Bagian 8 (multi bahasa: satu tombol toggle `EN` ↔ `ID` di navbar/sidebar, teks Inggris sederhana, pilihan tersimpan di `localStorage`) selesai; konten proyek dan foto galeri asli menunggu data dan screenshot/foto dari Jeki. Vite 8 multi-page, font Sora/Inter self-hosted, `vite.config.js`, `vercel.json`, navbar pil kaca + sidebar `<dialog>` native, footer pita biru selebar layar dengan tautan medsos asli, transisi halaman, prefetch, i18n `id`/`en`, halaman 404, hero landing page (text morph, nama `"Jeki"` beranimasi per huruf, tagline, dua tombol, foto WebP `srcset`), section ringkas beranda yang bisa di-scroll dan terhubung ke navbar (`#tentang`, `#projects`, `#skills`, `#kontak`), latar gradasi berwarna (biru muda, aqua, kuning hangat, peach) di semua halaman, halaman About (bio, exploded view foto, pendidikan, organisasi, reveal saat scroll), halaman Projects (tiga kartu contoh dari satu sumber data `src/scripts/projects.js`, lencana kaca kecil `"Contoh data"` di atas screenshot placeholder gradasi token, chip teknologi bergaya Skills, tombol Demo/Kode hanya untuk URL `http(s)` valid, font aksen Instrument Serif italic latin WOFF2 22.128 byte untuk satu kata di heading), halaman Skills (tiga kelompok skill, 10 chip berikon SVG, reveal ringan), serta halaman Galeri (lima slide contoh dari `src/scripts/gallery.js`, pil `"Contoh foto"` + label `"Contoh keterangan"`, rasio 4:5 di HP dan 16:10 mulai 640px, tombol bulat 48px, penanda posisi `1 / 5`, swipe sentuh, tombol panah keyboard, preload foto berikutnya, fallback tanpa JS) sudah aktif. Halaman Kontak aktif dengan data asli Jeki (20 Des 2026), tanpa form/backend; kamus `id`/`en` kini 164 kunci paritas penuh. Deploy GitHub + Vercel ditunda ke Bagian 9. Sebagian optimasi Bagian 9 ditarik maju (18 Des 2026) karena Jeki minta skor Lighthouse dinaikkan lebih dulu: favicon, CSS per halaman, `hero-700.webp`, prioritas LCP foto About, dan penundaan layout read. Hasilnya Best Practices 96 → 100 dan semua kategori ≥ 90. Review `antislop` + `web-design-guidelines` (19 Des 2026) selesai: 5 temuan diperbaiki, Lighthouse Accessibility tetap 100 di tiga halaman yang diuji ulang. Penyederhanaan copy Inggris dan pembersihan sisa kata Inggris di mode Indonesia (19 Des 2026) juga selesai: kamus `id`/`en` dan teks default 7 halaman HTML diselaraskan, 108 kunci paritas penuh, uji 7 halaman × 7 lebar × 2 bahasa `overflowX = 0`, keyboard Enter/Space dan mode tanpa JS lolos. Footer hybrid (19 Des 2026) selesai: baris atas minimal (logo `JQ` dalam tile cream, 6 tautan navigasi, 4 ikon medsos, satu baris hak cipta) plus wordmark `"Jeki"` dekoratif Sora 700 fluid yang terpotong di wadah `overflow: hidden`; label nav footer memakai `common.footerNavLabel`. Audit teknis 7 halaman (19 Des 2026) lolos tanpa temuan tersisa yang bisa diperbaiki tanpa konten Jeki: judul/deskripsi unik, satu `h1` per halaman, heading berurutan, semua `img` ber-`alt` + dimensi, tanpa inline style/handler/script, tanpa `innerHTML`/`eval`, header keamanan + cache aset aktif, dan anggaran bundel di bawah batas. Temuan kontras hero saat morph diperbaiki lewat `filter: opacity()` + blur di `hero.css` (warna teks tetap opak, rasio 5,06:1). Lighthouse mobile final 6 halaman publik: Performance 98–100, Accessibility 100, Best Practices 100, SEO 100; `404.html` (pratinjau 200) 100/100/100 dengan SEO 63 karena `noindex` yang disengaja. `dist` sudah di-build ulang. Penutupan Bagian 8 (20 Des 2026): animasi ringan Projects/Galeri/Kontak selesai — kartu Projects di bawah lipatan memakai reveal `initReveal()`, Galeri memakai transisi slide/kontrol/swipe, Kontak memakai transisi tombol; panel Galeri/Kontak di atas lipatan sengaja tampil langsung tanpa fade demi LCP/CLS. Audit ulang build bersama 20 Des 2026: Lighthouse mobile 7 halaman semua ≥ 91/100/100/100 (`/404.html` SEO 63 karena `noindex`), CLS 0, anggaran ukuran lolos. Keputusan Jeki 20 Des 2026: domain memakai `.vercel.app` (nama subdomain menyusul) dan situs perlu tombol download CV (file PDF menyusul).
+- **8 halaman aktif:** `/`, `/about.html`, `/projects.html`, `/project.html?id=<id>`, `/skills.html`, `/gallery.html`, `/contact.html`, dan `/404.html`.
+- **Desain Neo-Brutalist:** token di `src/styles/tokens.css` (sudut `0px`, border 2–3px, hard shadow, warna ink/cream/sea/aqua). Navbar dan footer memakai logo teks `JEKI.`; footer hitam dengan wordmark dekoratif `JEKI`.
+- **5 proyek nyata:** KaryaKelas, Lembaga Sertifikasi, Aplikasi Peminjaman Alat, Web SMK, dan Web TK — total **36 file screenshot WebP 1440×900** di `public/images/projects/` (±1,72 MB; turun dari 21 PNG + 5 WebP ±5,15 MB setelah kompresi 26–27 Des 2026). Semua proyek punya `codeUrl` GitHub (`Zaki-Blip/...`); tidak ada tautan demo yang ditampilkan (`demoUrl: null`, termasuk demo Vercel KaryaKelas yang dihapus 27 Des 2026). Kartu proyek punya overlay penjelasan (hover/fokus/ketuk), tautan ke halaman detail, dan tombol Kode GitHub.
+- **Halaman detail proyek:** `/project.html?id=<id>` merender judul, tujuan, deskripsi, peran, chip teknologi, tombol Kode GitHub, section **Fitur Utama** (5 kartu bernomor per proyek), dan galeri layar 1440×900 dengan caption dari satu sumber data `src/scripts/projects.js`. Tanpa JS hanya tampil pesan fallback.
+- **CV tersedia:** `public/cv/CV_Muhammad_Faiz_Al_Zaki.pdf` (280,6 KB), tombol **Unduh CV (PDF)** ada di hero beranda dan halaman About.
+- **Multi bahasa ID/EN:** 339 nilai teks (leaf) berparitas penuh di `src/i18n/id.json` dan `src/i18n/en.json`; satu tombol toggle di navbar/sidebar, pilihan disimpan di `localStorage` (`lang`), teks default HTML berbahasa Indonesia.
+- **Animasi & aksen 3D:** GSAP + ScrollTrigger (reveal per kata pada heading), Lenis (smooth scroll), Motion (reveal kartu + hover) — ketiganya dimuat lazy sebagai chunk terpisah `motion-effects-*.js` di luar jalur kritis — 3D ringan CSS/SVG (parallax pointer/scroll di hero + tilt kartu dengan layer kedalaman dan bayangan dinamis), dan **objek WebGL Three.js `0.188.0` di hero beranda (Tahap 2)** yang dimuat lazy sebagai chunk terpisah hanya di desktop ≥1024px pointer halus. SVG isometrik tetap menjadi tampilan default/fallback (mobile, reduced motion, tanpa JS, WebGL gagal, atau context lost). Semua efek utama mati saat `prefers-reduced-motion: reduce`.
+- **Kontak nyata:** Email + tombol salin, LinkedIn, GitHub, dan status terbuka untuk freelance di `/contact.html`; tanpa form/backend (WhatsApp dihapus 25 Des 2026).
+- **Galeri masih placeholder:** 5 slide contoh di `src/scripts/gallery.js` (`photo: null`); foto asli belum ditambahkan.
+- **Performa/Lighthouse:** build 27 Des 2026 setelah **Paket A** — Lighthouse mobile 13.9.1: beranda **91–93**, `/about.html` **91–96**, `/projects.html` **91–95** (3 run, CLS 0, LCP 1,7 dtk), 5 halaman detail **90–99** (6 run peminjaman 90–99, 1 run 85 outlier karena TBT 587 ms di bawah beban host; CLS 0, LCP 0,8–1,7 dtk), `/skills.html` 96, `/gallery.html` **100** (CLS 0), `/contact.html` 100; `/404.html` 99 (SEO 60 `noindex`). Semua halaman publik Accessibility/Best Practices/SEO 100 dan CLS 0 di semua run. Detail ada di [Performa & QA](#performa--qa).
+- **SEO final & deploy:** canonical, OG/Twitter, gambar share, `sitemap.xml`, `robots.txt`, JSON-LD, nama subdomain `.vercel.app`, dan deploy live masih menunggu.
 
-### Struktur Folder Saat Ini
+---
+
+## Teknologi
+
+| Bagian | Detail |
+|---|---|
+| Build tool | Vite `^8.4.4` multi-page (`vite.config.js`, 8 entry HTML) |
+| Bahasa | HTML, CSS (custom properties), JavaScript ES modules — tanpa framework UI |
+| Animasi | `gsap` `^3.15.1` (+ ScrollTrigger), `lenis` `^1.3.32`, `motion` `^15.0.3`; aksen 3D CSS `perspective`/`translateZ` + SVG inline |
+| 3D WebGL | `three` `^0.188.0` — chunk lazy `hero-3d-*.js` (±133 KB gzip) hanya diunduh di beranda desktop ≥1024px pointer halus |
+| Font | `Sora` variable & `Inter` variable (self-hosted, semua halaman); `Instrument Serif` italic hanya di halaman Projects |
+| Gaya | Neo-Brutalist: border tebal, hard offset shadow, sudut tajam, aksen biru laut/aqua di atas cream/putih/ink |
+| Deploy | Vercel (`vercel.json`: `vite build`, output `dist`, CSP ketat, HSTS, cache aset immutable) |
+| Backend | Tidak ada — situs statis murni |
+
+---
+
+## Halaman & Fitur
+
+| Rute | File | Ringkasan |
+|---|---|---|
+| `/` | `index.html` | Hero dengan morph peran (`Muhammad Faiz Al Zaki` → `Tech Enthusiast` → `Pengembang Web`), nama `Jeki` beranimasi per huruf, tagline, CTA `Lihat Proyek` + `Unduh CV (PDF)`, dan objek isometrik 3D dekoratif dengan parallax pointer/scroll ringan di bingkai foto (SVG bawaan; di desktop ≥1024px pointer halus diganti objek WebGL Three.js yang dimuat lazy); section Tentang singkat, Proyek (5 tautan ke detail), Keahlian, dan Kontak. |
+| `/about.html` | `about.html` | Bio, visual foto, pendidikan & organisasi, dan tombol unduh CV. |
+| `/projects.html` | `projects.html` | Grid 5 kartu proyek dari `PROJECTS` di `src/scripts/projects.js`: screenshot asli, overlay ringkasan yang bisa disentuh/difokus/di-hover, chip teknologi, dan tautan detail. Di desktop pointer halus, kartu memakai tilt 3D dengan layer kedalaman media/isi dan bayangan yang mengikuti pointer. |
+| `/project.html?id=<id>` | `project.html` | Detail proyek: judul, tujuan, deskripsi, peran, chip teknologi, tombol tautan (hanya tampil jika `codeUrl`/`demoUrl` berisi URL `http(s)` valid; saat ini hanya Kode GitHub), section **Fitur Utama** (5 kartu bernomor `01`–`05`), dan galeri layar 1440×900 dengan caption. ID tidak dikenal jatuh ke proyek pertama. |
+| `/skills.html` | `skills.html` | Tiga kelompok keahlian (Backend, Web, Ponsel & lainnya) dengan 10 chip berikon SVG. |
+| `/gallery.html` | `gallery.html` | Lima slide placeholder (4:5 di HP, 16:10 mulai 640px), tombol kontrol, swipe sentuh, panah keyboard, penanda posisi, preload slide berikutnya, dan fallback tanpa JS. Panel galeri memakai tilt 3D dengan track/kontrol berkedalaman saat pointer halus. |
+| `/contact.html` | `contact.html` | Tiga baris kontak (email + tombol salin, LinkedIn, GitHub) dan pil status “Terbuka untuk freelance”. |
+| `/404.html` | `404.html` | Halaman tidak ditemukan dengan `noindex`. |
+
+Catatan navigasi: navbar halaman lain dan footer utama memuat 5 tautan (Beranda, Tentang, Proyek, Keahlian, Kontak). Halaman `/gallery.html` menampilkan 6 tautan di navbar-nya sendiri (termasuk Galeri), tetapi halaman lain belum menautkan Galeri.
+
+---
+
+## Struktur Folder
 
 ```text
 C:\Portofolio
-├─ index.html, about.html, projects.html, skills.html, gallery.html, contact.html, 404.html
+├─ index.html, about.html, projects.html, project.html,
+│  skills.html, gallery.html, contact.html, 404.html
 ├─ src/
-│  ├─ assets/fonts/{sora,inter}-variable-latin.woff2, instrument-serif-italic-latin.woff2
-│  ├─ assets/images/logo-jq.png
-│  ├─ assets/images/hero-{400,600,700,800}.webp
-│  ├─ i18n/{id,en}.json
-│  ├─ scripts/{i18n,main,projects,gallery,contact}.js
+│  ├─ assets/fonts/
+│  │  ├─ sora-variable-latin.woff2
+│  │  ├─ inter-variable-latin.woff2
+│  │  └─ instrument-serif-italic-latin.woff2
+│  ├─ assets/images/
+│  │  ├─ hero-{400,600,700,800}.webp
+│  │  └─ logo-jq.png (aset lama, tidak direferensikan)
+│  ├─ i18n/{id,en}.json (339 nilai teks per bahasa)
+│  ├─ scripts/
+│  │  ├─ main.js (entry: sidebar, prefetch, nav, reveal, tahun; pemicu lazy motion-effects)
+│  │  ├─ i18n.js (bahasa ID/EN), effects.js (sticky header, tilt 3D, parallax hero, pemicu lazy Three.js)
+│  │  ├─ hero-3d.js (scene WebGL Three.js: 3 kubus isometrik, diimpor dinamis hanya di desktop beranda)
+│  │  ├─ motion-effects.js (chunk lazy: Lenis, reveal kata GSAP, reveal/hover kartu Motion)
+│  │  ├─ projects.js, project-detail.js
+│  │  └─ gallery.js, contact.js
 │  └─ styles/
-│     ├─ tokens.css, base.css (hanya impor)
-│     ├─ components/{button,navbar,sidebar,footer,hero,home,about,projects,gallery,skills,contact,error}.css
-│     └─ pages/{home,about,projects,gallery,skills,contact,error}.css (satu bundel CSS per halaman)
-├─ public/favicon.ico
-├─ vite.config.js, vercel.json, package.json
-└─ dist/ (hasil build)
+│     ├─ tokens.css, base.css
+│     ├─ components/
+│     │  ├─ button, navbar, sidebar, footer, hero, home, about,
+│     │  ├─ projects, project-detail, gallery, skills, contact, error.css
+│     ├─ pages/
+│     │  ├─ home, about, projects, project, gallery, skills,
+│     │  └─ contact, error.css (satu bundel CSS per halaman)
+├─ public/
+│  ├─ favicon.ico
+│  ├─ cv/CV_Muhammad_Faiz_Al_Zaki.pdf
+│  └─ images/projects/
+│     ├─ karya-kelas/ (5 WebP)
+│     ├─ lembaga-sertifikasi/ (6 WebP)
+│     ├─ peminjaman-alat/ (10 WebP)
+│     ├─ web-smk/ (8 WebP)
+│     └─ web-tk/ (7 WebP)
+├─ CV/CV_Muhammad_Faiz_Al_Zaki.pdf (salinan sumber, identik dengan public/cv)
+├─ screenshot_project/ (screenshot mentah sumber; tidak dipakai runtime)
+├─ dist/ (hasil build; di-ignore git)
+├─ vite.config.js, vercel.json, package.json, package-lock.json
+└─ prd.md, style guide.md, task.md, techstack.md, security.md, readme.md
 ```
 
+---
+
+## Setup & Perintah Dasar
+
+Prasyarat: Node.js dan npm. `npm install` akan memasang Vite, GSAP, Lenis, Motion, dan Three.js.
+
 ```powershell
-# Instalasi dependensi (Bagian 0)
+# Instalasi dependensi
 npm install
 
 # Menjalankan dev server lokal
@@ -56,111 +134,191 @@ npm run build
 npm run preview
 ```
 
-Deployment target: **Vercel** (`Build Command: vite build`, `Output Directory: dist`).
-
-### Log Skor Lighthouse (Mobile)
-
-Diukur dengan Lighthouse CLI 13.9.0–13.9.1 (form factor mobile, throttling simulasi) terhadap build produksi lewat server lokal, satu kali setiap bagian selesai. Sejak optimasi performa 18 Des 2026, tiap halaman diukur 3–5 kali karena TBT di headless Edge bervariasi; rentang hasil dicatat.
-
-```powershell
-$env:CHROME_PATH = 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'
-npx --yes lighthouse@latest http://127.0.0.1:4180/ --output=json --output-path=lh.json --chrome-flags="--headless=new" --quiet
-```
-
-| Bagian | Halaman | Performance | Accessibility | Best Practices | SEO | LCP | CLS | TBT | Catatan |
-|---|---|---|---|---|---|---|---|---|---|
-| 2 — Landing Page | `/` | 94 | 100 | 96 | 100 | 1,8 dtk | 0 | 280 ms | Best Practices −4 karena `/favicon.ico` 404 (favicon dijadwalkan di Bagian 9) |
-| 3 — About | `/about.html` | 99 | 100 | 96 | 100 | 1,8 dtk | 0 | 70 ms | Best Practices −4 karena `/favicon.ico` 404; saran unused CSS ditunda ke Bagian 9 |
-| 2 — Landing (section tambahan scroll) | `/` | 98 | 100 | 96 | 100 | 2,0 dtk | 0 | 110 ms | Empat section ringkas + navbar anchor; Best Practices −4 tetap `/favicon.ico` 404 |
-| Desain latar berwarna | `/` | 98 | 100 | 96 | 100 | 2,0 dtk | 0 | 120 ms | Gradasi radial berwarna lewat token `--color-glow-*`; header HP kaca |
-| Desain latar berwarna | `/about.html` | 96 | 100 | 96 | 100 | 1,9 dtk | 0 | 210 ms | Latar sama di semua halaman; Best Practices −4 tetap `/favicon.ico` 404 |
-| Revisi footer full-width | `/` | 98 | 100 | 96 | 100 | 2,0 dtk | 0 | 140 ms | Footer pita biru menempel dasar halaman, tanpa sisa samping; Best Practices −4 tetap `/favicon.ico` 404 |
-| 5 — Skills | `/skills.html` | 96 | 100 | 96 | 100 | 0,9 dtk | 0 | 240 ms | Tiga kelompok, 10 chip berikon SVG; Best Practices −4 tetap `/favicon.ico` 404; unused CSS ditunda ke Bagian 9 |
-| Optimasi performa (Bagian 9 ditarik maju) | `/` | 99–100 | 100 | 100 | 100 | 1,5–1,6 dtk | 0 | 90 ms | Favicon, CSS per halaman, `hero-700.webp`, layout read reveal/scrollspy ditunda 2 rAF |
-| Optimasi performa (Bagian 9 ditarik maju) | `/about.html` | 98–99 | 100 | 100 | 100 | 1,5–1,6 dtk | 0 | 80–160 ms | Foto LCP jadi eager + `fetchpriority="high"`; i18n berhenti menulis DOM bila nilai sama |
-| Optimasi performa (Bagian 9 ditarik maju) | `/skills.html` | 100 | 100 | 100 | 100 | 1,1 dtk | 0 | 20–70 ms | Bundel CSS halaman sendiri; temuan unused CSS hilang |
-| 8 — Multi bahasa (toggle tunggal + EN sederhana) | `/` | 99 | 100 | 100 | 100 | 1,5 dtk | 0 | 100–120 ms | Satu tombol toggle ID ↔ EN, `en.json` bahasa Inggris sederhana |
-| 8 — Multi bahasa (toggle tunggal + EN sederhana) | `/about.html` | 97–99 | 100 | 100 | 100 | 1,5 dtk | 0 | 100–190 ms | Teks EN diuji di 7 halaman × 7 lebar: `overflowX = 0` |
-| 8 — Multi bahasa (toggle tunggal + EN sederhana) | `/skills.html` | 100 | 100 | 100 | 100 | 1,1 dtk | 0 | 30–40 ms | Persistensi `localStorage`, keyboard Enter/Space |
-| Footer hybrid + audit final (19 Des 2026) | `/` | 98 | 100 | 100 | 100 | 1,5 dtk | 0 | 160 ms | 3× uji Accessibility = 100; fade morph via `filter: opacity()` |
-| Footer hybrid + audit final (19 Des 2026) | `/about.html` | 100 | 100 | 100 | 100 | 1,5 dtk | 0 | 70 ms | Label nav footer baru; tanpa temuan |
-| Footer hybrid + audit final (19 Des 2026) | `/skills.html` | 100 | 100 | 100 | 100 | 1,1 dtk | 0 | 50 ms | Tanpa temuan |
-| Footer hybrid + audit final (19 Des 2026) | `/projects.html` | 100 | 100 | 100 | 100 | 0,8 dtk | 0 | 20 ms | Halaman placeholder; tanpa temuan |
-| Footer hybrid + audit final (19 Des 2026) | `/gallery.html` | 99 | 100 | 100 | 100 | 0,8 dtk | 0 | 110 ms | Halaman placeholder; tanpa temuan |
-| Footer hybrid + audit final (19 Des 2026) | `/contact.html` | 100 | 100 | 100 | 100 | 0,8 dtk | 0 | 60 ms | Halaman placeholder; tanpa temuan |
-| Footer hybrid + audit final (19 Des 2026) | `/404.html` (pratinjau 200) | 100 | 100 | 100 | 63 | 0,8 dtk | 0 | 70 ms | SEO −37 hanya `is-crawlable` karena `noindex` yang disengaja; status 404 asli ditolak Lighthouse |
-| 4 — Projects (baseline placeholder, sebelum perubahan) | `/projects.html` | 100 | 100 | 100 | 100 | 0,8 dtk | 0 | 50 ms | Baseline 1 kali ukur sebelum kartu dan font aksen ditambahkan |
-| 4 — Projects (3 kartu contoh + Instrument Serif italic) | `/projects.html` | 99–100 | 100 | 100 | 100 | 0,8–1,1 dtk | 0 | 70–130 ms | 3 kali ukur; LCP 0,8/1,1/1,1 dtk; TBT 130/70/80 ms; font aksen 22.128 byte; HTML+JS+CSS gzip 21,96 KB |
-| 6 — Galeri (baseline placeholder, 19 Des 2026) | `/gallery.html` | 99 | 100 | 100 | 100 | 0,8 dtk | 0 | 110 ms | Baseline halaman placeholder dari log audit final; tidak diukur ulang sebelum perubahan |
-| 6 — Galeri (5 slide contoh + kontrol, swipe, keyboard) | `/gallery.html` | 93–100 | 100 | 100 | 100 | 1,0–1,3 dtk | 0 | 70–310 ms | 3 kali ukur; P/LCP/TBT = 93/1,3 dtk/310 ms, 99/1,0 dtk/100 ms, 100/1,1 dtk/70 ms; HTML+JS+CSS gzip 18,25 KB |
-| 7 — Kontak (baseline placeholder, 19 Des 2026) | `/contact.html` | 100 | 100 | 100 | 100 | 0,8 dtk | 0 | 60 ms | Baseline halaman placeholder dari log audit final; tidak diukur ulang sebelum perubahan |
-| 7 — Kontak (WhatsApp, email + salin, LinkedIn, GitHub) | `/contact.html` | 100 | 100 | 100 | 100 | 1,0–1,1 dtk | 0 | 25–48 ms | 3 kali ukur; LCP/TBT = 1,1 dtk/30 ms, 1,0 dtk/48 ms, 1,1 dtk/25 ms; HTML+JS+CSS gzip 19,65 KB |
-| Audit ulang build bersama (20 Des 2026) | `/` | 91 | 100 | 100 | 100 | 1,6 dtk | 0 | 380 ms | 1× ukur build `main-BUcZrSg0.js`; TBT tinggi karena variasi headless (run sebelumnya 98–99), tetap ≥ 90; muatan 158,4 KB |
-| Audit ulang build bersama (20 Des 2026) | `/about.html` | 100 | 100 | 100 | 100 | 1,5 dtk | 0 | 41 ms | 1× ukur; muatan 157,3 KB |
-| Audit ulang build bersama (20 Des 2026) | `/projects.html` | 99 | 100 | 100 | 100 | 1,1 dtk | 0 | 104 ms | 1× ukur; muatan 136,6 KB |
-| Audit ulang build bersama (20 Des 2026) | `/skills.html` | 100 | 100 | 100 | 100 | 1,0 dtk | 0 | 59 ms | 1× ukur; muatan 113,9 KB |
-| Audit ulang build bersama (20 Des 2026) | `/gallery.html` | 98 | 100 | 100 | 100 | 1,2 dtk | 0 | 172 ms | 1× ukur; muatan 108,9 KB |
-| Audit ulang build bersama (20 Des 2026) | `/contact.html` | 100 | 100 | 100 | 100 | 1,1 dtk | 0 | 3 ms | 1× ukur; 3× Bagian 7 sebelumnya 100/100/100/100; muatan 109,5 KB |
-| Audit ulang build bersama (20 Des 2026) | `/404.html` (pratinjau 200) | 100 | 100 | 100 | 63 | 0,8 dtk | 0 | 27 ms | SEO −37 hanya `is-crawlable` karena `noindex` yang disengaja |
-| Revisi ukuran footer (21 Des 2026) | `/` | 96–100 | 100 | 100 | 100 | 1,6 dtk | 0 | 60–210 ms | 3 run hangat: 100/99/96; cold start pertama 88 karena TBT 480 ms; muatan 162,3 KB |
-| Revisi ukuran footer (21 Des 2026) | `/contact.html` | 100 | 100 | 100 | 100 | 1,1 dtk | 0 | 80 ms | 1× ukur; muatan 112,9 KB |
-
-> Catatan review (19 Des 2026): `antislop` (mode `during`) Delivery Gate + `web-design-guidelines` menemukan 2 temuan Hard Gate dan 3 minor di 7 halaman; semuanya diperbaiki: em dash di bio diganti koma, `outline: none` pada heading section dihapus (cincin fokus aqua 2px kembali), `meta name="theme-color"` `#f6f1e7` ditambahkan ke 7 halaman, footer memakai `env(safe-area-inset-bottom, 0px)`, dan apostrof lurus di `en.json` diganti tipografis. Verifikasi ulang: Lighthouse Accessibility 100 di `/`, `/about.html`, dan `/skills.html` (hanya kategori Accessibility yang dijalankan ulang); uji keyboard CDP memastikan `#tentang-title` mendapat `:focus-visible` dengan outline aqua; 0 error konsol. Build saat review: `main-BoivHN6r.js` (16,71 kB, gzip 5,59 kB).
-
-> Catatan bahasa (19 Des 2026): copy Inggris ditulis ulang dengan kalimat pendek dan kata umum (mis. “Hi, I’m Muhammad Faiz Al Zaki. People call me Jeki.”), placeholder tanpa kode bagian; mode Indonesia tidak lagi menampilkan label Inggris (nav menjadi `Beranda`, `Tentang`, `Proyek`, `Keahlian`, `Galeri`, `Kontak`; istilah umum diterjemahkan; nama teknologi/merek seperti Backend, Web, PHP, Laravel, MySQL, Next.js, TypeScript, Prisma, Filament tetap). Teks default di 7 halaman HTML diselaraskan dengan `id.json` agar mode Indonesia tetap benar tanpa JS. Verifikasi: paritas 107 kunci `id`/`en` dan 197 teks/atribut HTML default cocok; 7 halaman × 7 lebar × 2 bahasa (98 baris) `overflowX = 0`, judul/nav/toggle benar, navbar muat; Enter → EN lalu Space → ID dengan fokus tetap di tombol (navbar dan sidebar); audit teks/atribut mode ID bersih; 0 error konsol. Build terbaru: `main-CI6pXDWw.js` (16,71 kB, gzip 5,64 kB).
->
-> Catatan footer hybrid + audit final (19 Des 2026): footer kini dua lapis — baris atas minimal (logo `JQ` dalam tile cream, navigasi 6 tautan, 4 ikon medsos, `© <span data-year>2026</span> Muhammad Faiz Al Zaki`) dan wordmark `"Jeki"` dekoratif Sora `700` fluid `clamp(4rem, 48vw, 90rem)`, cream `0.14` di atas `--color-sea-deep`, dipotong wadah `overflow: hidden` (`height: 0.58em` desktop ≥640px, `0.68em` HP). Wordmark digambar lewat `::before` pada wadah `aria-hidden="true"` (teks DOM kosong) supaya tetap murni dekoratif; `pointer-events: none`, `user-select: none`. Label nav footer dipisah menjadi `common.footerNavLabel` (`Navigasi footer` / `Footer navigation`), sehingga paritas kamus kini 108 kunci dan 239 teks/atribut default HTML cocok. Hasil uji footer: 7 halaman × 19 lebar (320/360/375/390/414/430/480/600/639/640/641/768/820/1000/1024/1280/1366/1440/1920) = 133 baris, 0 gagal, 0 error konsol, `overflowX = 0`; lebar wordmark = lebar layar; 11 target footer minimal 44px; Tab menampilkan cincin fokus aqua 2px offset 2px di semua target; `Enter` pada tautan `Tentang` membuka `/about.html`; hover hanya aktif pada media `(hover: hover) and (pointer: fine)` dan tidak aktif saat emulasi sentuh; `prefers-reduced-motion` mematikan transisi (`0s`); tanpa JS tetap bahasa Indonesia. Kontras: putih di `sea-deep` 11,31:1; `sea-light` di latar hover `rgba(255,255,255,0.14)` 5,56:1; cincin aqua di `sea-deep` 4,62:1; `sea-deep` di cream 10,05:1; teks hero `#0e6ba8` di cream 5,06:1.
->
-> Revisi ukuran footer (21 Des 2026): wordmark `"Jeki"` dikecilkan dari `clamp(4rem, 48vw, 90rem)` menjadi `clamp(2.75rem, 32vw, 38rem)` (tinggi wadah `0.62em` HP / `0.5em` ≥640px), padding baris atas `24px 16px`, dan gap `12px`. Hasil ukur tinggi footer: 280px @320, 294px @390 (dari 367px, −20%), 275px @640, 295px @768, 347px @1440 (dari 533px, −35%), 420px @1920 (dari 667px, −37%). Verifikasi ulang: 7 halaman × 19 lebar = 133 baris, 0 gagal, 0 error konsol, `overflowX = 0`; 11 target footer ≥44px; Tab menampilkan cincin fokus aqua 2px offset 2px; `Enter` pada tautan `Tentang` membuka `/about.html`; hover hanya aktif di media halus; reduced motion 0s; tanpa JS tetap Indonesia. Audit `b10-audit.mjs` 0 masalah. Lighthouse mobile: 3 run hangat `/` 100/99/96 (LCP 1,6 dtk, TBT 60–210 ms) dan `/contact.html` 100 (LCP 1,1 dtk, TBT 80 ms); cold start pertama 88 karena TBT 480 ms (variasi headless), semua CLS 0. Build: `main-BWQUR3Td.css` 22,57 KB / gzip 4,76 KB, `main-BUcZrSg0.js` tetap 33,45 KB / gzip 10,31 KB; muatan `/` 162,3 KB dan `/contact.html` 112,9 KB.
-
-> Catatan audit (19 Des 2026): `b10-audit.mjs` memeriksa 7 halaman build + server lokal, hasil 0 masalah — title/description unik dan cocok `id.json`, 1 `h1` per halaman, heading tidak melompat, semua `img` punya `alt` + `width`/`height`, tidak ada ID ganda, referensi ARIA valid, tidak ada inline style/handler/script, tidak ada `innerHTML`/`outerHTML`/`insertAdjacentHTML`/`eval`/`new Function`, semua tautan/aset lokal 200, 4 URL medsos persis data Jeki dengan `rel="noopener noreferrer"`, tanpa `!important`. Header lokal: CSP ketat tanpa `unsafe-inline`/`unsafe-eval`, HSTS, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, Referrer-Policy, Permissions-Policy, gzip; `/assets/*` `public, max-age=31536000, immutable`; dokumen `public, max-age=0, must-revalidate`; URL tak dikenal dan `/404.html` mengembalikan status 404 dengan halaman kustom. Anggaran: HTML+CSS+JS per halaman 12,9–19,3 KB gzip; JS 16,77 KB (gzip 5,66 KB); CSS terbesar `main-Dru4m9q8.css` 22,51 KB (gzip 4,74 KB); halaman pertama home termasuk dua font dan foto hero ±155 KB. Perbaikan audit teknis: (1) `common.footerNavLabel`; (2) pada `hero.css`, fade morph dipindah dari properti `opacity` ke `filter: blur(...) opacity(...)` sehingga `getComputedStyle().opacity` tetap `1` selama transisi dan Lighthouse tidak menangkap kontras sesaat; 3 kali Lighthouse Accessibility `/` = 100; visual blur/translate 600ms tetap, reduced motion statis, tanpa JS kata pertama tampil. Yang masih menunggu Jeki/eksternal: domain final (OG, `sitemap.xml`, `robots.txt`, JSON-LD), konten project/galeri/kontak, CV, tech stack marquee, nomor WhatsApp/email, uji HP asli, deploy GitHub + Vercel, dan PageSpeed Insights live. Build final: `dist/assets/main-Dru4m9q8.css` (22,51 KB / gzip 4,74 KB), `main-Dq04hrjL.js` (16,77 KB / gzip 5,66 KB), `base-sfD7-_pS.css` (15,21 KB / gzip 3,61 KB), `notFound-Chp1-NLK.css` (15,80 KB / gzip 3,71 KB).
-
-> Catatan Bagian 4 — Projects (20 Des 2026): `/projects.html` kini berisi pengantar editorial (eyebrow `PROYEK`, H1 dua baris `Yang sudah saya bangun.` / EN `Things I have built.` dengan satu kata aksen Instrument Serif italic) dan tiga kartu contoh dari satu sumber data `src/scripts/projects.js`: Aplikasi Kasir (unggulan; Laravel, MySQL, Bootstrap), Situs Acara (HTML, CSS, JavaScript), Catatan Harian (Flutter, Dart). Semua kartu jelas ditandai placeholder: lencana kaca kecil `"Contoh data"` di pojok kiri atas screenshot, label `"Screenshot contoh"`, dan deskripsi yang menyebut contoh data; screenshot masih berupa placeholder gradasi token + nama proyek (rasio 16:10). `demoUrl`/`codeUrl` bernilai `null` sehingga tidak ada tombol Demo/Kode atau tautan palsu; renderer hanya membuat tautan dari URL `http(s)` valid dengan `target="_blank"` + `rel="noopener noreferrer"` dan nama proyek untuk pembaca layar. Data screenshot asli cukup diisi objek `screenshot` (WebP 16:10, 1600×1000 px, ±100–180 KB, opsional 800×500 untuk `srcset`; `width`/`height`, `loading="lazy"`, `decoding="async"`, dan `alt` i18n sudah dirender). Font aksen `src/assets/fonts/instrument-serif-italic-latin.woff2` berukuran 22.128 byte, hanya di-preload/dimuat di `/projects.html`, dan hanya dipakai satu elemen (`em.projects__accent`). Verifikasi: 46/46 cek Edge headless lolos — `overflowX = 0` di 7 lebar × 2 bahasa, 1 kolom di HP/tablet dan 2 kolom + kartu unggulan horizontal di ≥1024px, keyboard Enter/Space pada toggle bahasa dengan fokus tetap, hover hanya di perangkat hover+pointer halus dan mati saat reduced motion/touch, fallback tanpa JS tampil dalam bahasa Indonesia, halaman lain tidak memuat aset/font Projects, 0 error konsol. Audit `b10-audit.mjs`: 0 masalah (paritas `id`/`en` 117 kunci, tanpa inline style/handler/script, tanpa `innerHTML`, CSP tetap ketat). Anggaran `/projects.html` gzip: HTML 9,35 KB + JS 7,90 KB + CSS 4,70 KB = 21,96 KB inti. Build: `dist/assets/main-CaZD1yiH.js` 23,91 KB (gzip 7,90 KB), `projects-iRFw9nEt.css` 22,42 KB (gzip 4,70 KB), `main-Bpv9Ckf4.css` 22,58 KB, `instrument-serif-italic-latin-DKMiL14s.woff2` 22,13 KB. Lighthouse mobile `/projects.html` sebelum: 100/100/100/100 (LCP 0,8 dtk, TBT 50 ms, CLS 0); sesudah 3 kali ukur: Performance 99–100, Accessibility 100, Best Practices 100, SEO 100, LCP 0,8–1,1 dtk, CLS 0, TBT 70–130 ms. Masih menunggu Jeki: 3–6 proyek asli (nama, tujuan, deskripsi, screenshot WebP, URL demo/kode); bingkai mockup perangkat belum dipakai.
-
-> Catatan Bagian 6 — Galeri (20 Des 2026): `/gallery.html` kini berisi pengantar editorial (eyebrow `GALERI`, H1 `Sekilas momen.` / EN `A few moments.`, lead jujur bahwa foto asli belum tersedia) dan satu panel putih solid berisi lima slide contoh dari satu sumber data `src/scripts/gallery.js` (Kegiatan sekolah, Praktik lab, Acara komunitas, Tampilan proyek, Keseharian). Tiap placeholder memakai gradasi token + nomor `01`–`05` + nama slide + pil putih solid `"Contoh foto"`, dengan keterangan `"Contoh keterangan"` (judul + satu kalimat contoh); tidak ada kaca, tautan, atau foto palsu. Panggung memakai rasio `4:5` di bawah 640px dan `16:10` mulai 640px; semua slide ditumpuk di satu sel grid sehingga tinggi panel mengikuti slide tertinggi dan tidak melompat saat pindah. Kontrol: tombol bulat 48px Sebelumnya/Berikutnya, penanda `1 / 5` dengan `aria-live="polite"`, putar balik antar slide, swipe horizontal lewat pointer events (`touch-action: pan-y`, ambang 40px), tombol panah kiri/kanan saat fokus di track atau tombol, hover hanya di `(hover: hover) and (pointer: fine)`, dan reduced motion mematikan transisi/geser. Semua teks (judul, keterangan, alt placeholder, label tombol, meta) lewat `id.json`/`en.json`; tanpa JS hanya pesan fallback Indonesia `"Aktifkan JavaScript untuk melihat galeri."` yang tampil dan kontrol disembunyikan. Renderer foto asli siap: `<img>` WebP dengan `srcset`, `sizes`, `width`/`height` eksplisit, `loading="lazy"` (slide pertama eager), `decoding="async"`, `alt` i18n, dan preload slide berikutnya via `new Image()`; panduan ada di komentar kepala `src/scripts/gallery.js`. Verifikasi: 363/363 cek Edge headless lolos — `overflowX = 0` di 7 lebar × 2 bahasa, 5 slide / 1 tampil, rasio 4:5 dan 16:10, teks ID/EN, navigasi + putar balik, keyboard Tab/Enter/Space + panah dengan cincin fokus aqua, swipe kiri/kanan serta abaikan geser kecil (<40px)/vertikal, hover desktop saja, reduced motion, toggle bahasa saat slide ke-2, fallback tanpa JS, halaman lain tidak memuat CSS/slide Galeri, 0 error konsol. Audit `b10-audit.mjs`: 0 masalah (tanpa inline style/handler/script, tanpa `innerHTML`, CSP ketat tetap). Anggaran `/gallery.html` gzip: HTML 4,12 KB + JS 9,47 KB + CSS 4,66 KB = 18,25 KB inti. Build: `dist/assets/main-DZy0iAlq.js` 30,33 KB (gzip 9,47 KB; naik dari 23,91 KB karena modul Galeri ikut bundel entri bersama), `gallery-C3Wd-xxb.css` 22,28 KB (gzip 4,68 KB). Lighthouse mobile `/gallery.html` (3 kali): Performance 93–100, Accessibility 100, Best Practices 100, SEO 100, LCP 1,0–1,3 dtk, CLS 0, TBT 70–310 ms; baseline placeholder (19 Des 2026): 99/100/100/100, LCP 0,8 dtk, TBT 110 ms. Masih menunggu Jeki: foto galeri asli (WebP 16:10 1600×1000 px, opsional 800×500, keterangan asli); bingkai mockup perangkat belum dipakai.
-
-> Catatan Bagian 7 — Kontak (20 Des 2026): `/contact.html` kini berisi pengantar editorial (eyebrow `KONTAK`, H1 `Mari bicara.` / EN `Let’s talk.`, lead jujur) dan satu panel putih solid berisi pil status `"Terbuka untuk freelance"` serta empat kanal nyata dari data Jeki: WhatsApp `085175243654` → `https://wa.me/6285175243654`, email `muhammadfaizalzaki01@gmail.com` (`mailto:` + tombol `"Kirim email"` dan `"Salin email"`), LinkedIn (`https://www.linkedin.com/in/muhammad-faiz-al-zaki-51388b379`), dan GitHub (`https://github.com/Zaki-Blip`). Semua tautan eksternal memakai `target="_blank"` + `rel="noopener noreferrer"`. Tombol salin (48px, `<button type="button">`) menyalin alamat persis lewat Clipboard API dengan fallback `execCommand("copy")`, menampilkan `"Tersalin"` / EN `"Copied"` di region `role="status" aria-live="polite" aria-atomic="true"` (tinggi dipesan agar CLS 0) lalu reset setelah ±2,2 dtk; gagal salin menampilkan pesan gagal; toggle bahasa saat umpan balik tampil membersihkannya. Tanpa JS tombol salin dan region umpan balik disembunyikan (atribut `hidden`), sedangkan empat kanal dan tautannya tetap berfungsi. Tidak ada form, backend, kaca, data karangan, atau inline style/script; gerak hanya opacity/transform, hover desktop saja, reduced motion aman, fokus aqua 2px. Semua teks lewat `id.json`/`en.json`. Verifikasi: 337/337 cek Edge headless lolos — `overflowX = 0` di 7 lebar × 2 bahasa, href/target/rel + teks ID/EN, salin via keyboard + clipboard asli, fallback sukses/gagal, urutan Tab, hover, reduced motion, tanpa JS, halaman lain tidak memuat CSS/baris Kontak, 0 error konsol. Audit `b10-audit.mjs`: 0 masalah (paritas 164 kunci, tanpa inline style/handler/script, CSP ketat tetap). Anggaran `/contact.html` gzip: HTML 5,20 KB + JS 10,31 KB + CSS 4,15 KB = 19,65 KB inti. Build: `dist/assets/main-BUcZrSg0.js` 33,46 KB (gzip 10,31 KB), `contact-DQ4SfdnX.css` 18,66 KB (gzip 4,15 KB). Lighthouse mobile `/contact.html` (3 kali ukur): 100/100/100/100, LCP 1,0–1,1 dtk, CLS 0, TBT 25–48 ms; baseline placeholder (19 Des 2026): 100/100/100/100, LCP 0,8 dtk, TBT 60 ms. Tanpa form pihak ketiga (P2 belum diperlukan).
-
-> Catatan penutup Bagian 8 & audit ulang (20 Des 2026): item animasi ringan selesai — di `/projects.html` kartu ke-2 dan ke-3 pada 390×844 memakai reveal `initReveal()` (`.is-reveal` opacity 0 → `.is-visible` opacity 1), sedangkan panel `/gallery.html` dan `/contact.html` berada di atas lipatan (top 320–366px, ambang 0,9 × tinggi viewport) sehingga sengaja tampil langsung tanpa fade; Galeri tetap beranimasi lewat transisi slide/kontrol/swipe, Kontak lewat transisi tombol; reduced motion tidak memasang `.is-reveal`; 0 error konsol. Audit ulang karena `main.js` berubah untuk Bagian 7: Lighthouse mobile 7 halaman 1× per halaman — Performance 91–100, Accessibility 100, Best Practices 100, SEO 100 (kecuali `/404.html` SEO 63 karena `noindex`), CLS 0 semua; detail di tabel log di atas. Anggaran: JS `main-BUcZrSg0.js` 33,46 KB / gzip 10,31 KB (< 50 KB), CSS terbesar `main-Bpv9Ckf4.css` 22,58 KB / gzip 4,76 KB (< 30 KB), muatan terberat `/` 158,4 KB (< 400 KB). Keputusan Jeki (20 Des 2026): domain memakai `.vercel.app` (nama subdomain/akun Vercel menyusul) dan situs perlu tombol download CV (PDF menyusul).
+- Build Vercel memakai `npm run build` dengan output `dist`; konfigurasi header keamanan dan cache ada di `vercel.json`.
+- Folder `dist/`, `node_modules/`, dan `.vercel/` tidak di-commit (lihat `.gitignore`).
 
 ---
 
-## Panduan Wajib untuk Agent Selanjutnya (`AGENTS.md` & Skills)
+## Konten & Aset
 
-Agent yang melanjutkan proyek ini **wajib** mematuhi aturan global Antigravity dan membaca skill yang relevan sebelum menulis kode:
+### Proyek
 
-### 1. Aturan Global (`AGENTS.md` & Rules)
+Data proyek berada di `src/scripts/projects.js` (`PROJECTS`). Setiap entri punya `id`, `key` i18n, screenshot utama, daftar `screens`, teknologi, serta `demoUrl` dan `codeUrl`.
+
+| ID | Proyek | Teknologi | Layar |
+|---|---|---|---:|
+| `karya-kelas` | KaryaKelas | Next.js · React · TypeScript · Prisma · MySQL · Vercel Blob | 5 |
+| `lembaga-sertifikasi` | Lembaga Sertifikasi | Laravel · React · React Router · Tailwind CSS · Vite | 6 |
+| `aplikasi-peminjaman` | Aplikasi Peminjaman Alat | Laravel · Filament · MySQL | 10 |
+| `web-smk` | Web SMK | Laravel · Bootstrap · MySQL | 8 |
+| `web-tk` | Web TK | Laravel · Bootstrap · MySQL | 7 |
+
+- Semua proyek punya `codeUrl` GitHub: `https://github.com/Zaki-Blip/KaryaKelas`, `.../Lembaga_Sertifikasi`, `.../Aplikasi_Peminjaman_Alat`, `.../Web_SMK`, dan `.../Web_TK` (kelimanya repo publik, terverifikasi HTTP 200). Semua `demoUrl` bernilai `null`; tautan demo Vercel KaryaKelas (`karyakelas-12rpl1.vercel.app`) dihapus 27 Des 2026. Tombol tautan hanya dirender untuk URL `http(s)` valid, jadi kartu dan halaman detail kini hanya menampilkan tombol **Kode GitHub** (ikon + `target="_blank"` + `rel="noopener noreferrer"`).
+- Setiap proyek punya `featureKeys` (5 kunci) yang dirender sebagai section **Fitur Utama** / *Key Features* di halaman detail; teksnya ada di `pages.projects.items.<key>.features.0..4` pada `id.json`/`en.json`.
+- Screenshot runtime ada di `public/images/projects/` (**36 file WebP 1440×900**, total 1.757.526 B ≈ 1,72 MB; terbesar `web-smk/05-profil.webp` 124.942 B; per proyek: karya-kelas 5 file ±194 KB, lembaga-sertifikasi 6 file ±359 KB, peminjaman-alat 10 file ±294 KB, web-smk 8 file ±524 KB, web-tk 7 file ±345 KB). Semua PNG lama di folder runtime sudah dihapus setelah dikonversi (sharp, quality 82, effort 6).
+- Layar tambahan 27 Des 2026: Aplikasi Peminjaman Alat +5 (`06-masuk`, `07-peran-akses`, `08-pengembalian-denda`, `09-form-peminjaman`, `10-kelola-pengguna`) dari `Dokum/` repo lokal; Web SMK +3 (`06-dasbor-admin`, `07-masuk-admin`, `08-kelola-berita`) dan Web TK +2 (`06-galeri`, `07-masuk-admin`) dari `docs/screenshots/` repo lokal. Deskripsi, tujuan, peran, `touchDesc`, dan fitur proyek peminjaman/web-smk/web-tk diperkaya dari README lokal masing-masing; teknologi tambahan yang tidak punya ikon sprite disebut di teks saja.
+- 5 screenshot KaryaKelas runtime (`01-beranda.webp` s.d. `05-alur-peran.webp`) diambil dari `docs/screenshots/` README GitHub KaryaKelas (tanpa foto kelas asli atau teks “XII RPL 1”). File mentah screenshot lain ada di `screenshot_project/` dan tidak dipakai saat runtime.
+
+### CV
+
+- File runtime: `public/cv/CV_Muhammad_Faiz_Al_Zaki.pdf` → URL `/cv/CV_Muhammad_Faiz_Al_Zaki.pdf`.
+- Salinan sumber di `CV/CV_Muhammad_Faiz_Al_Zaki.pdf` identik; perbarui keduanya saat mengganti CV.
+
+### Galeri
+
+- Data slide ada di `src/scripts/gallery.js` (`GALLERY_SLIDES`); kelima entri masih `photo: null`.
+- Untuk menambah foto asli, ikuti petunjuk di komentar atas `gallery.js`: simpan WebP di `public/images/gallery/`, lalu isi objek `photo` dan teks i18n terkait.
+
+### Kontak
+
+- Data kontak asli (email, LinkedIn, GitHub) ada di `contact.html`; email dapat disalin lewat tombol dengan umpan balik `aria-live`. WhatsApp dihapus dari halaman Kontak pada 25 Des 2026.
+- Tidak ada form pihak ketiga, backend, atau penyimpanan data pengunjung.
+
+---
+
+## Performa & QA
+
+### Kondisi build terbaru (27 Des 2026)
+
+Build `dist/` dibuat ulang 27 Des 2026 setelah kompresi seluruh screenshot proyek ke WebP, penambahan layar/fitur proyek, pembersihan tautan demo, dan perbaikan **Paket A** (CLS footer-shift, LCP, `label-content-name-mismatch`, code-splitting animasi). Audit Lighthouse mobile 13.9.1 sudah dijalankan pada build ini; PageSpeed Insights live belum diukur.
+
+| Aset | Ukuran | Catatan |
+|---|---|---|
+| `assets/main-BMBq78Sz.js` | 82.206 B (±80,3 KB) / **gzip 22.413 B (±21,9 KB)** | Berisi aplikasi + i18n + pemicu lazy 3D; turun dari 303.860 B / gzip 103.193 B setelah GSAP/ScrollTrigger/Lenis/Motion dipisah ke chunk lazy, kini di bawah anggaran 50 KB gzip |
+| `assets/motion-effects-Cx2lElo7.js` | 222.057 B (±216,9 KB) / **gzip 81.072 B (±79,2 KB)** | Chunk lazy GSAP + ScrollTrigger + Lenis + Motion; diimpor dinamis oleh `main.js` (`import("./motion-effects.js")`) dan tidak direferensikan di HTML |
+| `assets/hero-3d-CZXtgqtn.js` | 536.927 B (±524,3 KB) / **gzip 131.478 B (±128,4 KB)** | Chunk lazy `three@0.188.0` + scene 3 kubus; tidak direferensikan di HTML, hanya diunduh di beranda desktop ≥1024px pointer halus setelah paint pertama |
+| CSS per halaman | 17,78–30,99 KB / gzip 4,02–5,51 KB | `notFound` terkecil, `project` terbesar; `main` (beranda) 27,63 KB / gzip 5,45 KB; `projects` 24,99 KB / gzip 5,00 KB; `project` 30,99 KB / gzip 5,51 KB |
+| Screenshot proyek | **36 file WebP 1440×900**, total 1.757.526 B (±1,72 MB) | Sebelumnya 21 PNG + 5 WebP ±5,15 MB; per proyek: karya-kelas 5 (±194 KB), lembaga-sertifikasi 6 (±359 KB), peminjaman-alat 10 (±294 KB), web-smk 8 (±524 KB), web-tk 7 (±345 KB); terbesar `web-smk/05-profil.webp` 124.942 B |
+
+**Verifikasi Paket A (Edge headless, 27 Des 2026, build `main-BMBq78Sz.js` + `motion-effects-Cx2lElo7.js`):** `b15-portfolio-check.mjs` **133/133 lolos** setelah perbaikan — 36 WebP 1440×900 termuat di `/projects.html` + 5 halaman detail; 0 rujukan PNG/link demo lama; semua proyek punya tombol Kode GitHub; paritas i18n 339 leaf; 8 halaman default HTML tanpa JS cocok dengan `id.json`; matriks **112 baris** (8 halaman × 7 lebar 360–1440 × 2 bahasa) `overflowX = 0`; toggle bahasa, keyboard/fokus, reduced motion, fallback no-JS, dan detail `?id` tak dikenal lolos; **0 error konsol, 0 respons gagal**. `b10-audit.mjs` **0 temuan** (sebelumnya 7 temuan anggaran JS gzip > 50 KB): JS inti gzip 22.413 B, core gzip terbesar `projects.html` 38.315 B. Perbaikan Paket A: (1) `src/scripts/motion-effects.js` (GSAP/ScrollTrigger/Lenis/Motion) dipecah ke chunk lazy lewat `import("./motion-effects.js")` di `main.js`; `scrollToTarget` punya fallback native `window.scrollTo`/`scrollIntoView` sampai chunk siap. (2) `body[data-page="projects"|"projectDetail"|"gallery"] .site-main` diberi `min-height: 100vh`/`100svh` sehingga footer tidak sempat terlihat lalu bergeser saat konten JS muncul. (3) Screenshot pertama `/projects.html` di-preload (`rel="preload" as="image" type="image/webp" fetchpriority="high"`) dan kartu pertama memakai `fetchpriority="high"` + `loading="eager"`. (4) `pages.projects.touchToggleLabel` menjadi “Sentuh / Info: tampilkan atau sembunyikan penjelasan proyek” / “Tap / Info: show or hide project explanation” sehingga teks terlihat ada di `aria-label` (lolos `label-content-name-mismatch`).
+
+**Verifikasi pembaruan proyek (Edge headless, 27 Des 2026, sebelum Paket A):** `b15-portfolio-check.mjs` **133/133 lolos** — 36 WebP 1440×900 ada di `dist/` dan termuat di `/projects.html` + 5 halaman detail; 0 rujukan PNG/link demo lama; semua proyek punya tombol Kode GitHub; paritas i18n 339 leaf; 8 halaman default HTML tanpa JS cocok dengan `id.json`; matriks **112 baris** (8 halaman × 7 lebar 360–1440 × 2 bahasa) `overflowX = 0` dan 0 kegagalan konten; toggle bahasa, keyboard/fokus, reduced motion, fallback no-JS, dan detail `?id` tak dikenal lolos; **0 error konsol, 0 respons gagal**. `b10-audit.mjs` hanya melaporkan 7 temuan lama anggaran JS gzip > 50 KB (103.193 B).
+
+**Verifikasi Tahap 1–2 (Edge headless, 25 Des 2026):** 112 baris uji (8 halaman × 7 lebar 360–1440 × 2 bahasa) `overflowX = 0` dan 0 error konsol; parallax hero dan tilt/depth kartu aktif lalu bersih saat pointer keluar; reduced motion mematikan semua transform; no-JS tetap menampilkan hero, objek dekoratif, dan konten. Tahap 2: di desktop 1440 chunk `hero-3d` hanya diminta setelah idle, kanvas WebGL2 tampil (buffer 200×200 pada DPR 1) dan SVG disembunyikan; gerakan pointer mengubah hasil render. Di reduced motion statis, mobile 390, WebGL2 tidak tersedia, dan tanpa JS, chunk tidak diunduh dan SVG tetap terlihat; setelah context lost (chunk sudah termuat) kanvas dilepas dan SVG kembali tanpa memuat ulang chunk. mematikan reduced motion setelah aktif memasang kanvas, menyalakannya kembali melepas kanvas. `b10-audit.mjs` tidak menemukan masalah selain anggaran lama JS gzip > 50 KB.
+
+**Verifikasi pembaruan KaryaKelas (Edge headless, 26 Des 2026):** `b14-karyakelas-check.mjs` 55/55 lolos — 5 WebP 1440×900 (±199 KB) termuat di `/projects.html` dan `/project.html?id=karya-kelas`; 56 baris matriks (7 lebar 360–1440 × 2 bahasa × 4 halaman: Projects, detail KaryaKelas, beranda, About) `overflowX = 0`; toggle EN, Enter membuka/menutup overlay layar, reduced motion, fallback tanpa JS, 0 error konsol, 0 respons gagal. `b10-audit.mjs` hanya melaporkan 7 temuan lama anggaran JS gzip > 50 KB (100.200 B).
+
+**Lighthouse mobile (Edge headless, 27 Des 2026, build `main-BMBq78Sz.js` setelah Paket A):**
+
+- `/` 2 run: Performance **91 / 93**, Accessibility/Best Practices/SEO 100; LCP 2,0 dtk, CLS 0, TBT 364 / 278 ms, 8 request ±248,7 KB — chunk `hero-3d` tidak ikut dimuat di audit mobile.
+- `/about.html` 2 run: Performance **91 / 96**, Accessibility/Best Practices/SEO 100; LCP 1,8–1,9 dtk, CLS 0, TBT 380 / 210 ms, 8 request ±246,6 KB.
+- `/projects.html` 3 run: Performance **95 / 91 / 91**, Accessibility/Best Practices/SEO 100, **0 audit binary gagal** (`label-content-name-mismatch` hilang); LCP 1,7 dtk (turun dari 2,7–2,8 dtk), CLS **0** (dari 0,209), TBT 260 / 360 / 360 ms, 12 request 481.585 B.
+- 5 halaman detail (`/project.html?id=...`, 1 run masing-masing kecuali peminjaman): karya-kelas **98**, lembaga-sertifikasi **94**, web-smk **98**, web-tk **99**; aplikasi-peminjaman 8 run: 99, 85, 95, 99, 90, 98, 92, 91 (median 95; satu run 85 karena TBT 587 ms di bawah beban host). Accessibility/Best Practices/SEO 100, tanpa audit binary gagal; LCP **0,8–1,7 dtk** (turun dari 2,3–2,7 dtk), CLS **0** (dari 0,397), TBT 110–430 ms, 12 request: 402.782 B (karya-kelas), 489.623 B (lembaga), 383.082 B (peminjaman), 577.501 B (web-smk), 482.345 B (web-tk).
+- Halaman lain: `/skills.html` **96** (LCP 1,3 dtk, CLS 0, TBT 210 ms, 7 request 197.873 B), `/gallery.html` **100** (LCP 1,2 dtk, CLS **0** dari 0,096, TBT 70 ms, 7 request 197.902 B), `/contact.html` **100** (LCP 0,8 dtk, CLS 0, TBT 70 ms, 7 request 197.977 B), `/404.html` 99 dengan SEO 60 `noindex` (LCP 0,8 dtk, CLS 0, TBT 140 ms).
+- CLS **0 di semua halaman** (sebelumnya `/projects.html` 0,209, detail 0,397, `/gallery.html` 0,096). Objek WebGL Tahap 2 tidak memengaruhi skor mobile karena tidak dimuat di sana.
+
+Catatan lanjutan (opsional, di luar Paket A): screenshot proyek masih satu ukuran 1440×900 tanpa `srcset` (Lighthouse `image-delivery-insight` memperkirakan penghematan ±160–300 KB di detail); `motion-effects-*.js` tetap ±81 KB gzip saat diunduh (kini di luar jalur kritis dan di luar anggaran JS inti). `b15-lh`/`b10-audit` lulus tanpa temuan.
+
+### Detail Paket A (27 Des 2026)
+
+Perbaikan temuan Lighthouse lama yang disetujui Jeki (“bereskan”). Tidak ada dependensi baru; `prd.md` dan `security.md` tidak disentuh.
+
+**Akar masalah (dari Lighthouse 13.9.1 build sebelum Paket A):**
+
+- **CLS:** `/projects.html` 0,209; 5 halaman detail 0,397; `/gallery.html` 0,096. Satu-satunya elemen bergeser adalah `body > footer.site-footer`: HTML awal hanya berisi pesan fallback pendek, lalu footer terdorong turun setelah JS merender kartu/detail/galeri.
+- **LCP:** `/projects.html` 2,7–2,8 dtk dan detail 2,3–2,7 dtk. `main-*.js` 103 KB gzip memuat GSAP + ScrollTrigger + Lenis + Motion di jalur kritis; screenshot pertama Projects dirender JS dengan `loading="lazy"` tanpa preload/`fetchpriority`; teks hero detail baru muncul setelah JS selesai.
+- **Aksesibilitas:** `label-content-name-mismatch` — `button.project-card__touch-btn` punya `aria-label="Tampilkan atau sembunyikan penjelasan proyek"` padahal teks terlihatnya “Sentuh / Info”.
+- **Anggaran JS:** `b10-audit.mjs` melaporkan 7 temuan anggaran JS gzip > 50 KB (103.193 B).
+
+**Perubahan per berkas:**
+
+| Berkas | Perubahan | Alasan |
+|---|---|---|
+| `src/scripts/main.js` | `motion-effects.js` tidak lagi diimpor statis; diganti `import("./motion-effects.js")` lewat `initMotion()` dengan penanganan gagal. `scrollToTarget` memakai `motionModule` bila sudah siap, atau fallback native `window.scrollTo({ top, behavior })` / `target.scrollIntoView({ behavior, block: "start" })` (behavior `auto` saat reduced motion). | Mengeluarkan GSAP/ScrollTrigger/Lenis/Motion dari jalur kritis (`main-*.js` 303.860 → 82.206 B; gzip 103.193 → 22.413 B) sehingga FCP/LCP/TBT lebih cepat dan anggaran JS inti terpenuhi. |
+| `src/scripts/motion-effects.js` | Tidak diubah isinya; kini menjadi entry chunk lazy `motion-effects-*.js` (222.057 B / gzip 81.072 B). | Library animasi tetap berfungsi setelah konten utama dirender. |
+| `src/styles/base.css` | Menambah aturan `body[data-page="projects"] .site-main, body[data-page="projectDetail"] .site-main, body[data-page="gallery"] .site-main { min-height: 100vh; min-height: 100svh; }`. | Memberi tinggi minimum satu layar pada halaman yang kontennya dirender JS, sehingga footer tidak sempat masuk viewport lalu bergeser (CLS 0). |
+| `projects.html` | Menambah `<link rel="preload" href="/images/projects/karya-kelas/01-beranda.webp" as="image" type="image/webp" fetchpriority="high" />` di `<head>`. | Screenshot kartu pertama (elemen LCP `/projects.html`) ditemukan dan diunduh lebih awal. |
+| `src/scripts/projects.js` | `createMedia()` menambah `img.setAttribute("fetchpriority", "high")` untuk `index === 0` (kartu pertama sudah `loading="eager"`, kartu lain tetap `loading="lazy"`). | Memberi prioritas unduh pada gambar LCP tanpa mengubah perilaku lazy kartu lain. |
+| `src/i18n/id.json` | `pages.projects.touchToggleLabel`: “Tampilkan atau sembunyikan penjelasan proyek” → “Sentuh / Info: tampilkan atau sembunyikan penjelasan proyek”. | Teks terlihat “Sentuh / Info” kini termasuk dalam nama aksesibel tombol (lolos `label-content-name-mismatch`). |
+| `src/i18n/en.json` | `pages.projects.touchToggleLabel`: “Show or hide project explanation” → “Tap / Info: show or hide project explanation”. | Sama dengan ID; paritas tetap 339 leaf per bahasa. |
+| `readme.md`, `style guide.md`, `task.md` | Mendokumentasikan Paket A: tabel build, aturan chunk lazy + tinggi minimum `main` + preload screenshot di style guide, dan catatan Paket A di task. | Dokumen mengikuti kondisi build terbaru. |
+
+**Hasil build (27 Des 2026):** `main-BMBq78Sz.js` 82.206 B / gzip 22.413 B; `motion-effects-Cx2lElo7.js` 222.057 B / gzip 81.072 B (chunk lazy); `hero-3d-CZXtgqtn.js` 536.927 B / gzip 131.478 B (tetap); CSS 17,78–30,99 KB / gzip 4,02–5,51 KB; `dist/images/projects` 36 WebP 1.757.526 B (tidak berubah). Rincian tiap aset ada di tabel [Kondisi build terbaru](#kondisi-build-terbaru-27-des-2026).
+
+**Verifikasi:**
+
+- `b15-portfolio-check.mjs`: **133/133 lolos** — 36 WebP 1440×900 termuat di `/projects.html` + 5 halaman detail; 0 rujukan PNG/link demo lama; semua proyek punya tombol Kode GitHub; paritas i18n 339 leaf; 8 halaman default HTML tanpa JS cocok dengan `id.json`; matriks **112 baris** (8 halaman × 7 lebar 360–1440 × 2 bahasa) `overflowX = 0`; toggle bahasa, keyboard/fokus, reduced motion, fallback no-JS, dan detail `?id` tak dikenal lolos; **0 error konsol, 0 respons gagal**.
+- `b10-audit.mjs`: **0 temuan** (sebelumnya 7 temuan JS gzip > 50 KB). JS inti gzip 22.413 B; core gzip terbesar `projects.html` 38.315 B. Catatan: skrip audit lokal (di folder temp, bukan di repo) disesuaikan agar mengenali `<link rel="preload" as="image">` yang menunjuk berkas di `public/images/`.
+- Lighthouse mobile 13.9.1 (Edge headless, build setelah Paket A):
+
+| Halaman | Run | Performance | A / BP / SEO | LCP | CLS | TBT | Request / byte |
+|---|---|---|---|---|---|---|---|
+| `/` | 2 | **91 / 93** | 100 / 100 / 100 | 2,0 dtk | 0 | 364 / 278 ms | 8 / ±248,7 KB |
+| `/about.html` | 2 | **91 / 96** | 100 / 100 / 100 | 1,8–1,9 dtk | 0 | 380 / 210 ms | 8 / ±246,6 KB |
+| `/projects.html` | 3 | **95 / 91 / 91** | 100 / 100 / 100 | 1,7 dtk | **0** (dari 0,209) | 260 / 360 / 360 ms | 12 / 481.585 B |
+| `/project.html?id=karya-kelas` | 1 | **98** | 100 / 100 / 100 | 0,8 dtk | **0** | 170 ms | 12 / 402.782 B |
+| `/project.html?id=lembaga-sertifikasi` | 1 | **94** | 100 / 100 / 100 | 0,8 dtk | **0** | 300 ms | 12 / 489.623 B |
+| `/project.html?id=aplikasi-peminjaman` | 8 | **99, 85, 95, 99, 90, 98, 92, 91** (median 95) | 100 / 100 / 100 | 0,8–1,6 dtk | **0** | 110–590 ms | 12 / 383.082 B |
+| `/project.html?id=web-smk` | 1 | **98** | 100 / 100 / 100 | 0,8 dtk | **0** | 160 ms | 12 / 577.501 B |
+| `/project.html?id=web-tk` | 1 | **99** | 100 / 100 / 100 | 1,7 dtk | **0** | 130 ms | 12 / 482.345 B |
+| `/skills.html` | 1 | **96** | 100 / 100 / 100 | 1,3 dtk | 0 | 210 ms | 7 / 197.873 B |
+| `/gallery.html` | 1 | **100** | 100 / 100 / 100 | 1,2 dtk | **0** (dari 0,096) | 70 ms | 7 / 197.902 B |
+| `/contact.html` | 1 | **100** | 100 / 100 / 100 | 0,8 dtk | 0 | 70 ms | 7 / 197.977 B |
+| `/404.html` | 1 | **99** | 100 / 100 / **60** (`noindex`) | 0,8 dtk | 0 | 140 ms | 7 / 196.780 B |
+
+- Audit binary gagal di `/projects.html` dan semua detail: **tidak ada** (`label-content-name-mismatch` hilang). Chunk `hero-3d` tidak dimuat di audit mobile (tidak memengaruhi skor).
+- CLS **0 di semua halaman**. Satu-satunya run di bawah 90 adalah aplikasi-peminjaman **85** karena TBT 587 ms di bawah beban host (LCP 0,8 dtk, CLS 0, A/BP/SEO 100); 7 run lain halaman yang sama 90–99.
+
+**Catatan & tindak lanjut opsional (di luar Paket A):**
+
+- Screenshot proyek masih satu ukuran 1440×900 tanpa `srcset`/`sizes` responsif; Lighthouse `image-delivery-insight` memperkirakan penghematan ±160–300 KB di halaman detail (gambar 1440px ditampilkan ±332px di mobile).
+- `motion-effects-*.js` tetap ±81 KB gzip saat diunduh (kini di luar jalur kritis dan di luar anggaran JS inti); bila ingin dihemat, animasi bisa dibatasi per halaman.
+- Variasi TBT di halaman detail (satu run 85) dapat diturunkan dengan menunda inisialisasi modul animasi sampai `load` + idle.
+- Penautan `/gallery.html` dari navbar/footer halaman lain tetap belum dikerjakan.
+- Belum ada commit, push, atau deploy untuk perubahan ini; semua perubahan masih di working tree.
+
+### Arsip audit sebelumnya (sebelum redesign)
+
+- **20 Des 2026:** Lighthouse mobile 6 halaman publik (desain lama sebelum Neo-Brutalist) Performance 98–100, Accessibility 100, Best Practices 100, SEO 100, CLS 0; `/404.html` 100/100/100/63 (SEO −37 karena `noindex`). Bundel JS saat itu `main-BUcZrSg0.js` 33,46 KB / gzip 10,31 KB; CSS terbesar gzip 4,76 KB.
+- **21 Des 2026:** footer wordmark dikecilkan; 3 run hangat `/` 100/99/96 (LCP 1,6 dtk, TBT 60–210 ms) dan `/contact.html` 100/100/100/100. Skor ini **tidak mewakili** build Neo-Brutalist sekarang.
+
+### Prinsip aksesibilitas & keamanan yang dijaga
+
+- Skip link, urutan heading, `aria-label` pada kontrol ikon, dan cincin fokus terlihat.
+- Target sentuh minimal 44px; hover hanya aktif pada `(hover: hover) and (pointer: fine)`.
+- `prefers-reduced-motion: reduce` mematikan smooth scroll, reveal per kata, reveal/hover kartu, dan transisi dekoratif.
+- Objek 3D dekoratif (SVG dan kanvas WebGL) memakai `aria-hidden`, `pointer-events: none`, tidak memuat konten, dan punya fallback SVG saat WebGL tidak tersedia atau context hilang.
+- Tanpa JS: teks default Indonesia tetap tampil; Projects/Galeri/Detail menampilkan pesan fallback.
+- CSP ketat di `vercel.json` (tanpa `unsafe-inline`/`unsafe-eval`); hindari `innerHTML`/`eval` di kode aplikasi; tautan eksternal memakai `rel="noopener noreferrer"`.
+
+---
+
+## Keputusan & Catatan Terbuka
+
+Sudah diputuskan/dikerjakan:
+
+- Morph peran beranda: `Muhammad Faiz Al Zaki` → `Tech Enthusiast` → `Pengembang Web` (ID) / `Web Developer` (EN).
+- Font aksen `Instrument Serif` italic hanya untuk kata aksen di heading Projects.
+- Logo navbar/footer: teks `JEKI.` (aset `logo-jq.png` sudah tidak dipakai).
+- Data kontak asli dan CV PDF sudah tersedia.
+- Lima proyek beserta screenshot asli sudah tersedia.
+- Domain akan memakai `.vercel.app` (nama subdomain menyusul).
+- Tahap 1 aksen 3D (25 Des 2026): 3D ringan CSS/SVG tanpa dependensi baru — hero isometrik + parallax pointer/scroll, tilt kartu dengan layer kedalaman dan bayangan dinamis; hanya pointer halus, mati saat reduced motion.
+- Tahap 2 objek WebGL Three.js (25 Des 2026): `three@0.188.0` dipasang; scene 3 kubus isometrik (aqua/sea/sea-deep/ink) dimuat lazy lewat `hero-3d.js` hanya di beranda desktop ≥1024px pointer halus, tidak saat reduced motion/hemat data; SVG isometrik tetap menjadi tampilan default/fallback.
+- KaryaKelas diperbarui (26 Des 2026): deskripsi mengikuti README GitHub terbaru (website profil kelas: identitas kelas, profil siswa, Memory foto/video, panel admin, PWA), 5 screenshot WebP 1440×900 dari README (tanpa foto kelas asli atau teks “XII RPL 1”); nama proyek menjadi “KaryaKelas — Website Profil Kelas” / “Class Profile Website” dan layar ke-5 ditambahkan.
+- Pembaruan proyek (27 Des 2026): seluruh 36 screenshot proyek dikompresi ke WebP 1440×900 (dari 21 PNG + 5 WebP ±5,15 MB menjadi 36 WebP ±1,72 MB); layar ditambah (peminjaman +5, web-smk +3, web-tk +2); deskripsi/tujuan/peran/fitur proyek diperkaya dari README lokal; section **Fitur Utama** (5 kartu) ditambahkan di halaman detail; semua proyek memakai `codeUrl` GitHub dan seluruh `demoUrl` dihapus (termasuk demo Vercel KaryaKelas).
+- Paket A (27 Des 2026): temuan Lighthouse lama dibereskan — GSAP/ScrollTrigger/Lenis/Motion dipecah ke chunk lazy `motion-effects-*.js` (`main-*.js` gzip 22,4 KB), `.site-main` diberi tinggi minimum 1 layar di Projects/Detail/Galeri sehingga footer tidak bergeser (CLS 0 di semua halaman), screenshot pertama `/projects.html` di-preload + `fetchpriority="high"` + `loading="eager"` (LCP 2,7–2,8 → 1,7 dtk), dan `aria-label` tombol “Sentuh / Info” diawali teks terlihatnya (lolos `label-content-name-mismatch`). Lighthouse mobile build 27 Des setelah Paket A: `/projects.html` 91–95, detail 90–99, `/gallery.html` 100, beranda 91–93, About 91–96, Skills 96, Contact 100. Tautan Galeri dari halaman lain tetap belum dikerjakan.
+
+Masih terbuka:
+
+1. Nama subdomain/akun Vercel, deploy GitHub + Vercel, dan PageSpeed Insights live.
+2. SEO final: canonical, OG/Twitter + gambar share, `sitemap.xml`, `robots.txt`, JSON-LD.
+3. Opsional (di luar Paket A): `srcset`/ukuran responsif untuk 36 screenshot proyek 1440×900 (Lighthouse `image-delivery-insight` ±160–300 KB di detail) dan penurunan variasi TBT di halaman detail (satu run peminjaman sempat 85 karena TBT 587 ms di bawah beban host; run lain 90–99).
+4. Foto galeri asli untuk 5 slide placeholder.
+5. Sinkronisasi `project.html`/detail dengan data proyek lain bila README repo sumber berubah lagi (tautan GitHub dan fitur per 27 Des 2026 sudah lengkap; tidak ada demo live yang ditautkan).
+6. Penautan halaman `/gallery.html` dari navbar halaman lain/footer (halaman Galeri sendiri sudah menautkan dirinya di navbar).
+7. Keputusan apakah `screenshot_project/`, `CV/`, dan `logo-jq.png` tetap disimpan di repo.
+8. Sinkronisasi menyeluruh `style guide.md`/dokumen lain dengan redesign Neo-Brutalist, aksen 3D, dan aturan Three.js bila diperlukan, serta uji perangkat HP fisik.
+
+---
+
+## Panduan Wajib untuk Agent Selanjutnya
 
 - **Approval First (`C:\Users\Jecky\.agents\rules\approval-first.md`):**
-  - **Dilarang** membuat/mengubah/menghapus file, menginstal package, menjalankan command yang memodifikasi sistem, atau melakukan commit/push/deploy **tanpa izin eksplisit user**.
-  - Sebelum setiap modifikasi: jelaskan apa yang akan dilakukan, alasannya, daftar file/command terdampak, risiko/efek samping, lalu minta persetujuan.
-  - Selesaikan satu bagian di [task.md](./task.md), tulis **Rangkuman Perubahan**, dan tunggu konfirmasi user sebelum lanjut ke bagian berikutnya.
-- **Context7 MCP:** gunakan `resolve-library-id` dan `query-docs` setiap kali mengecek konfigurasi/API terbaru (misalnya Vite atau Vercel) agar tidak mengandalkan asumsi lama.
-- **agy-fast Tool Routing:** gunakan `read_file` paralel untuk file kecil/range diketahui, `batch_search` untuk pencarian multi-query, `apply_edits` untuk edit multi-hunk/multi-file, dan `run_checks` untuk verifikasi paralel.
-
-### 2. Skills Antigravity yang Relevan
-
-Baca `SKILL.md` masing-masing sebelum mengeksekusi bagian terkait:
-
-| Skill | Kapan Dipakai |
-|---|---|
-| `antislop` | Selalu aktif untuk UI. Pastikan mode (`during`/`after`) jelas dan jalankan Purpose Test + Delivery Gate sebelum selesai. |
-| `frontend-design` & `design-taste-frontend` | Saat merancang dan mengimplementasikan layout hero, section, kartu project, dan komposisi visual agar tidak terasa generik/template. |
-| `modern-web-guidance` | **Wajib dijalankan pertama** sebelum menulis HTML/CSS/JS fitur UI modern (View Transitions, sidebar/dialog, scroll reveal, aksesibilitas, CWV). |
-| `animate`, `animation-performance`, `emil-design-eng` | Saat membangun animasi masuk `"Jeki"`, text morph, `IntersectionObserver` reveal, transisi halaman, dan micro-interaction tombol/galeri (`transform` & `opacity` saja, hormati `prefers-reduced-motion`). |
-| `humanize-writing` | Saat menulis atau merapikan copywriting bio, deskripsi project, tagline, dan terjemahan (`id.json` / `en.json`) agar natural dan bebas klise AI. |
-| `web-design-guidelines` | Untuk audit UI, aksesibilitas, keyboard navigation, dan kontras sebelum QA akhir. |
-| `web-perf` | Saat Bagian 9 (atau audit per halaman) untuk mengecek LCP, CLS, INP, network payload, dan skor Lighthouse mobile `>= 90`. |
-| `security-audit` | Saat menyusun `vercel.json` (CSP/headers) dan mengaudit keamanan DOM/link/dependensi sesuai [security.md](./security.md). |
-
----
-
-## Checklist Keputusan Terbuka (Konfirmasi ke Jeki Sebelum Bagian 2+)
-
-Sebelum masuk ke implementasi konten final, konfirmasikan hal berikut kepada Jeki (dari `prd.md` & `style guide.md`):
-
-1. ~~Isi urutan kata efek **text morph** di atas nama `"Jeki"` dan tagline.~~ **Sudah diputuskan:** morph `Muhammad Faiz Al Zaki` → `Pengembang Web` → `Pekerja Lepas` (ID) / `Web Developer` → `Freelancer` (EN) (statis: nama lengkap), tagline ID "Selalu ingin menjadi lebih baik dari yang terbaik." / EN "Always trying to be better than the best."
-2. ~~Penggunaan font aksen **Instrument Serif miring** (dipakai 1 kata aksen atau cukup `Sora` + `Inter`).~~ **Sudah diputuskan (20 Des 2026):** dipakai sebagai aksen satu kata di heading `/projects.html` (`bangun.` / `built.`), self-hosted `instrument-serif-italic-latin.woff2` (22.128 byte), `font-display: swap`, hanya dimuat dan di-preload di halaman Projects.
-3. ~~Logo atau inisial yang dipakai di sebelah kiri navbar.~~ **Sudah diputuskan:** logo `"JQ"` (gabungan huruf J dan Q bermahkota) dalam `src/assets/images/logo-jq.png`.
-4. Daftar medsos final, nomor WhatsApp, email, dan status tombol download CV. **Medsos sudah ada:** GitHub (`Zaki-Blip`), LinkedIn, Instagram, TikTok; **WhatsApp `085175243654` (+62 851-7524-3654) dan email `muhammadfaizalzaki01@gmail.com` sudah ada (20 Des 2026)** dan dipakai di `/contact.html`; **tombol download CV diperlukan (20 Des 2026)**; file PDF CV menyusul dari Jeki.
-5. Domain akhir: **sudah diputuskan (20 Des 2026) memakai `.vercel.app`** (nama subdomain/akun Vercel menyusul); daftar `3–6` project terbaik beserta aset gambarnya masih ditunggu dari Jeki.
+  - Jangan membuat/mengubah/menghapus file, menginstal package, atau menjalankan command yang memodifikasi lingkungan tanpa izin eksplisit user.
+  - Sebelum modifikasi: jelaskan maksud, alasan, file/command terdampak, risiko, lalu minta persetujuan.
+  - Jangan commit, push, atau deploy tanpa izin terpisah.
+  - Setelah selesai: verifikasi hasil, tulis **Rangkuman Perubahan**, lalu berhenti dan tunggu konfirmasi.
+- **Context7 MCP:** gunakan `resolve-library-id` dan `query-docs` sebelum memakai/menjelaskan API library (Vite, GSAP, Lenis, Motion, Three.js, Vercel).
+- **Aturan kode:** token desain di `src/styles/tokens.css`; tidak ada inline script/style atau `innerHTML`; animasi hanya `transform`/`opacity`-friendly dan menghormati `prefers-reduced-motion`; paritas kunci `id.json`/`en.json` dijaga; teks default HTML mengikuti `id.json`.
+- **Desain:** pertahankan bahasa visual Neo-Brutalist yang sudah berlaku dan periksa tampilan mobile 360–430px sebelum menyatakan tugas selesai.

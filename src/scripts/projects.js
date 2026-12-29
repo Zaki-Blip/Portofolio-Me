@@ -1,87 +1,331 @@
 /**
- * Sumber tunggal data proyek (Bagian 4).
- *
- * Tiga entri di bawah adalah CONTOH yang jelas ditandai di tampilan:
- * - screenshot: null  -> kartu menggambar placeholder gradasi + nama proyek.
- * - demoUrl/codeUrl: null -> tombol Demo/Kode tidak dirender sama sekali.
- *
- * Untuk mengganti dengan proyek asli:
- * 1. Isi teks di src/i18n/id.json dan en.json pada
- *    pages.projects.items.<key> (name, purpose, description, previewAlt).
- * 2. Simpan screenshot WebP rasio 16:10 (1600x1000 px, sRGB, ±100-180 KB)
- *    di public/images/projects/, lalu isi:
- *    screenshot: {
- *      src: "/images/projects/nama-proyek-1600.webp",
- *      srcset: "/images/projects/nama-proyek-800.webp 800w, /images/projects/nama-proyek-1600.webp 1600w",
- *      sizes: "(min-width: 1024px) 540px, calc(100vw - 72px)",
- *      width: 1600,
- *      height: 1000,
- *      altKey: "pages.projects.items.aplikasiKasir.previewAlt",
- *    }
- * 3. Isi demoUrl dan/atau codeUrl dengan URL http(s) asli. Hanya tautan yang
- *    valid yang dirender sebagai tombol.
+ * Sumber tunggal data proyek dan renderer halaman Projects.
+ * Setiap proyek punya daftar `screens` lengkap untuk halaman detail (/project.html?id=...).
  */
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 
 export const PROJECTS = [
   {
-    id: "aplikasi-peminjaman",
-    key: "aplikasiPeminjaman",
-    tone: "sea",
-    featured: true,
-    screenshot: null,
-    demoUrl: null,
-    codeUrl: null,
-    tech: ["laravel", "filament", "mysql"],
-  },
-  {
     id: "karya-kelas",
     key: "karyaKelas",
     tone: "aqua",
-    featured: false,
-    screenshot: null,
+    featured: true,
+    screenshot: {
+      src: "/images/projects/karya-kelas/01-beranda.webp",
+      width: 1440,
+      height: 900,
+      altKey: "pages.projects.items.karyaKelas.previewAlt",
+    },
+    featureKeys: [
+      "pages.projects.items.karyaKelas.features.0",
+      "pages.projects.items.karyaKelas.features.1",
+      "pages.projects.items.karyaKelas.features.2",
+      "pages.projects.items.karyaKelas.features.3",
+      "pages.projects.items.karyaKelas.features.4",
+    ],
+    screens: [
+      {
+        src: "/images/projects/karya-kelas/01-beranda.webp",
+        titleKey: "pages.projects.items.karyaKelas.screens.0.title",
+        descKey: "pages.projects.items.karyaKelas.screens.0.desc",
+      },
+      {
+        src: "/images/projects/karya-kelas/02-memory.webp",
+        titleKey: "pages.projects.items.karyaKelas.screens.1.title",
+        descKey: "pages.projects.items.karyaKelas.screens.1.desc",
+      },
+      {
+        src: "/images/projects/karya-kelas/03-profil.webp",
+        titleKey: "pages.projects.items.karyaKelas.screens.2.title",
+        descKey: "pages.projects.items.karyaKelas.screens.2.desc",
+      },
+      {
+        src: "/images/projects/karya-kelas/04-tentang.webp",
+        titleKey: "pages.projects.items.karyaKelas.screens.3.title",
+        descKey: "pages.projects.items.karyaKelas.screens.3.desc",
+      },
+      {
+        src: "/images/projects/karya-kelas/05-alur-peran.webp",
+        titleKey: "pages.projects.items.karyaKelas.screens.4.title",
+        descKey: "pages.projects.items.karyaKelas.screens.4.desc",
+      },
+    ],
     demoUrl: null,
-    codeUrl: null,
-    tech: ["nextjs", "typescript", "prisma"],
+    codeUrl: "https://github.com/Zaki-Blip/KaryaKelas",
+    tech: ["nextjs", "react", "typescript", "prisma", "mysql", "vercel"],
+  },
+  {
+    id: "lembaga-sertifikasi",
+    key: "lembagaSertifikasi",
+    tone: "sea",
+    featured: false,
+    screenshot: {
+      src: "/images/projects/lembaga-sertifikasi/beranda.webp",
+      width: 1440,
+      height: 900,
+      altKey: "pages.projects.items.lembagaSertifikasi.previewAlt",
+    },
+    featureKeys: [
+      "pages.projects.items.lembagaSertifikasi.features.0",
+      "pages.projects.items.lembagaSertifikasi.features.1",
+      "pages.projects.items.lembagaSertifikasi.features.2",
+      "pages.projects.items.lembagaSertifikasi.features.3",
+      "pages.projects.items.lembagaSertifikasi.features.4",
+    ],
+    screens: [
+      {
+        src: "/images/projects/lembaga-sertifikasi/beranda.webp",
+        titleKey: "pages.projects.items.lembagaSertifikasi.screens.0.title",
+        descKey: "pages.projects.items.lembagaSertifikasi.screens.0.desc",
+      },
+      {
+        src: "/images/projects/lembaga-sertifikasi/masuk.webp",
+        titleKey: "pages.projects.items.lembagaSertifikasi.screens.1.title",
+        descKey: "pages.projects.items.lembagaSertifikasi.screens.1.desc",
+      },
+      {
+        src: "/images/projects/lembaga-sertifikasi/dashboard-admin.webp",
+        titleKey: "pages.projects.items.lembagaSertifikasi.screens.2.title",
+        descKey: "pages.projects.items.lembagaSertifikasi.screens.2.desc",
+      },
+      {
+        src: "/images/projects/lembaga-sertifikasi/dashboard-peserta.webp",
+        titleKey: "pages.projects.items.lembagaSertifikasi.screens.3.title",
+        descKey: "pages.projects.items.lembagaSertifikasi.screens.3.desc",
+      },
+      {
+        src: "/images/projects/lembaga-sertifikasi/kelola-peserta.webp",
+        titleKey: "pages.projects.items.lembagaSertifikasi.screens.4.title",
+        descKey: "pages.projects.items.lembagaSertifikasi.screens.4.desc",
+      },
+      {
+        src: "/images/projects/lembaga-sertifikasi/kelola-skema.webp",
+        titleKey: "pages.projects.items.lembagaSertifikasi.screens.5.title",
+        descKey: "pages.projects.items.lembagaSertifikasi.screens.5.desc",
+      },
+    ],
+    demoUrl: null,
+    codeUrl: "https://github.com/Zaki-Blip/Lembaga_Sertifikasi",
+    tech: ["laravel", "react", "reactrouter", "tailwind", "vite"],
+  },
+  {
+    id: "aplikasi-peminjaman",
+    key: "aplikasiPeminjaman",
+    tone: "warm",
+    featured: false,
+    screenshot: {
+      src: "/images/projects/peminjaman-alat/01-dashboard-admin.webp",
+      width: 1440,
+      height: 900,
+      altKey: "pages.projects.items.aplikasiPeminjaman.previewAlt",
+    },
+    featureKeys: [
+      "pages.projects.items.aplikasiPeminjaman.features.0",
+      "pages.projects.items.aplikasiPeminjaman.features.1",
+      "pages.projects.items.aplikasiPeminjaman.features.2",
+      "pages.projects.items.aplikasiPeminjaman.features.3",
+      "pages.projects.items.aplikasiPeminjaman.features.4",
+    ],
+    screens: [
+      {
+        src: "/images/projects/peminjaman-alat/01-dashboard-admin.webp",
+        titleKey: "pages.projects.items.aplikasiPeminjaman.screens.0.title",
+        descKey: "pages.projects.items.aplikasiPeminjaman.screens.0.desc",
+      },
+      {
+        src: "/images/projects/peminjaman-alat/02-daftar-aset.webp",
+        titleKey: "pages.projects.items.aplikasiPeminjaman.screens.1.title",
+        descKey: "pages.projects.items.aplikasiPeminjaman.screens.1.desc",
+      },
+      {
+        src: "/images/projects/peminjaman-alat/03-detail-peminjaman.webp",
+        titleKey: "pages.projects.items.aplikasiPeminjaman.screens.2.title",
+        descKey: "pages.projects.items.aplikasiPeminjaman.screens.2.desc",
+      },
+      {
+        src: "/images/projects/peminjaman-alat/04-grafik-analitik.webp",
+        titleKey: "pages.projects.items.aplikasiPeminjaman.screens.3.title",
+        descKey: "pages.projects.items.aplikasiPeminjaman.screens.3.desc",
+      },
+      {
+        src: "/images/projects/peminjaman-alat/05-dashboard-peminjam.webp",
+        titleKey: "pages.projects.items.aplikasiPeminjaman.screens.4.title",
+        descKey: "pages.projects.items.aplikasiPeminjaman.screens.4.desc",
+      },
+      {
+        src: "/images/projects/peminjaman-alat/06-masuk.webp",
+        titleKey: "pages.projects.items.aplikasiPeminjaman.screens.5.title",
+        descKey: "pages.projects.items.aplikasiPeminjaman.screens.5.desc",
+      },
+      {
+        src: "/images/projects/peminjaman-alat/07-peran-akses.webp",
+        titleKey: "pages.projects.items.aplikasiPeminjaman.screens.6.title",
+        descKey: "pages.projects.items.aplikasiPeminjaman.screens.6.desc",
+      },
+      {
+        src: "/images/projects/peminjaman-alat/08-pengembalian-denda.webp",
+        titleKey: "pages.projects.items.aplikasiPeminjaman.screens.7.title",
+        descKey: "pages.projects.items.aplikasiPeminjaman.screens.7.desc",
+      },
+      {
+        src: "/images/projects/peminjaman-alat/09-form-peminjaman.webp",
+        titleKey: "pages.projects.items.aplikasiPeminjaman.screens.8.title",
+        descKey: "pages.projects.items.aplikasiPeminjaman.screens.8.desc",
+      },
+      {
+        src: "/images/projects/peminjaman-alat/10-kelola-pengguna.webp",
+        titleKey: "pages.projects.items.aplikasiPeminjaman.screens.9.title",
+        descKey: "pages.projects.items.aplikasiPeminjaman.screens.9.desc",
+      },
+    ],
+    demoUrl: null,
+    codeUrl: "https://github.com/Zaki-Blip/Aplikasi_Peminjaman_Alat",
+    tech: ["laravel", "filament", "mysql"],
   },
   {
     id: "web-smk",
     key: "webSmk",
-    tone: "warm",
+    tone: "sea",
     featured: false,
-    screenshot: null,
+    screenshot: {
+      src: "/images/projects/web-smk/01-beranda.webp",
+      width: 1440,
+      height: 900,
+      altKey: "pages.projects.items.webSmk.previewAlt",
+    },
+    featureKeys: [
+      "pages.projects.items.webSmk.features.0",
+      "pages.projects.items.webSmk.features.1",
+      "pages.projects.items.webSmk.features.2",
+      "pages.projects.items.webSmk.features.3",
+      "pages.projects.items.webSmk.features.4",
+    ],
+    screens: [
+      {
+        src: "/images/projects/web-smk/01-beranda.webp",
+        titleKey: "pages.projects.items.webSmk.screens.0.title",
+        descKey: "pages.projects.items.webSmk.screens.0.desc",
+      },
+      {
+        src: "/images/projects/web-smk/02-spmb.webp",
+        titleKey: "pages.projects.items.webSmk.screens.1.title",
+        descKey: "pages.projects.items.webSmk.screens.1.desc",
+      },
+      {
+        src: "/images/projects/web-smk/03-berita.webp",
+        titleKey: "pages.projects.items.webSmk.screens.2.title",
+        descKey: "pages.projects.items.webSmk.screens.2.desc",
+      },
+      {
+        src: "/images/projects/web-smk/04-kompetensi.webp",
+        titleKey: "pages.projects.items.webSmk.screens.3.title",
+        descKey: "pages.projects.items.webSmk.screens.3.desc",
+      },
+      {
+        src: "/images/projects/web-smk/05-profil.webp",
+        titleKey: "pages.projects.items.webSmk.screens.4.title",
+        descKey: "pages.projects.items.webSmk.screens.4.desc",
+      },
+      {
+        src: "/images/projects/web-smk/06-dasbor-admin.webp",
+        titleKey: "pages.projects.items.webSmk.screens.5.title",
+        descKey: "pages.projects.items.webSmk.screens.5.desc",
+      },
+      {
+        src: "/images/projects/web-smk/07-masuk-admin.webp",
+        titleKey: "pages.projects.items.webSmk.screens.6.title",
+        descKey: "pages.projects.items.webSmk.screens.6.desc",
+      },
+      {
+        src: "/images/projects/web-smk/08-kelola-berita.webp",
+        titleKey: "pages.projects.items.webSmk.screens.7.title",
+        descKey: "pages.projects.items.webSmk.screens.7.desc",
+      },
+    ],
     demoUrl: null,
-    codeUrl: null,
+    codeUrl: "https://github.com/Zaki-Blip/Web_SMK",
     tech: ["laravel", "bootstrap", "mysql"],
   },
   {
     id: "web-tk",
     key: "webTk",
-    tone: "sea",
+    tone: "warm",
     featured: false,
-    screenshot: null,
+    screenshot: {
+      src: "/images/projects/web-tk/01-beranda.webp",
+      width: 1440,
+      height: 900,
+      altKey: "pages.projects.items.webTk.previewAlt",
+    },
+    featureKeys: [
+      "pages.projects.items.webTk.features.0",
+      "pages.projects.items.webTk.features.1",
+      "pages.projects.items.webTk.features.2",
+      "pages.projects.items.webTk.features.3",
+      "pages.projects.items.webTk.features.4",
+    ],
+    screens: [
+      {
+        src: "/images/projects/web-tk/01-beranda.webp",
+        titleKey: "pages.projects.items.webTk.screens.0.title",
+        descKey: "pages.projects.items.webTk.screens.0.desc",
+      },
+      {
+        src: "/images/projects/web-tk/02-profil.webp",
+        titleKey: "pages.projects.items.webTk.screens.1.title",
+        descKey: "pages.projects.items.webTk.screens.1.desc",
+      },
+      {
+        src: "/images/projects/web-tk/03-program.webp",
+        titleKey: "pages.projects.items.webTk.screens.2.title",
+        descKey: "pages.projects.items.webTk.screens.2.desc",
+      },
+      {
+        src: "/images/projects/web-tk/04-ppdb.webp",
+        titleKey: "pages.projects.items.webTk.screens.3.title",
+        descKey: "pages.projects.items.webTk.screens.3.desc",
+      },
+      {
+        src: "/images/projects/web-tk/05-berita.webp",
+        titleKey: "pages.projects.items.webTk.screens.4.title",
+        descKey: "pages.projects.items.webTk.screens.4.desc",
+      },
+      {
+        src: "/images/projects/web-tk/06-galeri.webp",
+        titleKey: "pages.projects.items.webTk.screens.5.title",
+        descKey: "pages.projects.items.webTk.screens.5.desc",
+      },
+      {
+        src: "/images/projects/web-tk/07-masuk-admin.webp",
+        titleKey: "pages.projects.items.webTk.screens.6.title",
+        descKey: "pages.projects.items.webTk.screens.6.desc",
+      },
+    ],
     demoUrl: null,
-    codeUrl: null,
+    codeUrl: "https://github.com/Zaki-Blip/Web_TK",
     tech: ["laravel", "bootstrap", "mysql"],
   },
 ];
 
-const TECH_LABEL_KEYS = {
+export const TECH_LABEL_KEYS = {
   php: "pages.projects.tech.php",
   laravel: "pages.projects.tech.laravel",
   filament: "pages.projects.tech.filament",
   mysql: "pages.projects.tech.mysql",
+  sql: "pages.projects.tech.sql",
+  react: "pages.projects.tech.react",
+  reactrouter: "pages.projects.tech.reactrouter",
   nextjs: "pages.projects.tech.nextjs",
   typescript: "pages.projects.tech.typescript",
+  tailwind: "pages.projects.tech.tailwind",
+  vite: "pages.projects.tech.vite",
+  vercel: "pages.projects.tech.vercel",
   prisma: "pages.projects.tech.prisma",
   javascript: "pages.projects.tech.javascript",
   html: "pages.projects.tech.html",
   css: "pages.projects.tech.css",
   bootstrap: "pages.projects.tech.bootstrap",
-  dart: "pages.projects.tech.dart",
-  flutter: "pages.projects.tech.flutter",
-  java: "pages.projects.tech.java",
 };
 
 const TONE_CLASSES = {
@@ -90,19 +334,19 @@ const TONE_CLASSES = {
   warm: "project-card__shot--warm",
 };
 
-function make(tag, className) {
+export function make(tag, className) {
   const node = document.createElement(tag);
   if (className) node.className = className;
   return node;
 }
 
-function i18nText(tag, className, key) {
+export function i18nText(tag, className, key) {
   const node = make(tag, className);
   node.setAttribute("data-i18n", key);
   return node;
 }
 
-function safeExternalUrl(value) {
+export function safeExternalUrl(value) {
   if (typeof value !== "string" || value.trim() === "") return null;
 
   let url;
@@ -116,7 +360,7 @@ function safeExternalUrl(value) {
   return url.href;
 }
 
-function createTechChip(tech) {
+export function createTechChip(tech) {
   const key = TECH_LABEL_KEYS[tech];
   if (!key) return null;
 
@@ -147,7 +391,8 @@ function createMedia(project, baseKey, index) {
     img.sizes = shot.sizes || "(min-width: 1024px) 540px, calc(100vw - 72px)";
     img.width = Number.isFinite(shot.width) ? shot.width : 1600;
     img.height = Number.isFinite(shot.height) ? shot.height : 1000;
-    img.loading = "lazy";
+    img.loading = index === 0 ? "eager" : "lazy";
+    if (index === 0) img.setAttribute("fetchpriority", "high");
     img.decoding = "async";
     img.setAttribute("data-i18n-alt", shot.altKey || `${baseKey}.previewAlt`);
     media.append(img);
@@ -169,11 +414,29 @@ function createMedia(project, baseKey, index) {
     media.append(placeholder);
   }
 
-  media.append(i18nText("span", "project-card__badge", "pages.projects.exampleBadge"));
+  // Penjelasan interaktif saat gambar disentuh (tap/klik) atau diarahkan kursor (hover)
+  const overlay = make("div", "project-card__overlay");
+  overlay.append(
+    i18nText("p", "project-card__overlay-title", `${baseKey}.touchTitle`),
+    i18nText("p", "project-card__overlay-text", `${baseKey}.touchDesc`),
+  );
+
+  const toggle = make("button", "project-card__touch-btn");
+  toggle.type = "button";
+  toggle.setAttribute("aria-expanded", "false");
+  toggle.setAttribute("data-i18n-label", "pages.projects.touchToggleLabel");
+  toggle.append(i18nText("span", "project-card__touch-hint", "pages.projects.touchHint"));
+
+  toggle.addEventListener("click", () => {
+    const open = media.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", String(open));
+  });
+
+  media.append(overlay, toggle);
   return media;
 }
 
-function createAction(url, labelKey, variant, projectNameKey) {
+export function createAction(url, labelKey, variant, projectNameKey) {
   const safeUrl = safeExternalUrl(url);
   if (!safeUrl) return null;
 
@@ -222,23 +485,26 @@ function createProjectCard(project, index) {
   }
   if (techs.children.length) body.append(techs);
 
-  const demo = createAction(project.demoUrl, "pages.projects.demo", "primary", `${baseKey}.name`);
+  const actions = make("div", "project-card__actions");
+  const detailLink = make("a", "btn btn--primary btn--sm");
+  detailLink.href = `/project.html?id=${encodeURIComponent(project.id)}`;
+  detailLink.append(
+    i18nText("span", null, "pages.projects.detailCta"),
+    document.createTextNode(" "),
+    i18nText("span", "sr-only", `${baseKey}.name`),
+  );
+  actions.append(detailLink);
+
+  const demo = createAction(project.demoUrl, "pages.projects.demo", "secondary", `${baseKey}.name`);
   const code = createAction(project.codeUrl, "pages.projects.code", "secondary", `${baseKey}.name`);
-  if (demo || code) {
-    const actions = make("div", "project-card__actions");
-    if (demo) actions.append(demo);
-    if (code) actions.append(code);
-    body.append(actions);
-  }
+  if (demo) actions.append(demo);
+  if (code) actions.append(code);
+  body.append(actions);
 
   article.append(body);
   return article;
 }
 
-/**
- * Render kartu dari PROJECTS lalu biarkan initI18n() mengisi teksnya.
- * Dipanggil sebelum initI18n() dan initReveal() di main.js.
- */
 export function initProjects() {
   if (document.body.dataset.page !== "projects") return;
 

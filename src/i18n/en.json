@@ -9,7 +9,7 @@
     "langToEn": "Switch to English",
     "langToId": "Switch to Indonesian",
     "ctaContact": "Contact Me",
-    "ctaCv": "CV (PDF Soon)",
+    "ctaCv": "Download CV (PDF)",
     "homeLabel": "Jeki Portfolio, back to home",
     "socialsLabel": "Social media"
   },
@@ -29,111 +29,378 @@
   "pages": {
     "home": {
       "title": "Jeki Portfolio",
-      "description": "The portfolio of Muhammad Faiz Al Zaki (Jeki), a web developer and freelancer.",
-      "roles": ["Muhammad Faiz Al Zaki", "Tech Enthusiast", "Web Developer"],
-      "rolesSr": "Muhammad Faiz Al Zaki, Tech Enthusiast, Web Developer",
-      "tagline": "Software Engineering student and Tech Enthusiast — curious about web, apps, and new tech",
+      "description": "The portfolio of Muhammad Faiz Al Zaki (Jeki), a Software Engineering (RPL) student & Tech Enthusiast based in East Jakarta.",
+      "roles": [
+        "Muhammad Faiz Al Zaki",
+        "Tech Enthusiast",
+        "Web Development"
+      ],
+      "rolesSr": "Muhammad Faiz Al Zaki, Tech Enthusiast, Web Development",
+      "tagline": "Software Engineering student and Tech Enthusiast from East Jakarta — building web projects with Laravel, React, and Next.js",
       "ctaProjects": "See Projects",
       "ctaContact": "Contact Me",
       "photoAlt": "Muhammad Faiz Al Zaki in a blue plaid shirt in front of a mirror wall with hand art.",
       "about": {
         "eyebrow": "About",
         "title": "Grade 12 student & Tech Enthusiast",
-        "lead": "Hi, I’m Muhammad Faiz Al Zaki. People call me Jeki. I’m a grade 12 student at SMKN 64 Jakarta. I study Software Engineering (RPL).",
+        "lead": "Hi, I’m Muhammad Faiz Al Zaki. People call me Jeki. I’m a Software Engineering (RPL) student at SMK Negeri 64 Jakarta interested in web development and seeking an internship (PKL).",
         "cta": "More about me",
         "facts": [
-          { "label": "Status", "value": "Grade 12 · SMKN 64 Jakarta" },
-          { "label": "Interest", "value": "Web & tech exploration" },
-          { "label": "Tools I use", "value": "Laravel, Next.js, Flutter" }
+          {
+            "label": "Status",
+            "value": "Grade 12 · SMKN 64 Jakarta"
+          },
+          {
+            "label": "Location",
+            "value": "East Jakarta"
+          },
+          {
+            "label": "Goal",
+            "value": "Open to PKL & Freelance"
+          }
         ]
       },
       "work": {
         "eyebrow": "Projects",
         "title": "Things I have built",
-        "lead": "Here are four recent projects, from a tool lending app to school websites.",
+        "lead": "Five selected web projects, from KaryaKelas (live) and a student certification app to a tool lending system and school websites.",
         "cta": "See all projects",
         "items": [
-          { "name": "Tool Lending App", "meta": "Laravel · Filament · MySQL" },
-          { "name": "KaryaKelas", "meta": "Next.js · TypeScript · Prisma" },
-          { "name": "SMK Website", "meta": "Laravel · Bootstrap · MySQL" },
-          { "name": "Kindergarten Website", "meta": "Laravel · Bootstrap · MySQL" }
+          {
+            "name": "KaryaKelas — Class Profile Website",
+            "meta": "Next.js · React · TypeScript · Prisma · MySQL"
+          },
+          {
+            "name": "Student Certification Web App",
+            "meta": "Laravel · React · React Router · Tailwind CSS"
+          },
+          {
+            "name": "Tool Lending App",
+            "meta": "Laravel · Filament · MySQL"
+          },
+          {
+            "name": "SMK Website",
+            "meta": "Laravel · Bootstrap · MySQL"
+          },
+          {
+            "name": "Kindergarten Website",
+            "meta": "Laravel · Bootstrap · MySQL"
+          }
         ]
       },
       "skills": {
         "eyebrow": "Skills",
         "title": "Tools I work with",
-        "lead": "I build websites and apps from start to finish",
+        "lead": "Languages, frameworks, databases, and tools I use to build web projects",
         "cta": "See all skills",
-        "groups": ["Backend", "Web", "Mobile & more"]
+        "groups": [
+          "Languages",
+          "Frameworks",
+          "Database",
+          "Tools",
+          "Soft Skills"
+        ]
       },
       "contact": {
         "eyebrow": "Contact",
-        "title": "Have a project in mind?",
-        "text": "I’m open to freelance work and happy to learn new things. Tell me about your idea, and I’ll reply.",
+        "title": "Have a PKL spot or project?",
+        "text": "I’m open to internships (PKL), freelance work, and learning collaborations. Tell me about your need and I’ll reply.",
         "cta": "Contact Me"
       }
     },
     "about": {
       "title": "About | Jeki Portfolio",
-      "description": "About Muhammad Faiz Al Zaki (Jeki), a grade 12 student at SMKN 64 Jakarta and a Tech Enthusiast who enjoys building web and mobile apps.",
+      "description": "About Muhammad Faiz Al Zaki (Jeki), a Software Engineering (RPL) student at SMKN 64 Jakarta in East Jakarta, organizations, and languages.",
       "eyebrow": "About Me",
       "heading": "Hi, I’m Jeki",
-      "lead": "I’m Muhammad Faiz Al Zaki, a grade 12 student at SMKN 64 Jakarta. I study Software Engineering (RPL) and I’m a Tech Enthusiast curious about how technology works.",
-      "stack": "Tools I use and learn: PHP, Laravel, Filament, MySQL, Next.js, TypeScript, Prisma, JavaScript, Java, Dart, and Flutter.",
-      "goal": "I enjoy exploring new technologies and turning ideas into real projects, from websites to mobile apps. I also take freelance jobs to gain real-world experience and grow my portfolio.",
+      "lead": "I’m Muhammad Faiz Al Zaki, a grade 12 Software Engineering (RPL) student at SMK Negeri 64 Jakarta and a Tech Enthusiast with an interest in web development.",
+      "stack": "I have built web projects with Laravel, React, and Next.js, including a class profile website (KaryaKelas) and a student certification web app.",
+      "goal": "I’m seeking an internship (PKL) to strengthen my technical skills and contribute to real-world web projects, while staying open to freelance work.",
       "photoAlt": "Muhammad Faiz Al Zaki in a blue plaid shirt in front of a mirror wall with hand art.",
       "chipRole": "Tech Enthusiast",
       "factsTitle": "Education & Experience",
       "educationTitle": "Education",
-      "educationYear": "2024–Now",
-      "educationName": "SMKN 64 Jakarta",
-      "educationMajor": "Software Engineering (RPL)",
-      "experienceTitle": "School Activities",
+      "educationYear": "2024–Present",
+      "educationName": "SMK Negeri 64 Jakarta",
+      "educationMajor": "Software Engineering (RPL) · East Jakarta",
+      "languagesTitle": "Languages",
+      "languages": [
+        {
+          "name": "Bahasa Indonesia",
+          "level": "Native"
+        },
+        {
+          "name": "English",
+          "level": "Reading technical documentation"
+        }
+      ],
+      "experienceTitle": "Organizational Experience",
       "experiences": [
-        { "name": "Grade 12", "role": "Class Leader" },
-        { "name": "Journalism", "role": "Member" },
-        { "name": "Islamic Club (Rohis)", "role": "Member" },
-        { "name": "Robotics", "role": "Member" }
+        {
+          "name": "Robotics Club — SMK Negeri 64 Jakarta",
+          "role": "Member · 2024–2026"
+        },
+        {
+          "name": "Islamic Spirituality Club (Rohis) — SMK Negeri 64 Jakarta",
+          "role": "Member · 2025–2026"
+        },
+        {
+          "name": "Journalism Club — SMK Negeri 64 Jakarta",
+          "role": "Member · 2025–2026"
+        }
       ]
     },
     "projects": {
       "title": "Projects | Jeki Portfolio",
-      "description": "Projects by Muhammad Faiz Al Zaki (Jeki): Tool Lending App, KaryaKelas, SMK Website, and Kindergarten Website.",
+      "description": "Projects by Muhammad Faiz Al Zaki (Jeki): KaryaKelas, Student Certification Web App, Tool Lending App, SMK Website, and Kindergarten Website.",
       "eyebrow": "Projects",
       "heading": "Things I have",
       "headingAccent": "built",
-      "lead": "Four main projects I have built. Screenshots and repository links are coming soon.",
+      "lead": "Five main web projects. Tap any preview for a quick breakdown or open the detail page",
       "exampleBadge": "Preview soon",
       "featuredBadge": "Featured project",
       "placeholderNote": "Project preview",
       "techLabel": "Technologies used",
-      "demo": "Demo",
-      "code": "Code",
+      "detailCta": "View Details",
+      "touchHint": "Tap / Info",
+      "touchToggleLabel": "Tap / Info: show or hide project explanation",
+      "demo": "Live Site",
+      "code": "GitHub Code",
       "noScript": "Turn on JavaScript to view the project list.",
       "items": {
+        "karyaKelas": {
+          "name": "KaryaKelas — Class Profile Website",
+          "purpose": "Class profile website showcasing class identity, student profiles, and a gallery of class photos and videos.",
+          "description": "Built with Next.js App Router, React, TypeScript, Prisma, MySQL, and Vercel Blob. Provides public pages for Home, Memory, class profile, and About, an admin panel with Argon2id authentication, server-side sessions, input validation, and rate limiting, photo uploads with a 4:3 cropper, video uploads with a progress bar and poster, an accessible photo lightbox, and a PWA with an offline page.",
+          "role": "Web Developer (Full-stack build, media management, and admin panel security)",
+          "touchTitle": "Screens & Security Summary",
+          "touchDesc": "Memory photo & video CRUD, 4:3 photo cropper, video upload with progress bar, Argon2id authentication, server-side sessions, input validation, and rate limiting.",
+          "previewAlt": "KaryaKelas home page with a class profile headline in one place and a class interface preview.",
+          "screens": [
+            {
+              "title": "Home (Hero)",
+              "desc": "Introduces KaryaKelas as a class profile website with the latest Memory and quick access to Memory and About."
+            },
+            {
+              "title": "Memory Gallery",
+              "desc": "Displays class photo and video memories in a marquee and grid with titles, dates, and a photo lightbox."
+            },
+            {
+              "title": "Class Profile",
+              "desc": "Class profile page with class identity and a student profile gallery with social link overlays and profile modals."
+            },
+            {
+              "title": "About",
+              "desc": "Explains KaryaKelas as a class profile website that stores class identity, photo and video memories, and student profiles."
+            },
+            {
+              "title": "Flow & Roles",
+              "desc": "Interactive section explaining how the platform works for Guests, Class Members, and Teachers/Admins."
+            }
+          ],
+          "features": [
+            "Public Home, Memory, Class Profile, and About pages with responsive navigation.",
+            "Memory: photo marquee, video grid paginated 9 per page, and a video player without autoplay.",
+            "Accessible photo lightbox: previous/next buttons, arrow keys, Escape, focus trap, and focus return to the trigger.",
+            "Memory admin panel for photo/video CRUD with a 4:3 cropper, progress-tracked video upload, 1280×720 poster, and server-side magic byte checks.",
+            "Security & performance: Argon2id login, opaque server-side session, rate limiting, tag-based cache, PWA, and offline page."
+          ]
+        },
+        "lembagaSertifikasi": {
+          "name": "Student Certification Web App",
+          "purpose": "Single-page interface for a student certification program with admin and participant dashboards.",
+          "description": "Built with Laravel, React, React Router, Tailwind CSS, and Vite. Includes participant and scheme management (search, filters, sorting, pagination, CSV export), verification status tracking, and a digital certificate preview (front-end demo using browser-stored data).",
+          "role": "Web Developer (React SPA interface, participant data management, and certificate preview)",
+          "touchTitle": "Key Features",
+          "touchDesc": "Admin & participant dashboards, search/filters/sorting/pagination, CSV export, verification tracking, and digital certificate preview.",
+          "previewAlt": "Homepage of Student Certification Web App showing certification flow and scheme catalog.",
+          "screens": [
+            {
+              "title": "Landing Page",
+              "desc": "Hero section, certification process flow, scheme catalog with detail modals, FAQ, and registration CTA."
+            },
+            {
+              "title": "Sign In & Register",
+              "desc": "Browser-based login and registration page featuring quick-access buttons for Admin and Participant accounts."
+            },
+            {
+              "title": "Admin Dashboard",
+              "desc": "Displays participant statistics, registration trend chart, scheme distribution, and recent activity."
+            },
+            {
+              "title": "Participant Dashboard",
+              "desc": "Tracks verification status, process timeline, profile completeness, and a digital certificate preview."
+            },
+            {
+              "title": "Manage Participants (Admin)",
+              "desc": "Add, edit, delete, search, filter by scheme/status, sort, paginate, view detail drawer, and export data to CSV."
+            },
+            {
+              "title": "Manage Schemes (Admin)",
+              "desc": "Add, edit, and delete certification schemes (protected when used by participants), category filters, and detail modals."
+            }
+          ],
+          "features": [
+            "Landing page with the certification flow, scheme catalog with detail modals, FAQ, and a sign-up call to action.",
+            "Browser-based sign-in and registration with quick Admin or Participant access buttons.",
+            "Admin overview: participant statistics, registration trend chart, scheme distribution, and recent activity.",
+            "Participant management: add, edit, delete, search, filter by scheme/status, sort, paginate, detail drawer, and CSV export.",
+            "Participant overview: verification status, process timeline, profile completeness, and digital certificate preview."
+          ]
+        },
         "aplikasiPeminjaman": {
           "name": "Tool Lending App",
           "purpose": "Manage lending, returns, and inventory of school lab tools in one place.",
-          "description": "Built with Laravel, Filament, and MySQL. Includes an admin panel, borrower logs, and real-time item availability.",
-          "previewAlt": "Preview of Tool Lending App. Real screenshot coming soon."
-        },
-        "karyaKelas": {
-          "name": "KaryaKelas",
-          "purpose": "A digital showcase to display and document class student projects.",
-          "description": "Built with Next.js, TypeScript, and Prisma. Organizes student works with a structured relational database.",
-          "previewAlt": "Preview of KaryaKelas. Real screenshot coming soon."
+          "description": "Built with Laravel 12, Filament 4.12, Livewire, Filament Shield, MySQL, and Spatie Activitylog. The dark, Linear-style admin panel covers the request-to-return flow (reserved, borrowed, verified, returned, cancelled), item condition and damage fines, asset and category management, academic data, role-based permissions, and activity logs.",
+          "role": "Full-stack Developer (Database design, Filament/Livewire admin panel, roles & permissions, and borrowing workflow)",
+          "touchTitle": "Screens & Features Summary",
+          "touchDesc": "Operations dashboard with 6 KPI cards and a 7-day trend chart, borrowing-to-return flow with fines, asset management, Filament Shield roles, and activity logs.",
+          "previewAlt": "Super Admin Dashboard of Tool Lending App showing stock metrics and quick actions.",
+          "screens": [
+            {
+              "title": "Super Admin Dashboard",
+              "desc": "Displays 6 key KPI metrics (Total Tools, Available, Borrowed, Pending Approval, Overdue, Total Fines) with quick-action buttons."
+            },
+            {
+              "title": "Asset Inventory Table",
+              "desc": "Equipment management table with thumbnails, asset codes, and stock condition columns (Good, Damaged, Borrowed, Lost, Available)."
+            },
+            {
+              "title": "Request Detail & Timeline",
+              "desc": "Ticket detail view showing borrower info, requested equipment, notes, and timestamps from submission to due date."
+            },
+            {
+              "title": "Trend & Status Analytics",
+              "desc": "7-day borrowing trend line chart and status breakdown donut chart to monitor daily lab activity."
+            },
+            {
+              "title": "Borrower Dashboard",
+              "desc": "Dark-mode dashboard tailored for students/borrowers with simplified navigation, a borrow CTA, and personal loan status cards."
+            },
+            {
+              "title": "Sign-in Page",
+              "desc": "Admin panel login form with email, password, remember-me option, and account validation."
+            },
+            {
+              "title": "Roles & Permissions",
+              "desc": "Student, Super Admin, and Staff roles with permission counts managed through Filament Shield."
+            },
+            {
+              "title": "Returns & Fines",
+              "desc": "Asset return detail showing transaction data, item condition, and fine breakdown for loss or damage."
+            },
+            {
+              "title": "Borrowing Request Form",
+              "desc": "Create-ticket form for a borrowing request: requester, asset, due date, and additional notes."
+            },
+            {
+              "title": "User Management (CRUD)",
+              "desc": "Create-user form with name, email, role, email verification, and password."
+            }
+          ],
+          "features": [
+            "Operations dashboard: 6 KPI cards, 7-day borrowing trend chart, status breakdown, latest and action-needed lists, and low-stock items.",
+            "Full borrowing flow: reserved, borrowed, verified, returned, or cancelled, with status and overdue filters.",
+            "Asset returns: good/damaged condition checks, damage fines, and return approval.",
+            "Asset & academic management: good/damaged/borrowed/lost stock, photos, prices, purchase year, students, classes, and majors.",
+            "Users & security: super_admin, staff, student, and panel_user roles via Filament Shield, plus activity logs."
+          ]
         },
         "webSmk": {
           "name": "SMK Website",
-          "purpose": "Present school profile, study programs, and student activity announcements.",
-          "description": "Built with Laravel, Bootstrap, and MySQL. Features public info pages and an admin panel for content updates.",
-          "previewAlt": "Preview of SMK Website. Real screenshot coming soon."
+          "purpose": "Present school profile, study programs, news, and student admissions for SMK Negeri 1 Sukamaju.",
+          "description": "Built with Laravel 13, MySQL 8, and Bootstrap 5.3 without a build step. Public pages cover the school profile, majors, teachers & staff, scheduled news, a gallery with lightbox, and admissions (SPMB); the admin dashboard manages all content, site identity, and SEO metadata.",
+          "role": "Web Developer (Public pages, Laravel admin dashboard, and school content management)",
+          "touchTitle": "Screens & Features Summary",
+          "touchDesc": "School profile, majors, scheduled news, lightbox gallery, SPMB admissions, and an admin dashboard to manage all content without touching code.",
+          "previewAlt": "SMK Negeri 1 Sukamaju homepage featuring school illustration and admission info buttons.",
+          "screens": [
+            {
+              "title": "School Homepage Hero",
+              "desc": "Front page presenting SMK Negeri 1 Sukamaju identity, Accreditation A badge, active student count, and admission links."
+            },
+            {
+              "title": "SPMB Admission Quotas",
+              "desc": "Detailed table of admission tracks (Zoning, Achievement, Affirmation, Transfer) with quotas and committee contact info."
+            },
+            {
+              "title": "Announcement Article",
+              "desc": "Official SPMB opening news page with a custom graphic banner and article summary."
+            },
+            {
+              "title": "Vocational Programs Grid",
+              "desc": "Two-column grid of study programs (Software Engineering, Network Engineering, etc.) with detail links."
+            },
+            {
+              "title": "School Profile & History",
+              "desc": "Structured cards presenting school history, vision, mission, and official school identity."
+            },
+            {
+              "title": "Admin Dashboard",
+              "desc": "Content summary (majors, teachers & staff, achievements, news), SPMB status, quick actions, and the latest news table."
+            },
+            {
+              "title": "Admin Sign-in",
+              "desc": "Admin dashboard login page with validation, attempt throttling, and session regeneration."
+            },
+            {
+              "title": "News Management (Admin)",
+              "desc": "News list in the admin dashboard with search, pagination, draft/published status, and publishing schedule."
+            }
+          ],
+          "features": [
+            "Complete public pages: home, school profile, majors, teachers & staff, extracurriculars, achievements, facilities, gallery, news, and contact.",
+            "SPMB admissions: academic year, pathways & quotas, requirements, flow, schedule, registration link, committee contacts, and a dedicated FAQ.",
+            "Admin dashboard with CRUD for majors, teachers, extracurriculars, achievements, facilities, gallery, news, testimonials, FAQ, and organization structure.",
+            "Settings for school profile, site identity, contact, social media, SPMB information, and SEO metadata.",
+            "Security & SEO: server-side validation, JPG/PNG/WebP image uploads up to 2 MB auto-resized, CSRF, admin middleware, XML sitemap, and dynamic robots.txt."
+          ]
         },
         "webTk": {
           "name": "Kindergarten Website",
-          "purpose": "Share school profile, activity schedules, and enrollment info for parents.",
-          "description": "Built with Laravel, Bootstrap, and MySQL with a clean layout for easy mobile access.",
-          "previewAlt": "Preview of Kindergarten Website. Real screenshot coming soon."
+          "purpose": "Share school profile, learning programs, and enrollment info for TK Tunas Ceria parents.",
+          "description": "Built with Laravel 13, MySQL 8, and Bootstrap 5.3 without a build step. Public pages cover the profile, programs, facilities, a gallery with lightbox, news, admissions (PPDB), and contact, while the admin dashboard manages all content, site settings, and accounts.",
+          "role": "Web Developer (Parent-friendly layout, Laravel admin dashboard, and school content management)",
+          "touchTitle": "Screens & Features Summary",
+          "touchDesc": "Home, profile, programs, facilities, lightbox gallery, news, PPDB admissions, and an admin dashboard with content CRUD, site settings, and baseline security.",
+          "previewAlt": "TK Tunas Ceria homepage with pastel pencil illustration and enrollment info buttons.",
+          "screens": [
+            {
+              "title": "Kindergarten Homepage",
+              "desc": "Opening page showing operating hours, location, phone contact, and quick links to profile and enrollment."
+            },
+            {
+              "title": "History & Vision Cards",
+              "desc": "Side-by-side cards presenting the kindergarten background and early childhood education vision."
+            },
+            {
+              "title": "Learning Programs",
+              "desc": "Three program cards covering Basic Learning, Creativity & Arts, and Social-Emotional Development."
+            },
+            {
+              "title": "Enrollment & Requirements",
+              "desc": "Displays registration wave dates alongside a 5-point document checklist for parents."
+            },
+            {
+              "title": "Reading Corner News",
+              "desc": "News detail page highlighting shared reading activities with a child-friendly book illustration."
+            },
+            {
+              "title": "Activity Gallery",
+              "desc": "Photo gallery of school activities with illustrated cards and a lightbox."
+            },
+            {
+              "title": "Admin Sign-in",
+              "desc": "Admin dashboard login page with validation and attempt throttling."
+            }
+          ],
+          "features": [
+            "Public pages: home, profile, programs, facilities, gallery with lightbox, news + detail, admissions (PPDB) information, and contact.",
+            "Admin dashboard: statistics overview and CRUD for programs, facilities, gallery, news, school profile, and site settings.",
+            "Admissions information and site settings are managed from the admin panel without touching code.",
+            "Security: admin middleware, CSRF, server-side validation, login throttling (5 attempts/minute), and session regeneration on login.",
+            "JPG/PNG/WebP image uploads up to 2 MB auto-resized (GD), dynamic sitemap.xml and robots.txt, Open Graph, and a friendly 404 page."
+          ]
         }
       },
       "tech": {
@@ -141,36 +408,58 @@
         "laravel": "Laravel",
         "filament": "Filament",
         "mysql": "MySQL",
+        "sql": "SQL",
+        "react": "React",
+        "reactrouter": "React Router",
         "nextjs": "Next.js",
         "typescript": "TypeScript",
+        "tailwind": "Tailwind CSS",
+        "vite": "Vite",
+        "vercel": "Vercel Blob",
         "prisma": "Prisma",
         "javascript": "JavaScript",
         "html": "HTML",
         "css": "CSS",
-        "bootstrap": "Bootstrap",
-        "dart": "Dart",
-        "flutter": "Flutter",
-        "java": "Java"
+        "bootstrap": "Bootstrap"
       }
+    },
+    "projectDetail": {
+      "title": "Project Details | Jeki Portfolio",
+      "description": "Project details, key features, tech stack, and interactive screen gallery from Muhammad Faiz Al Zaki (Jeki).",
+      "back": "Back to all projects",
+      "eyebrow": "Project Details",
+      "roleLabel": "Role & Scope",
+      "screensTitle": "Screens & Explanations",
+      "screensLead": "Hover or tap any screenshot to read what each screen does",
+      "highlightsTitle": "Key Features Summary",
+      "featuresTitle": "Key Features"
     },
     "skills": {
       "title": "Skills | Jeki Portfolio",
-      "description": "Tools used by Muhammad Faiz Al Zaki (Jeki): PHP, Laravel, Filament, MySQL, Prisma, Next.js, TypeScript, JavaScript, HTML, CSS, Bootstrap, Dart, Flutter, and Java.",
+      "description": "Skills of Muhammad Faiz Al Zaki (Jeki): JavaScript, TypeScript, PHP, SQL, HTML, CSS, Laravel, React, Next.js, Tailwind CSS, Bootstrap, Filament, MySQL, Prisma ORM, Git & GitHub, Vercel, VS Code, Laragon, Postman.",
       "eyebrow": "Skills",
       "heading": "Tools I work with",
-      "lead": "I use these tools to build websites and apps from start to finish.",
+      "lead": "Languages, frameworks, databases, tools, and soft skills I use to build web projects.",
       "groups": {
-        "backend": {
-          "title": "Backend",
-          "text": "These tools handle data, app logic, and admin pages. I used them to build the tool lending app and school websites."
+        "languages": {
+          "title": "Languages",
+          "text": "Core languages for web logic, data queries, and page structure."
         },
-        "web": {
-          "title": "Web",
-          "text": "I build web pages, add interactions, and keep pages neat on small screens."
+        "frameworks": {
+          "title": "Frameworks",
+          "text": "Building interactive interfaces, admin panels, and modern web apps."
         },
-        "mobile": {
-          "title": "Mobile & more",
-          "text": "I build mobile apps with Flutter and Dart. I’m also learning Java."
+        "database": {
+          "title": "Database",
+          "text": "Designing relational schemas and managing application data."
+        },
+        "tools": {
+          "title": "Tools",
+          "text": "Daily workflow tools for version control, API testing, and deployment."
+        },
+        "soft": {
+          "title": "Soft Skills",
+          "text": "Work habits I bring when learning and collaborating in a team."
         }
       }
     },
@@ -217,11 +506,12 @@
     },
     "contact": {
       "title": "Contact | Jeki Portfolio",
-      "description": "Contact Muhammad Faiz Al Zaki (Jeki) via WhatsApp, email, LinkedIn, or GitHub. Open to freelance work.",
+      "description": "Contact Muhammad Faiz Al Zaki (Jeki) via WhatsApp, email, LinkedIn, or GitHub. Open to internship (PKL) and freelance work.",
       "eyebrow": "Contact",
       "heading": "Let’s talk",
-      "lead": "Have a project, a job offer, or just a question? Pick whichever way is easiest.",
-      "status": "Open to freelance",
+      "lead": "Have an internship (PKL) opportunity, a web project, or a question? Pick whichever way is easiest.",
+      "status": "Open to PKL & freelance",
+      "locationNote": "East Jakarta, Indonesia",
       "whatsappName": "WhatsApp",
       "whatsappValue": "+62 851-7524-3654",
       "whatsappCta": "Chat on WhatsApp",
